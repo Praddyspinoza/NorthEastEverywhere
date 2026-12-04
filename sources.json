@@ -1,0 +1,450 @@
+[
+  {
+    "id": "the-arunachal-times",
+    "name": "The Arunachal Times",
+    "url": "https://arunachaltimes.in/latest-news",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Arunachal Pradesh"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "echo-of-arunachal",
+    "name": "Echo of Arunachal",
+    "url": "https://echoofarunachal.in/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Arunachal Pradesh"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "the-assam-tribune",
+    "name": "The Assam Tribune",
+    "url": "https://assamtribune.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Assam"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "asomiya-pratidin",
+    "name": "Asomiya Pratidin",
+    "url": "https://www.asomiyapratidin.in/",
+    "language": "as",
+    "group": "local",
+    "states": [
+      "Assam"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "the-sentinel",
+    "name": "The Sentinel",
+    "url": "https://www.sentinelassam.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Assam"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "barak-bulletin",
+    "name": "Barak Bulletin",
+    "url": "https://barakbulletin.com/",
+    "language": "en/bn",
+    "group": "local",
+    "states": [
+      "Assam"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "the-sangai-express",
+    "name": "The Sangai Express",
+    "url": "https://www.thesangaiexpress.com/",
+    "language": "en/mni",
+    "group": "local",
+    "states": [
+      "Manipur"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "imphal-free-press",
+    "name": "Imphal Free Press",
+    "url": "https://www.ifp.co.in/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Manipur"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "ukhrul-times",
+    "name": "Ukhrul Times",
+    "url": "https://ukhrultimes.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Manipur"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "the-shillong-times",
+    "name": "The Shillong Times",
+    "url": "https://theshillongtimes.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Meghalaya"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "highland-post",
+    "name": "Highland Post",
+    "url": "https://highlandpost.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Meghalaya"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "hub-news",
+    "name": "Hub News",
+    "url": "https://hubnetwork.in/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Meghalaya"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "mawphor",
+    "name": "Mawphor",
+    "url": "https://mawphor.com/",
+    "language": "Khasi",
+    "group": "local",
+    "states": [
+      "Meghalaya"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "meghalaya-monitor",
+    "name": "Meghalaya Monitor",
+    "url": "https://meghalayamonitor.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Meghalaya"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "the-sports-room",
+    "name": "The Sports Room",
+    "url": "https://thesportsroom.in/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Meghalaya"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "vanglaini",
+    "name": "Vanglaini",
+    "url": "https://vanglaini.org/",
+    "language": "Mizo",
+    "group": "local",
+    "states": [
+      "Mizoram"
+    ],
+    "mode": "web",
+    "note": "Some reports are subscriber-only; only public metadata is collected."
+  },
+  {
+    "id": "the-aizawl-post",
+    "name": "The Aizawl Post",
+    "url": "https://theaizawlpost.org/",
+    "language": "Mizo",
+    "group": "local",
+    "states": [
+      "Mizoram"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "zonet-and-lps",
+    "name": "Zonet and LPS",
+    "url": null,
+    "language": "Mizo",
+    "group": "local",
+    "states": [
+      "Mizoram"
+    ],
+    "mode": "broadcast",
+    "links": [
+      {
+        "name": "Zonet official video (channel via video)",
+        "url": "https://www.youtube.com/watch?v=QtsMauEcEtk"
+      },
+      {
+        "name": "LPS Vision official channel",
+        "url": "https://www.youtube.com/@lpsvision"
+      }
+    ],
+    "note": "Broadcast source. News bulletins need review; no transcript collection configured."
+  },
+  {
+    "id": "nagaland-post",
+    "name": "Nagaland Post",
+    "url": "https://nagalandpost.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Nagaland"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "the-morung-express",
+    "name": "The Morung Express",
+    "url": "https://morungexpress.com/category/nagaland",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Nagaland"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "eastern-mirror",
+    "name": "Eastern Mirror",
+    "url": "https://easternmirrornagaland.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Nagaland"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "mokokchung-times",
+    "name": "Mokokchung Times",
+    "url": "https://mokokchungtimes.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Nagaland"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "sikkim-express",
+    "name": "Sikkim Express",
+    "url": "https://www.sikkimexpress.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Sikkim"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "sikkim-chronicle",
+    "name": "Sikkim Chronicle",
+    "url": "https://www.thesikkimchronicle.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Sikkim"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "tripura-times",
+    "name": "Tripura Times",
+    "url": "https://tripuratimes.com/AllNews.aspx",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Tripura"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "dainik-sambad",
+    "name": "Dainik Sambad",
+    "url": "https://www.dainiksambadnews.in/",
+    "language": "bn",
+    "group": "local",
+    "states": [
+      "Tripura"
+    ],
+    "mode": "manual",
+    "note": "Publisher e-paper requires a subscription; review licensed content manually. No paywall bypass."
+  },
+  {
+    "id": "tripurainfo",
+    "name": "Tripurainfo",
+    "url": "https://tripurainfo.com/",
+    "language": "en/bn",
+    "group": "local",
+    "states": [
+      "Tripura"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "tripura-star-news",
+    "name": "Tripura Star News",
+    "url": "https://www.tripurastarnews.com/",
+    "language": "en",
+    "group": "local",
+    "states": [
+      "Tripura"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "eastmojo",
+    "name": "EastMojo",
+    "url": "https://eastmojo.com/",
+    "language": "en",
+    "group": "regional",
+    "states": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Sikkim",
+      "Tripura"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "northeast-now",
+    "name": "Northeast Now",
+    "url": "https://nenow.in/",
+    "language": "en",
+    "group": "regional",
+    "states": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Sikkim",
+      "Tripura"
+    ],
+    "mode": "web",
+    "sections": {
+      "Arunachal Pradesh": "https://nenow.in/category/north-east-news/arunachal-pradesh",
+      "Assam": "https://nenow.in/category/north-east-news/assam",
+      "Manipur": "https://nenow.in/category/north-east-news/manipur",
+      "Meghalaya": "https://nenow.in/category/north-east-news/meghalaya",
+      "Mizoram": "https://nenow.in/category/north-east-news/mizoram",
+      "Nagaland": "https://nenow.in/category/north-east-news/nagaland",
+      "Sikkim": "https://nenow.in/category/north-east-news/sikkim",
+      "Tripura": "https://nenow.in/category/north-east-news/tripura"
+    }
+  },
+  {
+    "id": "northeast-live",
+    "name": "Northeast Live",
+    "url": "https://northeastlivetv.com/",
+    "language": "en",
+    "group": "regional",
+    "states": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Sikkim",
+      "Tripura"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "india-today-ne",
+    "name": "India Today NE",
+    "url": "https://www.indiatodayne.in/",
+    "language": "en",
+    "group": "national",
+    "states": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Sikkim",
+      "Tripura"
+    ],
+    "mode": "web",
+    "sections": {
+      "Arunachal Pradesh": "https://www.indiatodayne.in/arunachal-pradesh",
+      "Assam": "https://www.indiatodayne.in/assam",
+      "Manipur": "https://www.indiatodayne.in/manipur",
+      "Meghalaya": "https://www.indiatodayne.in/meghalaya",
+      "Mizoram": "https://www.indiatodayne.in/mizoram",
+      "Nagaland": "https://www.indiatodayne.in/nagaland",
+      "Sikkim": "https://www.indiatodayne.in/sikkim",
+      "Tripura": "https://www.indiatodayne.in/tripura"
+    }
+  },
+  {
+    "id": "the-indian-express-northeast",
+    "name": "The Indian Express – Northeast",
+    "url": "https://indianexpress.com/article/north-east-india/",
+    "language": "en",
+    "group": "national",
+    "states": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Sikkim",
+      "Tripura"
+    ],
+    "mode": "web"
+  },
+  {
+    "id": "the-telegraph-northeast",
+    "name": "The Telegraph – Northeast",
+    "url": "https://www.telegraphindia.com/north-east",
+    "language": "en",
+    "group": "national",
+    "states": [
+      "Assam",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Sikkim",
+      "Tripura"
+    ],
+    "mode": "web"
+  }
+]
