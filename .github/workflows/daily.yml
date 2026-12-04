@@ -1,0 +1,64 @@
+name: Collect Northeast daily edition
+on:
+  schedule:
+    - cron: '5 5 * * *' # 10:35 IST
+    - cron: '35 6 * * *' # 12:05 IST
+    - cron: '45 7 * * *' # 13:15 IST, final pre-deadline collection
+    - cron: '35 8 * * *' # 14:05 IST, cutoff reconciliation
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily.yml'
+      - 'collect.py'
+      - 'build_pdf.py'
+      - 'daily_service.py'
+      - 'requirements.txt'
+      - 'sources.json'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: northeast-daily
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF rendering dependencies
+        run: sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0 fonts-noto-core fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Collect and prepare edition with matching PDF
+        env:
+          MONITOR_CONTACT: ${{ vars.MONITOR_CONTACT }}
+        run: |
+          python -m py_compile collect.py build_pdf.py daily_service.py
+          python daily_service.py --collect-publish
+      - name: Archive daily edition in repository
+        run: |
+          git config user.name 'northeast-news-bot'
+          git config user.email 'northeast-news-bot@users.noreply.github.com'
+          git add data
+          if ! git diff --cached --quiet; then git commit -m "Publish Northeast daily edition"; git push; fi
+      - name: Prepare static Pages deployment
+        run: |
+          mkdir -p site
+          cp index.html site/
+          cp -R data site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
