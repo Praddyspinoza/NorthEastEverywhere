@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-06",
   "mode": "collected",
-  "generated_at": "2026-12-06T19:54:17+05:30",
+  "generated_at": "2026-12-06T21:29:47+05:30",
   "cutoff": "2026-12-06T14:00:00+05:30",
   "collected_through": "2026-12-06T14:00:00+05:30",
   "window": "05 Dec 2026 14:00 to 06 Dec 2026 14:00 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
@@ -121,7 +121,7 @@
       "published": "2026-12-06T12:25:54+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -147,7 +147,7 @@
       "published": "2026-12-06T12:13:10+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -191,14 +191,16 @@
     },
     {
       "source": "hub-news",
-      "states": [],
+      "states": [
+        "Meghalaya"
+      ],
       "title": "Northeast emerges as key corridor in India’s expanding drug smuggling networks",
       "url": "https://hubnetwork.in/northeast-emerges-as-key-corridor-in-indias-expanding-drug-smuggling-networks",
       "published": "2026-12-06T12:03:11+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
-      "scope": "regional"
+      "method": "publisher article metadata",
+      "scope": "state"
     },
     {
       "source": "india-today-ne",
@@ -2954,50 +2956,6 @@
       "scope": "unassigned"
     },
     {
-      "source": "asomiya-pratidin",
-      "states": [],
-      "title": "ডিফুৰ ডিলাজী মিথিফাং বড়ো গাঁৱত ব্ৰজেন্দ্ৰ কুমাৰ ব্ৰহ্মৰ সপ্তম স্মৃতি দিৱস পালন",
-      "url": "https://www.asomiyapratidin.in/homepage/brajendra-kumar-brahmas-7th-death-anniversary-observed-12869676",
-      "published": "2026-12-05T20:22:26+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "asomiya-pratidin",
-      "states": [],
-      "title": "বিটিচিৰ উপ-নিৰ্বাচনৰ বিপিএফ প্ৰাৰ্থীৰ নাম ঘোষণাৰ পিছতে কাজলগাঁৱত আৱতৰীয়া দীপাৱলী",
-      "url": "https://www.asomiyapratidin.in/homepage/btc-election-news-12869523",
-      "published": "2026-12-05T20:03:21+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "asomiya-pratidin",
-      "states": [],
-      "title": "বিটিচিৰ উপ-নিৰ্বাচন : চিৰাঙত তুংগত ৰাজনৈতিক তৎপৰতা",
-      "url": "https://www.asomiyapratidin.in/homepage/btc-election-news-12869475",
-      "published": "2026-12-05T18:51:31+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "asomiya-pratidin",
-      "states": [],
-      "title": "মাটিৰ খাজনা বৃদ্ধিৰ বিৰুদ্ধে ৰাজ্যজুৰি আন্দোলনৰ হুংকাৰ প্ৰদেশ কংগ্ৰেছৰ সভাপতি গৌৰৱ গগৈৰ",
-      "url": "https://www.asomiyapratidin.in/homepage/the-roar-of-protests-across-the-state-12869356",
-      "published": "2026-12-05T17:58:32+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
       "source": "the-assam-tribune",
       "states": [],
       "title": "Juwai Teer Result today November 5, 2026 First and Second round number",
@@ -3603,22 +3561,11 @@
       "scope": "unassigned"
     },
     {
-      "source": "the-sports-room",
+      "source": "highland-post",
       "states": [],
-      "title": "Nongkseh to begin I-League 3 final round campaign against Salgaocar on Sunday",
-      "url": "https://thesportsroom.in/2026/12/05/nongkseh-to-begin-i-league-3-final-round-campaign-against-salgaocar-on-sunday",
-      "published": "2026-12-05T21:53:35+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sports-room",
-      "states": [],
-      "title": "Nuksa FC win Wahiajer Veterans Cup 2026 final",
-      "url": "https://thesportsroom.in/2026/12/05/nuksa-fc-win-wahiajer-veterans-cup-2026-final",
-      "published": "2026-12-05T20:50:13+05:30",
+      "title": "From Medical Marvels to Human Dignity: A Global Imperative for Equity, Compassion & Universal Healthcare",
+      "url": "https://highlandpost.com/from-medical-marvels-to-human-dignity-a-global-imperative-for-equity-compassion-universal-healthcare",
+      "published": "2026-12-06T08:00:49+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -3988,11 +3935,22 @@
       "scope": "unassigned"
     },
     {
-      "source": "highland-post",
+      "source": "the-sports-room",
       "states": [],
-      "title": "From Medical Marvels to Human Dignity: A Global Imperative for Equity, Compassion & Universal Healthcare",
-      "url": "https://highlandpost.com/from-medical-marvels-to-human-dignity-a-global-imperative-for-equity-compassion-universal-healthcare",
-      "published": "2026-12-06T08:00:49+05:30",
+      "title": "Nongkseh to begin I-League 3 final round campaign against Salgaocar on Sunday",
+      "url": "https://thesportsroom.in/2026/12/05/nongkseh-to-begin-i-league-3-final-round-campaign-against-salgaocar-on-sunday",
+      "published": "2026-12-05T21:53:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sports-room",
+      "states": [],
+      "title": "Nuksa FC win Wahiajer Veterans Cup 2026 final",
+      "url": "https://thesportsroom.in/2026/12/05/nuksa-fc-win-wahiajer-veterans-cup-2026-final",
+      "published": "2026-12-05T20:50:13+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -4142,6 +4100,72 @@
       "scope": "unassigned"
     },
     {
+      "source": "mawphor",
+      "states": [],
+      "title": "Ka mariang bad ka jingkoit jingkhiah",
+      "url": "https://mawphor.com/ka-mariang-bad-ka-jingkoit-jingkhiah-10",
+      "published": "2026-12-06T10:17:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Me·gong Festival-ni skanggipa salo sak hajal manderang re·bae bakko ra·anga",
+      "url": "https://hubnetwork.in/me%C2%B7gong-festival-ni-skanggipa-salo-sak-hajal-manderang-re%C2%B7bae-bakko-ra%C2%B7anga",
+      "published": "2026-12-05T14:11:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Sanbor Shullai, me·chik saksako kragija kal·aka ine matnangataniko jegala",
+      "url": "https://hubnetwork.in/sanbor-shullai-me%C2%B7chik-saksako-kragija-kal%C2%B7aka-ine-matnangataniko-jegala",
+      "published": "2026-12-05T14:04:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Traffic suspended on Borghat-Sonapur Road for one month for bridge construction",
+      "url": "https://hubnetwork.in/traffic-suspended-on-borghat-sonapur-road-for-one-month-for-bridge-construction",
+      "published": "2026-12-05T22:38:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "“To me it looks like the return of the prodigal father back to the family.”",
+      "url": "https://nagalandpost.com/to-me-it-looks-like-the-return-of-the-prodigal-father-back-to-the-family",
+      "published": "2026-12-06T08:28:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Parl Winter Session from Dec 21-Dec 30",
+      "url": "https://nagalandpost.com/parl-winter-session-from-dec-21-dec-30",
+      "published": "2026-12-06T08:16:39+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
       "source": "meghalaya-monitor",
       "states": [],
       "title": "Sunday Monitor December 6 Issue",
@@ -4177,97 +4201,20 @@
     {
       "source": "meghalaya-monitor",
       "states": [],
+      "title": "VPP calls solidarity gathering on Monday to support anti-ropeway group",
+      "url": "https://meghalayamonitor.com/vpp-calls-solidarity-gathering-on-monday-to-support-anti-ropeway-group",
+      "published": "2026-12-06T00:26:07+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "meghalaya-monitor",
+      "states": [],
       "title": "Healing the ground beneath us: Why soil needs volunteers",
       "url": "https://meghalayamonitor.com/healing-the-ground-beneath-us-why-soil-needs-volunteers",
       "published": "2026-12-05T15:49:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "Me·gong Festival-ni skanggipa salo sak hajal manderang re·bae bakko ra·anga",
-      "url": "https://hubnetwork.in/me%C2%B7gong-festival-ni-skanggipa-salo-sak-hajal-manderang-re%C2%B7bae-bakko-ra%C2%B7anga",
-      "published": "2026-12-05T14:11:50+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "Sanbor Shullai, me·chik saksako kragija kal·aka ine matnangataniko jegala",
-      "url": "https://hubnetwork.in/sanbor-shullai-me%C2%B7chik-saksako-kragija-kal%C2%B7aka-ine-matnangataniko-jegala",
-      "published": "2026-12-05T14:04:11+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "Hub News : English Podcast : December 05",
-      "url": "https://hubnetwork.in/hub-news-english-podcast-december-05-3",
-      "published": "2026-12-05T20:08:44+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "Traffic suspended on Borghat-Sonapur Road for one month for bridge construction",
-      "url": "https://hubnetwork.in/traffic-suspended-on-borghat-sonapur-road-for-one-month-for-bridge-construction",
-      "published": "2026-12-05T22:38:27+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "mawphor",
-      "states": [],
-      "title": "Ka mariang bad ka jingkoit jingkhiah",
-      "url": "https://mawphor.com/ka-mariang-bad-ka-jingkoit-jingkhiah-10",
-      "published": "2026-12-06T10:17:35+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "nagaland-post",
-      "states": [],
-      "title": "“To me it looks like the return of the prodigal father back to the family.”",
-      "url": "https://nagalandpost.com/to-me-it-looks-like-the-return-of-the-prodigal-father-back-to-the-family",
-      "published": "2026-12-06T08:28:21+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "nagaland-post",
-      "states": [],
-      "title": "Parl Winter Session from Dec 21-Dec 30",
-      "url": "https://nagalandpost.com/parl-winter-session-from-dec-21-dec-30",
-      "published": "2026-12-06T08:16:39+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "eastmojo",
-      "states": [],
-      "title": "National News - EastMojo",
-      "url": "https://eastmojo.com/national-news",
-      "published": "2026-12-05T14:40:00+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -4294,23 +4241,25 @@
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
+    },
+    {
+      "source": "eastmojo",
+      "states": [],
+      "title": "National News - EastMojo",
+      "url": "https://eastmojo.com/national-news",
+      "published": "2026-12-05T14:40:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
     }
   ],
   "status": {
     "asomiya-pratidin": {
       "status": "collected (partial)",
-      "detail": "9 attributed, 21 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:50:06+05:30",
+      "detail": "9 attributed, 17 pending state review; bounded public crawl. 9 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:25:51+05:30",
       "dated_metadata": 67,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "echo-of-arunachal": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-06T19:50:07+05:30",
-      "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
@@ -4318,17 +4267,51 @@
     "imphal-free-press": {
       "status": "none found in crawl",
       "detail": "7 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-06T19:50:09+05:30",
+      "checked_at": "2026-12-06T21:25:52+05:30",
       "dated_metadata": 7,
       "errors": [
         "HTTP 403"
       ]
     },
+    "echo-of-arunachal": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-06T21:25:52+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
+    "barak-bulletin": {
+      "status": "collected (partial)",
+      "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:26:12+05:30",
+      "dated_metadata": 37,
+      "errors": []
+    },
     "the-sangai-express": {
       "status": "none found in crawl",
       "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-06T19:50:35+05:30",
+      "checked_at": "2026-12-06T21:26:18+05:30",
       "dated_metadata": 9,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
+    "the-assam-tribune": {
+      "status": "collected (partial)",
+      "detail": "20 attributed, 13 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:26:27+05:30",
+      "dated_metadata": 121,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
+    "the-sentinel": {
+      "status": "collected (partial)",
+      "detail": "17 attributed, 5 pending state review; bounded public crawl. 30 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:26:29+05:30",
+      "dated_metadata": 65,
       "errors": [
         "HTTP 404"
       ]
@@ -4336,35 +4319,8 @@
     "the-arunachal-times": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-06T19:50:42+05:30",
+      "checked_at": "2026-12-06T21:26:30+05:30",
       "dated_metadata": 0,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "the-assam-tribune": {
-      "status": "collected (partial)",
-      "detail": "20 attributed, 13 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:50:43+05:30",
-      "dated_metadata": 121,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "barak-bulletin": {
-      "status": "collected (partial)",
-      "detail": "1 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:50:45+05:30",
-      "dated_metadata": 36,
-      "errors": [
-        "HTTP 500"
-      ]
-    },
-    "the-sentinel": {
-      "status": "collected (partial)",
-      "detail": "30 attributed, 5 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:50:47+05:30",
-      "dated_metadata": 58,
       "errors": [
         "HTTP 404"
       ]
@@ -4372,7 +4328,7 @@
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-06T19:50:50+05:30",
+      "checked_at": "2026-12-06T21:26:33+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -4380,8 +4336,8 @@
     },
     "the-shillong-times": {
       "status": "collected (partial)",
-      "detail": "4 attributed, 37 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:51:28+05:30",
+      "detail": "4 attributed, 37 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:27:06+05:30",
       "dated_metadata": 66,
       "errors": []
     },
@@ -4389,117 +4345,119 @@
       "status": "manual review",
       "detail": "Broadcast source. News bulletins need review; no transcript collection configured."
     },
-    "the-sports-room": {
+    "highland-post": {
       "status": "collected (partial)",
-      "detail": "1 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:51:38+05:30",
-      "dated_metadata": 39,
+      "detail": "16 attributed, 1 pending state review; bounded public crawl. 16 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:27:27+05:30",
+      "dated_metadata": 65,
       "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
-      "detail": "40 attributed, 33 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:51:41+05:30",
-      "dated_metadata": 142,
+      "detail": "40 attributed, 33 pending state review; bounded public crawl. 40 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:27:32+05:30",
+      "dated_metadata": 135,
       "errors": [
         "HTTP 404"
       ]
     },
-    "highland-post": {
+    "the-sports-room": {
       "status": "collected (partial)",
-      "detail": "16 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:51:52+05:30",
-      "dated_metadata": 65,
+      "detail": "1 attributed, 2 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:27:33+05:30",
+      "dated_metadata": 40,
       "errors": []
     },
     "the-aizawl-post": {
       "status": "collected (partial)",
-      "detail": "5 attributed, 13 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:51:58+05:30",
+      "detail": "5 attributed, 13 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:27:39+05:30",
       "dated_metadata": 65,
       "errors": []
     },
     "sikkim-express": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: HTTP 500",
-      "checked_at": "2026-12-06T19:52:02+05:30",
+      "checked_at": "2026-12-06T21:27:43+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 500"
       ]
     },
-    "ukhrul-times": {
+    "mawphor": {
       "status": "collected (partial)",
-      "detail": "5 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:52:12+05:30",
-      "dated_metadata": 10,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
+      "detail": "12 attributed, 1 pending state review; bounded public crawl. 12 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:27:51+05:30",
+      "dated_metadata": 65,
+      "errors": []
     },
     "tripura-times": {
       "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: HTTP 403",
-      "checked_at": "2026-12-06T19:52:16+05:30",
+      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
+      "checked_at": "2026-12-06T21:27:53+05:30",
       "dated_metadata": 0,
       "errors": [
-        "HTTP 403"
+        "robots unavailable or disallows URL"
       ]
     },
     "dainik-sambad": {
       "status": "manual review",
       "detail": "Publisher e-paper requires a subscription; review licensed content manually. No paywall bypass."
     },
+    "ukhrul-times": {
+      "status": "collected (partial)",
+      "detail": "5 attributed, 0 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:27:56+05:30",
+      "dated_metadata": 10,
+      "errors": [
+        "robots unavailable or disallows URL"
+      ]
+    },
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-06T19:52:21+05:30",
+      "checked_at": "2026-12-06T21:27:58+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "meghalaya-monitor": {
-      "status": "collected (partial)",
-      "detail": "2 attributed, 4 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:52:36+05:30",
-      "dated_metadata": 70,
-      "errors": []
-    },
     "hub-news": {
       "status": "collected (partial)",
-      "detail": "14 attributed, 4 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:52:37+05:30",
-      "dated_metadata": 62,
-      "errors": []
+      "detail": "13 attributed, 3 pending state review; bounded public crawl. 14 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:28:08+05:30",
+      "dated_metadata": 65,
+      "errors": [
+        "ReadTimeout"
+      ]
     },
     "sikkim-chronicle": {
       "status": "none found in crawl",
       "detail": "42 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-06T19:52:40+05:30",
+      "checked_at": "2026-12-06T21:28:13+05:30",
       "dated_metadata": 42,
       "errors": []
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-06T19:52:40+05:30",
+      "checked_at": "2026-12-06T21:28:13+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "mawphor": {
+    "nagaland-post": {
       "status": "collected (partial)",
-      "detail": "12 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:52:43+05:30",
-      "dated_metadata": 65,
+      "detail": "6 attributed, 2 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:28:17+05:30",
+      "dated_metadata": 347,
       "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-06T19:52:43+05:30",
+      "checked_at": "2026-12-06T21:28:17+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -4508,61 +4466,62 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-06T19:52:43+05:30",
+      "checked_at": "2026-12-06T21:28:18+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
+    "meghalaya-monitor": {
+      "status": "collected (partial)",
+      "detail": "1 attributed, 5 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:28:21+05:30",
+      "dated_metadata": 71,
+      "errors": []
+    },
     "eastern-mirror": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-06T19:52:49+05:30",
+      "checked_at": "2026-12-06T21:28:38+05:30",
       "dated_metadata": 0,
-      "errors": []
-    },
-    "nagaland-post": {
-      "status": "collected (partial)",
-      "detail": "6 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:53:02+05:30",
-      "dated_metadata": 347,
-      "errors": []
-    },
-    "mokokchung-times": {
-      "status": "none found in crawl",
-      "detail": "31 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-06T19:53:46+05:30",
-      "dated_metadata": 31,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "eastmojo": {
-      "status": "collected (partial)",
-      "detail": "4 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:53:47+05:30",
-      "dated_metadata": 81,
       "errors": []
     },
     "tripura-star-news": {
       "status": "collected (partial)",
-      "detail": "8 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:53:51+05:30",
+      "detail": "8 attributed, 0 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:29:23+05:30",
       "dated_metadata": 58,
       "errors": []
     },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "21 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:54:02+05:30",
-      "dated_metadata": 89,
+      "detail": "17 attributed, 2 pending state review; bounded public crawl. 21 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:29:42+05:30",
+      "dated_metadata": 95,
       "errors": []
     },
     "india-today-ne": {
       "status": "collected (partial)",
-      "detail": "15 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-06T19:54:17+05:30",
+      "detail": "14 attributed, 0 pending state review; bounded public crawl. 15 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:29:43+05:30",
       "dated_metadata": 53,
+      "errors": []
+    },
+    "mokokchung-times": {
+      "status": "none found in crawl",
+      "detail": "29 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-06T21:29:44+05:30",
+      "dated_metadata": 29,
+      "errors": [
+        "HTTP 404",
+        "source time budget reached"
+      ]
+    },
+    "eastmojo": {
+      "status": "collected (partial)",
+      "detail": "4 attributed, 1 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-06T21:29:47+05:30",
+      "dated_metadata": 81,
       "errors": []
     }
   }
