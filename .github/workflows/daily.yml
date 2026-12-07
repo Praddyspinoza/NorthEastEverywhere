@@ -1,15 +1,18 @@
 name: Collect Northeast daily edition
 on:
   schedule:
-    - cron: '5 5 * * *' # 10:35 IST
-    - cron: '35 6 * * *' # 12:05 IST
-    - cron: '45 7 * * *' # 13:15 IST, final pre-deadline collection
-    - cron: '35 8 * * *' # 14:05 IST, cutoff reconciliation
+    # Redundant early runs allow for observed multi-hour GitHub cron delays.
+    - cron: '35 20 * * *' # 02:05 IST
+    - cron: '5 22 * * *'  # 03:35 IST
+    - cron: '25 23 * * *' # 04:55 IST
+    - cron: '35 7 * * *'  # 13:05 IST
+    - cron: '35 8 * * *'  # 14:05 IST
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/daily.yml'
+      - 'ops/refresh-request.json'
       - 'collect.py'
       - 'build_pdf.py'
       - 'daily_service.py'
@@ -23,12 +26,12 @@ concurrency:
   group: northeast-daily
   cancel-in-progress: false
 jobs:
-  publish:
+  collect:
     runs-on: ubuntu-latest
     timeout-minutes: 35
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      edition: ${{ steps.archive.outputs.edition }}
+      generated_at: ${{ steps.archive.outputs.generated_at }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,6 +39,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
       - name: Install PDF rendering dependencies
         run: sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0 fonts-noto-core fonts-dejavu-core
       - run: pip install -r requirements.txt
@@ -45,12 +49,32 @@ jobs:
         run: |
           python -m py_compile collect.py build_pdf.py daily_service.py
           python daily_service.py --collect-publish
-      - name: Archive daily edition in repository
+      - name: Validate and archive daily edition
+        id: archive
         run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          d=json.loads(Path('data/latest.json').read_text())
+          assert d['edition']==datetime.now(ZoneInfo('Asia/Kolkata')).date().isoformat(), 'Edition is not today'
+          assert d['articles'], 'No attributed reports'
+          assert Path('data/pdfs',d['edition']+'.pdf').read_bytes().startswith(b'%PDF-'), 'Missing PDF'
+          assert d['edition'] in json.loads(Path('data/manifest.json').read_text()), 'Archive missing'
+          PY
           git config user.name 'northeast-news-bot'
           git config user.email 'northeast-news-bot@users.noreply.github.com'
           git add data
-          if ! git diff --cached --quiet; then git commit -m "Publish Northeast daily edition"; git push; fi
+          if ! git diff --cached --quiet; then git commit -m "Publish Northeast daily edition"; fi
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            git fetch origin main
+            git rebase origin/main || exit 1
+            sleep 3
+          done
+          python -c 'import json; d=json.load(open("data/latest.json")); print("edition="+d["edition"]); print("generated_at="+d["generated_at"])' >> "$GITHUB_OUTPUT"
       - name: Prepare static Pages deployment
         run: |
           mkdir -p site
@@ -60,5 +84,51 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Allow Pages artifact to become visible
+        run: sleep 15
       - uses: actions/deploy-pages@v4
         id: deployment
+        continue-on-error: true
+      - name: Retry transient deployment failure
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 35
+      - uses: actions/deploy-pages@v4
+        if: steps.deployment.outcome == 'failure'
+        id: retry
+        continue-on-error: true
+      - name: Verify public edition and PDF
+        env:
+          EDITION: ${{ needs.collect.outputs.edition }}
+          GENERATED_AT: ${{ needs.collect.outputs.generated_at }}
+        run: |
+          python - <<'PY'
+          import json, os, time, urllib.request
+          from datetime import datetime
+          from urllib.parse import quote
+          base='https://praddyspinoza.github.io/NorthEastEverywhere/data/'
+          target=os.environ['EDITION']
+          generated=datetime.fromisoformat(os.environ['GENERATED_AT'])
+          for attempt in range(12):
+              try:
+                  suffix='?verify='+str(int(time.time()))
+                  with urllib.request.urlopen(base+'latest.json'+suffix,timeout=12) as res:
+                      d=json.load(res)
+                  assert d['edition']==target and datetime.fromisoformat(d['generated_at'])>=generated and d['articles'], 'Public edition is still behind'
+                  req=urllib.request.Request(base+'pdfs/'+quote(target)+'.pdf'+suffix,headers={'Range':'bytes=0-4'})
+                  with urllib.request.urlopen(req,timeout=15) as res:
+                      assert res.read(5)==b'%PDF-', 'PDF unavailable'
+                  print('Public verification successful:',target,len(d['articles']),'reports',d['generated_at'])
+                  break
+              except Exception as exc:
+                  print('Public verification attempt',attempt+1,':',exc,flush=True)
+                  if attempt==11:raise
+                  time.sleep(15)
+          PY
