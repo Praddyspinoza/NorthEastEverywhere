@@ -1,11 +1,2080 @@
 {
   "edition": "2026-12-08",
   "mode": "collected",
-  "generated_at": "2026-12-08T03:40:02+05:30",
+  "generated_at": "2026-12-08T12:28:08+05:30",
   "cutoff": "2026-12-08T14:00:00+05:30",
-  "collected_through": "2026-12-08T03:36:02.289225+05:30",
-  "window": "07 Dec 2026 14:00 to 08 Dec 2026 03:36 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
+  "collected_through": "2026-12-08T12:23:21.745509+05:30",
+  "window": "07 Dec 2026 14:00 to 08 Dec 2026 12:23 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
   "articles": [
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya textbook cash transfer: Education Secy says CM and Minister decided in his absence, Minister says it was a collective decision",
+      "url": "https://www.indiatodayne.in/meghalaya/story/meghalaya-textbook-cash-transfer-education-secy-says-cm-and-minister-decided-in-his-absence-minister-says-it-was-a-collective-decision-1484966-2026-12-08",
+      "published": "2026-12-08T12:21:17+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Mizoram",
+        "Nagaland"
+      ],
+      "title": "Mizoram, Nagaland explore cooperation in tourism and allied sectors at Hornbill Festival",
+      "url": "https://nenow.in/north-east-news/mizoram/mizoram-nagaland-explore-cooperation-in-tourism-and-allied-sectors-at-hornbill-festival.html",
+      "published": "2026-12-08T12:20:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam",
+        "Tripura"
+      ],
+      "title": "Tripura CM takes Assam rail demands to PM Modi, seeks Vande Bharat to Guwahati",
+      "url": "https://assamtribune.com/north-east/tripura-cm-takes-assam-rail-demands-to-pm-modi-seeks-vande-bharat-to-guwahati-1623716",
+      "published": "2026-12-08T12:19:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: Lumding residents raise concerns over specialist shortage, medical facilities at government hospital",
+      "url": "https://www.indiatodayne.in/assam/story/assam-lumding-residents-raise-concerns-over-specialist-shortage-medical-facilities-at-government-hospital-1484961-2026-12-08",
+      "published": "2026-12-08T12:12:07+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "North East India News and Updates | Sentinel Assam",
+      "url": "https://www.sentinelassam.com/north-east-india-news",
+      "published": "2026-12-08T12:12:05.554000+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: Dhubri’s Nrityangan Debuts at Cooch Behar Raax Mela",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-dhubris-nrityangan-debuts-at-cooch-behar-raax-mela",
+      "published": "2026-12-08T12:12:05+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "The Hornbill Festival: Where cultural heritage meets wildlife conservation",
+      "url": "https://www.sentinelassam.com/more-news/editorial/the-hornbill-festival-where-cultural-heritage-meets-wildlife-conservation",
+      "published": "2026-12-08T12:08:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Career 2026 : Apply for Asst Prof, JA, LA in Progati College",
+      "url": "https://nenow.in/assam-career/assam-career-2026-apply-for-asst-prof-ja-la-in-progati-college.html",
+      "published": "2026-12-08T12:07:05+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Dibrugarh Car Accident Kills Four; Weapons and Ropes Found in Car",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/dibrugarh-car-accident-kills-four-weapons-and-ropes-found-in-car",
+      "published": "2026-12-08T12:04:46+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "A decisive push for flood plain zoning in Assam",
+      "url": "https://www.sentinelassam.com/more-news/editorial/a-decisive-push-for-flood-plain-zoning-in-assam",
+      "published": "2026-12-08T12:04:42+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "Woman among four injured in stabbing incident in Guwahati's Beltola; accused absconding",
+      "url": "https://www.indiatodayne.in/assam/story/woman-among-four-injured-in-stabbing-incident-in-guwahatis-beltola-accused-absconding-1484955-2026-12-08",
+      "published": "2026-12-08T12:03:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: Bihubar flood victims still struggle to rebuild their lives",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-bihubar-flood-victims-still-struggle-to-rebuild-their-lives",
+      "published": "2026-12-08T11:58:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam's Tribal Councils Push for Constitutional Status Amid Sixth Schedule Discussions",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assams-tribal-councils-push-for-constitutional-status-amid-sixth-schedule-discussions",
+      "published": "2026-12-08T11:55:39+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Two arrested, six cattle heads rescued from modified vehicle in Digboi",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/two-arrested-six-cattle-heads-rescued-from-modified-vehicle-in-digboi",
+      "published": "2026-12-08T11:51:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "Zubeen Garg death case: No bail for Shyamkanu, Siddharth for 6 months; SC sets condition for fresh plea",
+      "url": "https://www.indiatodayne.in/assam/story/zubeen-garg-death-case-no-bail-for-shyamkanu-siddharth-for-6-months-sc-sets-condition-for-fresh-plea-1484943-2026-12-08",
+      "published": "2026-12-08T11:49:48+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Dawa ka JNC ban pynbun ïa ka CA ha East Jaiñtia, namar ka jingshah ktah haduh 400 hectare ki jaka khlaw",
+      "url": "https://mawphor.com/dawa-ka-jnc-ban-pynbun-ia-ka-ca-ha-east-jaintia-namar-ka-jingshah-ktah-haduh-400-hectare-ki-jaka-khlaw",
+      "published": "2026-12-08T11:48:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Pynkhreh ka Voice of the People Party ïa ka rai jong ka JAC ban ïakhih tyngeh ban pynsangeh ïa ka Ropeway",
+      "url": "https://mawphor.com/pynkhreh-ka-voice-of-the-people-party-ia-ka-rai-jong-ka-jac-ban-iakhih-tyngeh-ban-pynsangeh-ia-ka-ropeway",
+      "published": "2026-12-08T11:47:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Ki masi kiba rung sha jylla ki dei ban ot doh hapoh jylla, ym ban shalan sha Bangladesh: BAM",
+      "url": "https://mawphor.com/ki-masi-kiba-rung-sha-jylla-ki-dei-ban-ot-doh-hapoh-jylla-ym-ban-shalan-sha-bangladesh-bam",
+      "published": "2026-12-08T11:46:37+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Hapdeng ka jingiphuh iphieng kut noh ka MEGNOR Cultural Festival ha Marngar, pynhap pyrda u MLA Nongpoh",
+      "url": "https://mawphor.com/hapdeng-ka-jingiphuh-iphieng-kut-noh-ka-megnor-cultural-festival-ha-marngar-pynhap-pyrda-u-mla-nongpoh",
+      "published": "2026-12-08T11:45:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Arunachal Pradesh",
+        "Assam"
+      ],
+      "title": "Arunachal-Assam Downstream Alliance backs NHPC vehicle blockade, warns of wider protests against Dibang project",
+      "url": "https://nenow.in/north-east-news/assam/arunachal-assam-downstream-alliance-backs-nhpc-vehicle-blockade-warns-of-wider-protests-against-dibang-project.html",
+      "published": "2026-12-08T11:45:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Da ka buit thymmai ai jinghikai ka MFEC kumno ban ïada ïa ki mar rep na ka jingpyut kloi",
+      "url": "https://mawphor.com/da-ka-buit-thymmai-ai-jinghikai-ka-mfec-kumno-ban-iada-ia-ki-mar-rep-na-ka-jingpyut-kloi",
+      "published": "2026-12-08T11:44:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Maham u DC ïaki kali kit masi ban pynbiang ïa ki kot ki sla haba rung sha ka district",
+      "url": "https://mawphor.com/maham-u-dc-iaki-kali-kit-masi-ban-pynbiang-ia-ki-kot-ki-sla-haba-rung-sha-ka-district",
+      "published": "2026-12-08T11:44:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "BTC bypoll: BJP names Rangja Basumatary for Darangajuli, completes NDA line-up",
+      "url": "https://assamtribune.com/assam/btc-bypoll-bjp-names-rangja-basumatary-for-darangajuli-completes-nda-line-up-1623715",
+      "published": "2026-12-08T11:43:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Laitlan ki masi ba rung sha ka jylla, yn hiar madan ka kynhun shoh doh masi ban talasi",
+      "url": "https://mawphor.com/laitlan-ki-masi-ba-rung-sha-ka-jylla-yn-hiar-madan-ka-kynhun-shoh-doh-masi-ban-talasi",
+      "published": "2026-12-08T11:43:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Sngewkhia ki bor synshar ba sdang ka jingthang pathar ïa ki khlaw ki btap",
+      "url": "https://mawphor.com/sngewkhia-ki-bor-synshar-ba-sdang-ka-jingthang-pathar-ia-ki-khlaw-ki-btap-2",
+      "published": "2026-12-08T11:42:52+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "barak-bulletin",
+      "states": [
+        "Assam",
+        "Mizoram"
+      ],
+      "title": "Pushpa-Style Smuggling Bid Foiled at Assam-Mizoram Border, Two Arrested",
+      "url": "https://barakbulletin.com/pushpa-style-smuggling-bid-foiled-at-assam-mizoram-border-two-arrested",
+      "published": "2026-12-08T11:42:24+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Ka Dorbar Kyrpang ka Jylla la 09tarik halor ka phiah constituency bad bhah kyrpang ki kynthei",
+      "url": "https://mawphor.com/ka-dorbar-kyrpang-ka-jylla-la-09tarik-halor-ka-phiah-constituency-bad-bhah-kyrpang-ki-kynthei",
+      "published": "2026-12-08T11:42:06+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Plie u CEM ïa ka jaka jngohkai ha Bishop bad Beadon Falls, angnud ban ïatreilang bad ka Dorbar Shnong",
+      "url": "https://mawphor.com/plie-u-cem-ia-ka-jaka-jngohkai-ha-bishop-bad-beadon-falls-angnud-ban-iatreilang-bad-ka-dorbar-shnong",
+      "published": "2026-12-08T11:41:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "La Seng ïa ka War Jaiñtia Development Forum, ban pynroi ïa ka kam jngohkai pyrthei ha ka thaiñ",
+      "url": "https://mawphor.com/la-seng-ia-ka-war-jaintia-development-forum-ban-pynroi-ia-ka-kam-jngohkai-pyrthei-ha-ka-thain",
+      "published": "2026-12-08T11:40:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mawphor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Khot thep kyrteng ka NPP ïa ki kyrtong ba kwah ïa ai reng ha ka election MDC sha ka GHADC",
+      "url": "https://mawphor.com/khot-thep-kyrteng-ka-npp-ia-ki-kyrtong-ba-kwah-ia-ai-reng-ha-ka-election-mdc-sha-ka-ghadc",
+      "published": "2026-12-08T11:40:17+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "ATASU demands reclamation of land around Talatal Ghar, other historic sites in Sivasagar",
+      "url": "https://assamtribune.com/assam/atasu-demands-reclamation-of-land-around-talatal-ghar-other-historic-sites-in-sivasagar-1623714",
+      "published": "2026-12-08T11:31:10+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Two Solar Eclipses to Occur in February and August 2027, With Partial Visibility Across India",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/two-solar-eclipses-to-occur-in-february-and-august-2027-with-partial-visibility-across-india",
+      "published": "2026-12-08T11:29:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "GPS study reveals vast seasonal movement of elephants across Assam's Sonitpur",
+      "url": "https://www.indiatodayne.in/assam/story/gps-study-reveals-vast-seasonal-movement-of-elephants-across-assams-sonitpur-1484926-2026-12-08",
+      "published": "2026-12-08T11:27:13+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Nine Meghalaya teams selected for National Children’s Science Congress in Raipur",
+      "url": "https://hubnetwork.in/nine-meghalaya-teams-selected-for-national-childrens-science-congress-in-raipur",
+      "published": "2026-12-08T11:27:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Cultural performances, war cry competition mark Day 7 at Kisama",
+      "url": "https://nagalandpost.com/cultural-performances-war-cry-competition-mark-day-7-at-kisama",
+      "published": "2026-12-08T11:23:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "title": "নিচামুক্তি কেন্দ্ৰৰ পৰা ৰহস্যজনকভাৱে সন্ধানহীন ৪০ বছৰীয়া ব্যক্তি: উত্তপ্ত অৰুণাচল",
+      "url": "https://assam.nenow.in/deomali-rehab-centre-incident-arunachal-unrest-follows-the-disappearance-of-40-year-old-nali-wotei-from-a-rehabilitation-centre-on-november-5",
+      "published": "2026-12-08T11:22:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Abhijeet Bhattacharya's Nalbari Raas Performance Disrupted After 'Zubeen' Chants",
+      "url": "https://www.sentinelassam.com/breakingnews/abhijeet-bhattacharyas-nalbari-raas-performance-disrupted-after-zubeen-chants",
+      "published": "2026-12-08T11:22:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "Lakhimpur MLA Manab Deka announces land pattas for 39,284 NC village families",
+      "url": "https://assamtribune.com/lakhimpur-mla-manab-deka-announces-land-pattas-for-39284-nc-village-families",
+      "published": "2026-12-08T11:19:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "‘The Big Bang’ draws crowds at Hornbill Festival",
+      "url": "https://nagalandpost.com/the-big-bang-draws-crowds-at-hornbill-festival",
+      "published": "2026-12-08T11:19:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "IFL: Chanmari stun Nagaland Utd 3-2",
+      "url": "https://nagalandpost.com/ifl-chanmari-stun-nagaland-utd-3-2",
+      "published": "2026-12-08T11:17:42+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Nagaland 10K Great Hornbill Rundraws athletes from across India",
+      "url": "https://nagalandpost.com/nagaland-10k-great-hornbill-rundraws-athletes-from-across-india",
+      "published": "2026-12-08T11:17:13+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Hornbill Grand Slam Pickleball C’ship concludes in Kohima",
+      "url": "https://nagalandpost.com/hornbill-grand-slam-pickleball-cship-concludes-in-kohima",
+      "published": "2026-12-08T11:16:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "title": "PM POSHAN scheme allegedly fails to reach five remote Puroik villages in Arunachal's Bichom",
+      "url": "https://www.indiatodayne.in/arunachal-pradesh/video/pm-poshan-scheme-allegedly-fails-to-reach-five-remote-puroik-villages-in-arunachals-bichom-1484919-2026-12-08",
+      "published": "2026-12-08T11:15:34+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam distributes over 3.68 crore free textbooks to 50 lakh students in 18 languages",
+      "url": "https://www.indiatodayne.in/assam/story/assam-distributes-over-368-crore-free-textbooks-to-50-lakh-students-in-18-languages-1484914-2026-12-08",
+      "published": "2026-12-08T11:13:34+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "WGH forms district task force to contain measles outbreak in Kamagre",
+      "url": "https://hubnetwork.in/wgh-forms-district-task-force-to-contain-measles-outbreak-in-kamagre",
+      "published": "2026-12-08T11:12:40+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "title": "Violence erupts in Arunachal's Tirap over missing man, rehab centre torched",
+      "url": "https://assamtribune.com/north-east/violence-erupts-in-arunachals-tirap-over-missing-man-rehab-centre-torched-1623712",
+      "published": "2026-12-08T11:12:34+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "KDCA kicks off inter-club cricket tournament in Kiphire",
+      "url": "https://nagalandpost.com/kdca-kicks-off-inter-club-cricket-tournament-in-kiphire",
+      "published": "2026-12-08T11:12:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: Four killed in car accident near Selengpool in Dibrugarh",
+      "url": "https://nenow.in/north-east-news/assam/assam-four-killed-in-car-accident-near-selengpool-in-dibrugarh.html",
+      "published": "2026-12-08T11:10:47+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Mizoram"
+      ],
+      "title": "Mizoram govt defends Rs 10 crore transformer purchase, rejects Congress demand for CBI probe",
+      "url": "https://www.indiatodayne.in/mizoram/story/mizoram-govt-defends-rs-10-crore-transformer-purchase-rejects-congress-demand-for-cbi-probe-1484910-2026-12-08",
+      "published": "2026-12-08T11:07:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "Dibrugarh diocese strips arrested priest of church duties over POCSO case",
+      "url": "https://assamtribune.com/assam/dibrugarh-diocese-strips-arrested-priest-of-church-duties-over-pocso-case-1623711",
+      "published": "2026-12-08T11:06:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [
+        "Mizoram"
+      ],
+      "title": "G.I.G Motors in December-ah lirthei 660 hralh hman an tum",
+      "url": "https://theaizawlpost.org/g-i-g-motors-in-december-ah-lirthei-660-hralh-hman-an-tum",
+      "published": "2026-12-08T11:06:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Police Seize 110 Kg Cannabis Worth ₹11 Lakh in Mazbat, Arrest One",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-police-seize-110-kg-cannabis-worth-11-lakh-in-mazbat-arrest-one",
+      "published": "2026-12-08T11:05:24+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Journalist Indira Laisram’s debut book highlights story of first Manipuri to settle in Australia’s Victoria",
+      "url": "https://www.indiatodayne.in/manipur/story/journalist-indira-laisrams-debut-book-highlights-story-of-first-manipuri-to-settle-in-australias-victoria-1484907-2026-12-08",
+      "published": "2026-12-08T11:03:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Gunfight in Manipur’s Ukhrul, one injured",
+      "url": "https://nagalandpost.com/gunfight-in-manipurs-ukhrul-one-injured",
+      "published": "2026-12-08T10:59:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "Two-day-old newborn dies after discharge from Tezpur Medical College Hospital, family alleges medical negligence",
+      "url": "https://www.indiatodayne.in/assam/story/two-day-old-newborn-dies-after-discharge-from-tezpur-medical-college-hospital-family-alleges-medical-negligence-1484891-2026-12-08",
+      "published": "2026-12-08T10:58:30+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya BJP leader writes to WB CM seeking probe into attacks on Christians",
+      "url": "https://nagalandpost.com/meghalaya-bjp-leader-writes-to-wb-cm-seeking-probe-into-attacks-on-christians",
+      "published": "2026-12-08T10:58:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Tripura"
+      ],
+      "title": "Tushar Kanti elected new Agartala mayor",
+      "url": "https://nagalandpost.com/tushar-kanti-elected-new-agartala-mayor",
+      "published": "2026-12-08T10:57:30+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "title": "Arunachal Student unions allege fund diversion in road project",
+      "url": "https://nagalandpost.com/arunachal-student-unions-allege-fund-diversion-in-road-project",
+      "published": "2026-12-08T10:57:10+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Sikkim"
+      ],
+      "title": "Sikkim launches state-level census portal",
+      "url": "https://nagalandpost.com/sikkim-launches-state-level-census-portal",
+      "published": "2026-12-08T10:56:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Eight Kuki-Zomi, Hmar MLAs attend assembly session",
+      "url": "https://nagalandpost.com/eight-kuki-zomi-hmar-mlas-attend-assembly-session",
+      "published": "2026-12-08T10:56:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "regional"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya govt defends Shillong ropeway project, urges JAC chief to end fast",
+      "url": "https://assamtribune.com/north-east/meghalaya-govt-defends-shillong-ropeway-project-urges-jac-chief-to-end-fast-1623710",
+      "published": "2026-12-08T10:55:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Beyond Hornbill: Why Nagaland needsa year-round concert tourism strategy",
+      "url": "https://nagalandpost.com/beyond-hornbill-why-nagaland-needsa-year-round-concert-tourism-strategy",
+      "published": "2026-12-08T10:53:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Homen Borgohain at Dimapur Namghar: A memory etched in time",
+      "url": "https://nagalandpost.com/homen-borgohain-at-dimapur-namghar-a-memory-etched-in-time",
+      "published": "2026-12-08T10:52:24+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "NEEPCO donates ambulance to Sungro PHC",
+      "url": "https://nagalandpost.com/neepco-donates-ambulance-to-sungro-phc",
+      "published": "2026-12-08T10:50:48+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "DPDB meetings held in Tuensang, Mon",
+      "url": "https://nagalandpost.com/dpdb-meetings-held-in-tuensang-mon",
+      "published": "2026-12-08T10:50:10+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Kiphire officials inspect settlement sites",
+      "url": "https://nagalandpost.com/kiphire-officials-inspect-settlement-sites",
+      "published": "2026-12-08T10:49:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "ED arrests Guwahati businessman in Rs 40.83-Cr laundering case, gets 7-day custody",
+      "url": "https://assamtribune.com/guwahati/ed-arrests-guwahati-businessman-in-rs-4083-cr-laundering-case-gets-7-day-custody-1623709",
+      "published": "2026-12-08T10:48:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "STINER-TFC completes outreach in all Nagaland districts",
+      "url": "https://nagalandpost.com/stiner-tfc-completes-outreach-in-all-nagaland-districts",
+      "published": "2026-12-08T10:48:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Hornbill night carnival boosts local entrepreneurs",
+      "url": "https://nagalandpost.com/hornbill-night-carnival-boosts-local-entrepreneurs",
+      "published": "2026-12-08T10:47:45+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "A bizarre 'Bidaai': Assam villagers sing 'biya naam' before handing woman to police",
+      "url": "https://www.indiatodayne.in/assam/video/a-bizarre-bidaai-assam-villagers-sing-biya-naam-before-handing-woman-to-police-1484900-2026-12-08",
+      "published": "2026-12-08T10:47:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "FGN terminates two Naga Army personnel",
+      "url": "https://nagalandpost.com/fgn-terminates-two-naga-army-personnel",
+      "published": "2026-12-08T10:46:10+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "NSCN/GPRN-K (Michael) marks 1st Foundation Day",
+      "url": "https://nagalandpost.com/nscn-gprn-k-michael-marks-1st-foundation-day",
+      "published": "2026-12-08T10:45:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "GPRN/NNC (AB) warns against illegal collections",
+      "url": "https://nagalandpost.com/gprn-nnc-ab-warns-against-illegal-collections",
+      "published": "2026-12-08T10:45:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Himanta Biswa Sarma Arrives in Tokyo for Four-Day Japan Visit to Boost Assam Investments",
+      "url": "https://www.sentinelassam.com/breakingnews/himanta-biswa-sarma-arrives-in-tokyo-for-four-day-japan-visit-to-boost-assam-investments",
+      "published": "2026-12-08T10:44:02+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: Students shine in literary and cultural contests at Bodoland Book Fair 2026",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-students-shine-in-literary-and-cultural-contests-at-bodoland-book-fair-2026",
+      "published": "2026-12-08T10:37:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Prepares for National Lok Adalat on December 12 to Address Civil and Criminal Cases",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-prepares-for-national-lok-adalat-on-december-12-to-address-civil-and-criminal-cases",
+      "published": "2026-12-08T10:37:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam to observe zero maternal death week from Dec 10, focus on high-risk pregnancies",
+      "url": "https://assamtribune.com/assam/assam-to-observe-zero-maternal-death-week-from-dec-10-focus-on-high-risk-pregnancies-1623708",
+      "published": "2026-12-08T10:35:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Mizoram",
+        "Nagaland"
+      ],
+      "title": "Nagaland, Mizoram explore tourism cooperation",
+      "url": "https://nagalandpost.com/nagaland-mizoram-explore-tourism-cooperation",
+      "published": "2026-12-08T10:34:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "8 students selected for National Children’s Science Congress",
+      "url": "https://nagalandpost.com/8-students-selected-for-national-childrens-science-congress",
+      "published": "2026-12-08T10:34:03+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "2nd International Hornbill Festival, Mon Edition from Dec 8 to 10",
+      "url": "https://nagalandpost.com/2nd-international-hornbill-festival-mon-edition-from-dec-8-to-10",
+      "published": "2026-12-08T10:33:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Supreme Court Restores Criminal Proceedings Against Diganta Borah, Indranil Barua",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/supreme-court-restores-criminal-proceedings-against-diganta-barah-indranil-barua",
+      "published": "2026-12-08T10:32:54+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Assam"
+      ],
+      "title": "SC sets aside Gauhati HC orders, revives complaint against two Assam police officers",
+      "url": "https://nenow.in/north-east-news/assam/sc-sets-aside-gauhati-hc-orders-revives-complaint-against-two-assam-police-officers.html",
+      "published": "2026-12-08T10:30:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Wokha 150 celebration deferred to December 16",
+      "url": "https://nagalandpost.com/wokha-150-celebration-deferred-to-december-16",
+      "published": "2026-12-08T10:29:14+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "DRI flags Guwahati Airport in growing hydroponic cannabis smuggling network",
+      "url": "https://assamtribune.com/north-east/dri-flags-guwahati-airport-in-growing-hydroponic-cannabis-smuggling-network-1623707",
+      "published": "2026-12-08T10:25:40+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya",
+        "Nagaland"
+      ],
+      "title": "Amy Marak wins Ladies Category at Nagaland rally; Natash Gurung claims SUV title",
+      "url": "https://hubnetwork.in/amy-marak-wins-ladies-category-at-nagaland-rally-natash-gurung-claims-suv-title",
+      "published": "2026-12-08T10:23:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Governor stresses preservation, promotion of Naga weaving heritage",
+      "url": "https://nagalandpost.com/governor-stresses-preservation-promotion-of-naga-weaving-heritage",
+      "published": "2026-12-08T10:23:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam CM lands in Tokyo on 4-day Japan visit to explore investment opportunities",
+      "url": "https://www.morungexpress.com/assam-cm-lands-in-tokyo-on-4-day-japan-visit-to-explore-investment-opportunities",
+      "published": "2026-12-08T10:23:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Konyak CSOs vow zero tolerance on drug trafficking",
+      "url": "https://nagalandpost.com/konyak-csos-vow-zero-tolerance-on-drug-trafficking",
+      "published": "2026-12-08T10:22:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Manipur"
+      ],
+      "title": "83 students, one teacher: Manipur panel issues final warning to Imphal school",
+      "url": "https://www.indiatodayne.in/manipur/story/83-students-one-teacher-manipur-panel-issues-final-warning-to-imphal-school-1484887-2026-12-08",
+      "published": "2026-12-08T10:22:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Chanmari FC Stun League Leaders Nagaland United SC 3-2 in Hornbill Clash",
+      "url": "https://www.sentinelassam.com/sports-news/chanmari-fc-stun-league-leaders-nagaland-united-sc-3-2-in-hornbill-clash",
+      "published": "2026-12-08T10:19:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Police ban drones near VVIP venue in Kohima",
+      "url": "https://nagalandpost.com/police-ban-drones-near-vvip-venue-in-kohima",
+      "published": "2026-12-08T10:15:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "NSF urges NLA resolution against Vande Mataram mandate",
+      "url": "https://nagalandpost.com/nsf-urges-nla-resolution-against-vande-mataram-mandate",
+      "published": "2026-12-08T10:15:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "KIN flags exclusion of 4 tribes from indigenous list",
+      "url": "https://nagalandpost.com/kin-flags-exclusion-of-4-tribes-from-indigenous-list",
+      "published": "2026-12-08T10:15:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Allegations of poor quality materials, works under RDSS",
+      "url": "https://nagalandpost.com/allegations-of-poor-quality-materials-works-under-rdss",
+      "published": "2026-12-08T10:14:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "ABA Announces U-13 Squad for 38th Sub-Junior National Badminton Championship",
+      "url": "https://www.sentinelassam.com/sports-news/local-sports/aba-announces-u-13-squad-for-38th-sub-junior-national-badminton-championship",
+      "published": "2026-12-08T10:13:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "PSC, PH raise concern over use of Phom shawl",
+      "url": "https://nagalandpost.com/psc-ph-raise-concern-over-use-of-phom-shawl",
+      "published": "2026-12-08T10:13:08+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Legend Sporting, Dakshin Kamrup Register Convincing Wins in RP Barooah Masters T20 Cricket Tournament",
+      "url": "https://www.sentinelassam.com/sports-news/local-sports/legend-sporting-dakshin-kamrup-register-convincing-wins-in-rp-barooah-masters-t20-cricket-tournament",
+      "published": "2026-12-08T10:11:45+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "OPINION | VPP’s Politics of Protest: When every public agitation becomes Ardent Basaiawmoit’s personal political stage",
+      "url": "https://hubnetwork.in/opinion-vpps-politics-of-protest-when-every-public-agitation-becomes-ardent-basaiawmoits-personal-political-stage",
+      "published": "2026-12-08T10:10:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "NFRSA Beat Girijananda SC 3-1, DBI SC Edge JWLWI United in Guwahati Football League",
+      "url": "https://www.sentinelassam.com/sports-news/local-sports/nfrsa-beat-girijananda-sc-3-1-dbi-sc-edge-jwlwi-united-in-guwahati-football-league",
+      "published": "2026-12-08T10:09:14+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Thadou Inpi Manipur seeks FIR against CoTU leader over alleged threats to Christmas event invitees",
+      "url": "https://nenow.in/north-east-news/manipur/thadou-inpi-manipur-seeks-fir-against-cotu-leader-over-alleged-threats-to-christmas-event-invitees.html",
+      "published": "2026-12-08T09:55:19+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Hornbill Festival Draws Over 1.53 Lakh Visitors in First Six Days at Kisama",
+      "url": "https://www.sentinelassam.com/more-news/entertainment/hornbill-festival-draws-over-153-lakh-visitors-in-first-six-days-at-kisama",
+      "published": "2026-12-08T09:54:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Greater Baghmara Water Supply Scheme Phase-II-na kam ka·ani bidingo PHE Minister Marcuise N. Marak Sombar salo biap-a·damona re·ange nirok sandienga.",
+      "url": "https://theshillongtimes.com/2026/12/08/greater-baghmara-water-supply-scheme-phase-ii-na-kam-ka%c2%b7ani-bidingo-phe-minister-marcuise-n-marak-sombar-salo-biap-a%c2%b7damona-re%c2%b7ange-nirok-sandienga",
+      "published": "2026-12-08T09:47:46+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Greater Baghmara Water Supply Scheme-ni kamrangko PHE Minister nirokea",
+      "url": "https://theshillongtimes.com/2026/12/08/greater-baghmara-water-supply-scheme-ni-kamrangko-phe-minister-nirokea",
+      "published": "2026-12-08T09:42:55+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [
+        "Assam"
+      ],
+      "title": "বলীউদৰ শিল্পী অভিজিৎ ভট্টাচাৰ্যক লৈ নাৰাজ দৰ্শক",
+      "url": "https://www.asomiyapratidin.in/homepage/nalbari-rass-abhijeet-bhttacharjee-news-12875630",
+      "published": "2026-12-08T09:35:14+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [
+        "Assam"
+      ],
+      "title": "Poor demarcation, settlements complicate Assam Accord’s tribal land safeguards",
+      "url": "https://assamtribune.com/poor-demarcation-settlements-complicate-assam-accords-tribal-land-safeguards",
+      "published": "2026-12-08T09:32:48+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [],
+      "title": "ভাইৰেল হোৱাৰ উন্মাদনাত জীৱনক লৈ খেলা! ৰখাই থোৱা ৰে’লৰ ইঞ্জিনত উঠি নাচিলে মহিলাই",
+      "url": "https://assam.nenow.in/samastipur-railway-reel-video-rpf-seeks-action-after-a-woman-danced-on-a-parked-train-engine-near-25000-volt-overhead-wires",
+      "published": "2026-12-08T09:31:17+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "regional"
+    },
+    {
+      "source": "imphal-free-press",
+      "states": [
+        "Manipur",
+        "Sikkim"
+      ],
+      "title": "Brahmaputra Board Takes Up Sikkim Glacial Lake Study and Imphal West Ponds, Jal Shakti Ministry Says",
+      "url": "https://www.ifp.co.in/brahmaputra-board-89th-meeting",
+      "published": "2026-12-08T09:22:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya: CJP backs JAC protest against proposed Shillong Peak ropeway, calls for public consent",
+      "url": "https://nenow.in/north-east-news/meghalaya/meghalaya-cjp-backs-jac-protest-against-proposed-shillong-ropeway-project.html",
+      "published": "2026-12-08T09:21:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Hornbill Festival: Cultural troupes from 7 Northeastern states showcase rich heritage",
+      "url": "https://www.sentinelassam.com/north-east-india-news/nagaland-news/hornbill-festival-cultural-troupes-from-7-northeastern-states-showcase-rich-heritage",
+      "published": "2026-12-08T09:15:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Assam"
+      ],
+      "title": "Three killed, one critical in Dibrugarh road accident; sword, machete recovered from car",
+      "url": "https://hubnetwork.in/three-killed-one-critical-in-dibrugarh-road-accident-sword-machete-recovered-from-car",
+      "published": "2026-12-08T09:13:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya: Complaint Filed Over Alleged Rs 20-Lakh Bounty Threat on CM Conrad Sangma",
+      "url": "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/meghalaya-complaint-filed-over-alleged-rs-20-lakh-bounty-threat-on-cm-conrad-sangma",
+      "published": "2026-12-08T09:12:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Manipur Security Forces Arrest Seven Militants, Three Drug Peddlers in Separate Operations",
+      "url": "https://www.sentinelassam.com/north-east-india-news/manipur/manipur-security-forces-arrest-seven-militants-three-drug-peddlers-in-separate-operations",
+      "published": "2026-12-08T09:09:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "title": "Pema Khandu Urges Public Support for Armed Forces Personnel, Veterans on Flag Day",
+      "url": "https://www.sentinelassam.com/north-east-india-news/arunachal-news/pema-khandu-urges-public-support-for-armed-forces-personnel-veterans-on-flag-day",
+      "published": "2026-12-08T09:05:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya: VPP demands scrapping of Rs 151-crore Lum Shyllong project",
+      "url": "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/meghalaya-vpp-demands-scrapping-of-rs-151-crore-lum-shyllong-project",
+      "published": "2026-12-08T09:02:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Tripura"
+      ],
+      "title": "Tripura: Tushar Bhattacharjee Takes Charge as Agartala Mayor, Seema Debnath Named Deputy",
+      "url": "https://www.sentinelassam.com/north-east-india-news/tripura-news/tripura-tushar-bhattacharjee-takes-charge-as-agartala-mayor-seema-debnath-named-deputy",
+      "published": "2026-12-08T08:59:40+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Don’t target officers without facts, decision is government’s: Meghalaya education minister",
+      "url": "https://hubnetwork.in/dont-target-officers-without-facts-decision-is-governments-meghalaya-education-minister",
+      "published": "2026-12-08T08:58:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "title": "40 players from nine districts compete in Arunachal state-level snooker championship",
+      "url": "https://www.indiatodayne.in/arunachal-pradesh/story/40-players-from-nine-districts-compete-in-arunachal-state-level-snooker-championship-1484858-2026-12-08",
+      "published": "2026-12-08T08:55:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya Assembly to Hold Special Session on December 9 for Women’s Reservation Bill",
+      "url": "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/meghalaya-assembly-to-hold-special-session-on-december-9-for-womens-reservation-bill",
+      "published": "2026-12-08T08:54:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "title": "Mob sets drug rehabilitation centre ablaze, vandalises police station in Arunachal",
+      "url": "https://hubnetwork.in/mob-sets-drug-rehabilitation-centre-ablaze-vandalises-police-station-in-arunachal",
+      "published": "2026-12-08T08:43:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Over 25% of Assam's PMGSY Rural Roads Fail Quality Standards, NQMs Report",
+      "url": "https://www.sentinelassam.com/topheadlines/over-25-of-assams-pmgsy-rural-roads-fail-quality-standards-nqms-report",
+      "published": "2026-12-08T08:42:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "NSF asks Nagaland Assembly to pass resolution against compulsory Vande Mataram",
+      "url": "https://mokokchungtimes.com/nsf-asks-nagaland-assembly-to-pass-resolution-against-compulsory-vande-mataram",
+      "published": "2026-12-08T08:41:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Manipur: Kuki organisations call Chalo Delhi rally, five-hour shutdown in Churachandpur on December 15",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-kuki-organisations-call-chalo-delhi-rally-five-hour-shutdown-in-churachandpur-on-december-15.html",
+      "published": "2026-12-08T08:39:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Kuki-Zo-Hmar MLAs Return to Manipur Assembly After Months of Ethnic Violence",
+      "url": "https://www.sentinelassam.com/topheadlines/kuki-zo-hmar-mlas-return-to-manipur-assembly-after-months-of-ethnic-violence",
+      "published": "2026-12-08T08:37:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Konyak organisations on both sides of border declare joint campaign against illegal drugs",
+      "url": "https://mokokchungtimes.com/konyak-organisations-on-both-sides-of-border-declare-joint-campaign-against-illegal-drugs",
+      "published": "2026-12-08T08:37:41+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "ED Arrests Guwahati Resident in Alleged Rs 40.83-Crore Money Laundering Case",
+      "url": "https://www.sentinelassam.com/topheadlines/ed-arrests-guwahati-resident-in-alleged-rs-4083-crore-money-laundering-case",
+      "published": "2026-12-08T08:33:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Sikkim"
+      ],
+      "title": "Pawan Chamling urges Centre to protect Sikkim's Article 371F safeguards in delimitation",
+      "url": "https://www.indiatodayne.in/sikkim/story/pawan-chamling-urges-centre-to-protect-sikkims-article-371f-safeguards-in-delimitation-1484850-2026-12-08",
+      "published": "2026-12-08T08:31:25+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Government Urges Faster Work on Jorhat-Majuli Bridge as Progress Stands at 45%",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-government-urges-faster-work-on-jorhat-majuli-bridge-as-progress-stands-at-45",
+      "published": "2026-12-08T08:31:07+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Mizoram",
+        "Nagaland"
+      ],
+      "title": "Nagaland, Mizoram look to turn shared heritage into joint tourism draw",
+      "url": "https://mokokchungtimes.com/nagaland-mizoram-look-to-turn-shared-heritage-into-joint-tourism-draw",
+      "published": "2026-12-08T08:30:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Manipur"
+      ],
+      "title": "BJP president Nitin Nabin hails ratification of women’s reservation bill by five states",
+      "url": "https://www.indiatodayne.in/manipur/story/bjp-president-nitin-nabin-hails-ratification-of-womens-reservation-bill-by-five-states-1484849-2026-12-08",
+      "published": "2026-12-08T08:29:30+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Assam"
+      ],
+      "title": "Can satellite data and drones help Assam prepare better for floods?",
+      "url": "https://hubnetwork.in/can-satellite-data-and-drones-help-assam-prepare-better-for-floods",
+      "published": "2026-12-08T08:28:46+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Seven BJP-ruled states ratify delimitation legislation",
+      "url": "https://mokokchungtimes.com/seven-bjp-ruled-states-ratify-delimitation-legislation",
+      "published": "2026-12-08T08:22:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Assembly Ratifies 132nd Constitutional Amendment Bill, CM Vows to Protect Indigenous Interests",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-assembly-ratifies-132nd-constitutional-amendment-bill-cm-vows-to-protect-indigenous-interests",
+      "published": "2026-12-08T08:21:07+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Manipur to set up commission to examine 'abnormalities' in 2011 Census",
+      "url": "https://www.indiatodayne.in/manipur/story/manipur-to-set-up-commission-to-examine-abnormalities-in-2011-census-1484845-2026-12-08",
+      "published": "2026-12-08T08:18:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Beyond the colours and patterns: Understanding the significance of Naga attire",
+      "url": "https://mokokchungtimes.com/beyond-the-colours-and-patterns-understanding-the-significance-of-naga-attire",
+      "published": "2026-12-08T08:17:06+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "NFR observes 71st Mahaparinirvan Diwas of Dr BR Ambedkar in Guwahati",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/nfr-observes-71st-mahaparinirvan-diwas-of-dr-br-ambedkar-in-guwahati",
+      "published": "2026-12-08T08:09:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Shillong Ropeway Row: JAC chief in hospital, fast continues",
+      "url": "https://highlandpost.com/shillong-ropeway-row-jac-chief-in-hospital-fast-continues",
+      "published": "2026-12-08T08:06:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Stance against Shillong Peak Ropeway non-negotiable: VPP",
+      "url": "https://highlandpost.com/stance-against-shillong-peak-ropeway-non-negotiable-vpp",
+      "published": "2026-12-08T08:05:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya Assembly to hold special session on December 9 over 132nd Amendment Bill",
+      "url": "https://nenow.in/north-east-news/meghalaya/meghalaya-assembly-to-hold-special-session-on-december-9-over-132nd-amendment-bill.html",
+      "published": "2026-12-08T08:05:45+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Central CJP members sit-in with JAC",
+      "url": "https://highlandpost.com/central-cjp-members-sit-in-with-jac",
+      "published": "2026-12-08T08:04:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Auto Driver Abducted and Robbed of Rs 32,000 in Guwahati; Police Investigate",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/auto-driver-abducted-and-robbed-of-rs-32000-in-guwahati-police-investigate",
+      "published": "2026-12-08T08:04:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "2 Nigerians to fly to Lagos before Dec 15, Bangladesh national needs urgent brain surgery",
+      "url": "https://highlandpost.com/2-nigerians-to-fly-to-lagos-before-dec-15-bangladesh-national-needs-urgent-brain-surgery",
+      "published": "2026-12-08T08:03:08+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Report potholes on App, HC tells NHAI to give it publicity",
+      "url": "https://highlandpost.com/report-potholes-on-app-hc-tells-nhai-to-give-it-publicity",
+      "published": "2026-12-08T08:02:40+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Rymbui defends DBT system for textbooks",
+      "url": "https://highlandpost.com/rymbui-defends-dbt-system-for-textbooks",
+      "published": "2026-12-08T08:01:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya Legislative Assembly – A Secular aSpace",
+      "url": "https://theshillongtimes.com/2026/12/08/meghalaya-legislative-assembly-a-secular-aspace",
+      "published": "2026-12-08T07:59:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: APW seeks probe into alleged irregularities in Assembly projects",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-apw-seeks-probe-into-alleged-irregularities-in-assembly-projects",
+      "published": "2026-12-08T07:57:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [],
+      "title": "ঋতুস্ৰাৱ স্বাভাৱিক হ’লেও নিঃশব্দে বাহ ল’ব পাৰে পিসিঅ’এছ! অৱহেলা নকৰিব শৰীৰৰ এই ৫টা সংকেত",
+      "url": "https://assam.nenow.in/pcos-symptoms-despite-regular-periods-five-warning-signs-include-sleep-problems-dark-skin-patches-acne-hair-thinning-and-excess-body-hair",
+      "published": "2026-12-08T07:50:05+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "regional"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "City Bus Loses Control, Damages Vehicles and Mounts Footpath in Guwahati",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/city-bus-loses-control-damages-vehicles-and-mounts-footpath-in-guwahati",
+      "published": "2026-12-08T07:43:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "BJP Endorses Assam CM's Stand on Delimitation and Women’s Reservation Bill",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/bjp-endorses-assam-cms-stand-on-delimitation-and-womens-reservation-bill",
+      "published": "2026-12-08T07:39:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Governor Lakshman Prasad Acharya Donates Rs 1 Lakh on Armed Forces Flag Day",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-governor-lakshman-prasad-acharya-donates-rs-1-lakh-on-armed-forces-flag-day",
+      "published": "2026-12-08T07:33:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Manipur: Security forces arrest KCP-MFL cadre, two alleged liquor smugglers",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-security-forces-arrest-kcp-mfl-cadre-two-alleged-liquor-smugglers.html",
+      "published": "2026-12-08T07:25:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "End of the road for TMC in Meghalaya?",
+      "url": "https://theshillongtimes.com/2026/12/08/end-of-the-road-for-tmc-in-meghalaya",
+      "published": "2026-12-08T07:22:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: Congress calls delimitation exercise politically motivated",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-congress-calls-delimitation-exercise-politically-motivated",
+      "published": "2026-12-08T07:22:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: AJYCP opposes hike in land revenue, demands rollback",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-ajycp-opposes-hike-in-land-revenue-demands-rollback",
+      "published": "2026-12-08T07:17:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "imphal-free-press",
+      "states": [
+        "Manipur"
+      ],
+      "title": "RIMS Imphal Junior Resident Recruitment 2026: 48 Posts, Apply by 4:30 PM on 15 December",
+      "url": "https://www.ifp.co.in/rims-imphal-junior-resident-2026",
+      "published": "2026-12-08T07:02:16+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "IFL: Chanmari FC stun league leaders Nagaland United 3-2",
+      "url": "https://mokokchungtimes.com/ifl-chanmari-fc-stun-league-leaders-nagaland-united-3-2",
+      "published": "2026-12-08T03:51:47+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Kiphire cricket association organises inter-club tournament",
+      "url": "https://mokokchungtimes.com/kiphire-cricket-association-organises-inter-club-tournament",
+      "published": "2026-12-08T03:50:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Vevoyi Vadeo urges youth to build self-reliant villages, strengthen community participation",
+      "url": "https://mokokchungtimes.com/vevoyi-vadeo-urges-youth-to-build-self-reliant-villages-strengthen-community-participation",
+      "published": "2026-12-08T03:47:16+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Great Hornbill Run holds sixth edition at Chümoukedima",
+      "url": "https://mokokchungtimes.com/great-hornbill-run-holds-sixth-edition-at-chumoukedima",
+      "published": "2026-12-08T03:45:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Hornbill Grand Slam Pickleball Championship concludes in Kohima",
+      "url": "https://mokokchungtimes.com/hornbill-grand-slam-pickleball-championship-concludes-in-kohima",
+      "published": "2026-12-08T03:41:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
     {
       "source": "tripura-star-news",
       "states": [
@@ -111,6 +2180,19 @@
       "scope": "state"
     },
     {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "CYF to mark 25 years of biodiversity conservation at Chozuba",
+      "url": "https://mokokchungtimes.com/cyf-to-mark-25-years-of-biodiversity-conservation-at-chozuba",
+      "published": "2026-12-08T01:53:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
       "source": "tripura-star-news",
       "states": [
         "Tripura"
@@ -121,6 +2203,45 @@
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Dimapur Government College opens five-day Harbinger Fest 4.0",
+      "url": "https://mokokchungtimes.com/dimapur-government-college-opens-five-day-harbinger-fest-4-0",
+      "published": "2026-12-08T01:48:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Nagaland University holds national workshop on digital language archiving",
+      "url": "https://mokokchungtimes.com/nagaland-university-holds-national-workshop-on-digital-language-archiving",
+      "published": "2026-12-08T01:44:06+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Nagaland: Abu Metha urges medical students to prioritise compassion in healthcare",
+      "url": "https://mokokchungtimes.com/nagaland-abu-metha-urges-medical-students-to-prioritise-compassion-in-healthcare",
+      "published": "2026-12-08T01:41:48+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -137,6 +2258,19 @@
       "scope": "state"
     },
     {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Ao cultural troupe presents traditional Tenem Yar dance",
+      "url": "https://mokokchungtimes.com/ao-cultural-troupe-presents-traditional-tenem-yar-dance",
+      "published": "2026-12-08T01:31:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
       "source": "meghalaya-monitor",
       "states": [
         "Meghalaya"
@@ -147,6 +2281,46 @@
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [
+        "Mizoram",
+        "Nagaland"
+      ],
+      "title": "Tourism-ah Mizoram leh Nagaland thawhdun tum",
+      "url": "https://theaizawlpost.org/tourism-ah-mizoram-leh-nagaland-thawhdun-tum",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [
+        "Mizoram"
+      ],
+      "title": "Transformer hi a hmunah leh a rawn thlenah enfiah vek a ni - P&E department",
+      "url": "https://theaizawlpost.org/transformer-hi-a-hmunah-leh-a-rawn-thlenah-enfiah-vek-a-ni-pe-department",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [
+        "Mizoram"
+      ],
+      "title": "Art & Literature Festival-a sawm MNF hotu-in Keralam CM kawm",
+      "url": "https://theaizawlpost.org/art-literature-festival-a-sawm-mnf-hotu-in-keralam-cm-kawm",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -176,58 +2350,6 @@
       "scope": "state"
     },
     {
-      "source": "highland-post",
-      "states": [
-        "Meghalaya"
-      ],
-      "title": "KJDSTA wants clarity on Drafting Committee for CPF Scheme",
-      "url": "https://highlandpost.com/kjdsta-wants-clarity-on-drafting-committee-for-cpf-scheme",
-      "published": "2026-12-07T23:52:28+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "state"
-    },
-    {
-      "source": "highland-post",
-      "states": [
-        "Meghalaya"
-      ],
-      "title": "HC asks Jindal to file separate plea in drug PIL",
-      "url": "https://highlandpost.com/hc-asks-jindal-to-file-separate-plea-in-drug-pil",
-      "published": "2026-12-07T23:51:23+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "state"
-    },
-    {
-      "source": "highland-post",
-      "states": [
-        "Meghalaya"
-      ],
-      "title": "Ri Bhoi DM bans cattle transport without valid papers",
-      "url": "https://highlandpost.com/ri-bhoi-dm-bans-cattle-transport-without-valid-papers",
-      "published": "2026-12-07T23:50:14+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "state"
-    },
-    {
-      "source": "highland-post",
-      "states": [
-        "Meghalaya"
-      ],
-      "title": "NPP begins candidate selection process for GHADC polls",
-      "url": "https://highlandpost.com/npp-begins-candidate-selection-process-for-ghadc-polls",
-      "published": "2026-12-07T23:48:53+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "state"
-    },
-    {
       "source": "asomiya-pratidin",
       "states": [
         "Assam"
@@ -235,19 +2357,6 @@
       "title": "অসম ইনষ্টিটিউট অফ মেনেজমেণ্টৰ উদ্যোগত বটদ্ৰৱা থানত গুৰুত্বপূৰ্ণ সভা",
       "url": "https://www.asomiyapratidin.in/homepage/assam-institute-of-management-12875112",
       "published": "2026-12-07T23:48:08+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "state"
-    },
-    {
-      "source": "highland-post",
-      "states": [
-        "Meghalaya"
-      ],
-      "title": "New forum formed to promote tourism in War Jaiñtia",
-      "url": "https://highlandpost.com/new-forum-formed-to-promote-tourism-in-war-jaintia",
-      "published": "2026-12-07T23:47:24+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -289,7 +2398,7 @@
       "published": "2026-12-07T23:34:26+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -328,7 +2437,7 @@
       "published": "2026-12-07T23:00:25+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -407,7 +2516,7 @@
       "published": "2026-12-07T22:25:48+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -577,7 +2686,7 @@
       "published": "2026-12-07T21:50:36+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -614,7 +2723,7 @@
       "published": "2026-12-07T21:42:43+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -769,7 +2878,7 @@
       "published": "2026-12-07T21:23:36+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -884,7 +2993,7 @@
       "published": "2026-12-07T20:51:05+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -973,7 +3082,7 @@
       "published": "2026-12-07T20:37:38+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1090,7 +3199,7 @@
       "published": "2026-12-07T20:24:57+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1142,7 +3251,7 @@
       "published": "2026-12-07T20:10:48+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1155,7 +3264,7 @@
       "published": "2026-12-07T20:10:25+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1168,7 +3277,7 @@
       "published": "2026-12-07T20:07:21+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1194,7 +3303,7 @@
       "published": "2026-12-07T20:02:36+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1233,7 +3342,7 @@
       "published": "2026-12-07T19:59:01+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1325,7 +3434,7 @@
       "published": "2026-12-07T19:37:28+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1390,7 +3499,7 @@
       "published": "2026-12-07T19:11:57+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1398,7 +3507,7 @@
       "states": [
         "Assam"
       ],
-      "title": "Assam: ED arrests Guwahati resident in alleged Rs 40.83-crore fraud and money laundering case",
+      "title": "Assam: ED arrests controversial Guwahati businessman in money laundering case",
       "url": "https://nenow.in/north-east-news/assam/assam-ed-arrests-guwahati-resident-in-alleged-rs-40-83-crore-fraud-and-money-laundering-case.html",
       "published": "2026-12-07T19:07:51+05:30",
       "precision": "time",
@@ -1437,19 +3546,6 @@
       ],
       "title": "Guwahati City Bus Accident: Two Motorcycles Trapped Under Bus in Chandmari",
       "url": "https://www.sentinelassam.com/breakingnews/guwahati-city-bus-accident-two-motorcycles-trapped-under-bus-in-chandmari",
-      "published": "2026-12-07T18:45:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "state"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [
-        "Assam"
-      ],
-      "title": "North East India News and Updates | Sentinel Assam",
-      "url": "https://www.sentinelassam.com/north-east-india-news",
       "published": "2026-12-07T18:45:00+05:30",
       "precision": "time",
       "summary": "",
@@ -1530,6 +3626,71 @@
       "title": "Dhubri Hawala Racket: Assam Police Arrest Three, Seize ₹2.14 Lakh",
       "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/dhubri-hawala-racket-assam-police-arrest-three-seize-214-lakh",
       "published": "2026-12-07T18:25:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "KJDSTA wants clarity on Drafting Committee for CPF Scheme",
+      "url": "https://highlandpost.com/kjdsta-wants-clarity-on-drafting-committee-for-cpf-scheme",
+      "published": "2026-12-07T18:22:28+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "HC asks Jindal to file separate plea in drug PIL",
+      "url": "https://highlandpost.com/hc-asks-jindal-to-file-separate-plea-in-drug-pil",
+      "published": "2026-12-07T18:21:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Ri Bhoi DM bans cattle transport without valid papers",
+      "url": "https://highlandpost.com/ri-bhoi-dm-bans-cattle-transport-without-valid-papers",
+      "published": "2026-12-07T18:20:14+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "NPP begins candidate selection process for GHADC polls",
+      "url": "https://highlandpost.com/npp-begins-candidate-selection-process-for-ghadc-polls",
+      "published": "2026-12-07T18:18:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "New forum formed to promote tourism in War Jaiñtia",
+      "url": "https://highlandpost.com/new-forum-formed-to-promote-tourism-in-war-jaintia",
+      "published": "2026-12-07T18:17:24+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -2235,6 +4396,105 @@
   ],
   "unassigned": [
     {
+      "source": "imphal-free-press",
+      "states": [],
+      "title": "AICTE Pragati and Saksham Scholarship 2026: Rs 50,000 a Year, Open Till 31 December",
+      "url": "https://www.ifp.co.in/aicte-pragati-saksham-scholarship",
+      "published": "2026-12-08T10:58:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "দেশ এৰি পলায়ন কৰা হাছিনা পুনৰ দায়িত্ব লোৱাৰ বাবে সাজু...",
+      "url": "https://www.asomiyapratidin.in/homepage/special-report-by-vaskar-nilleema-on-sheikh-hasina-12875951",
+      "published": "2026-12-08T12:22:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "বেলতলাৰ শ্বপিং মলত প্ৰেমিকৰ সন্ত্ৰাস : দাৰ ঘাপত ধৰাশয়ী প্ৰেমিকা",
+      "url": "https://www.asomiyapratidin.in/homepage/terrible-incident-in-beltola-12876060",
+      "published": "2026-12-08T11:51:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "শ্যামকানু-সিদ্ধাৰ্থৰ জামিন নাকচ উচ্চতম ন্যায়ালয়ৰ...",
+      "url": "https://www.asomiyapratidin.in/homepage/sc-shyamkanu-bail-rejected-news-12876070",
+      "published": "2026-12-08T11:49:19+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "জামুগুৰিহাটত ৰে’লৰ খুন্দাত মৃত্যু এটি হাতী পোৱালীৰ...",
+      "url": "https://www.asomiyapratidin.in/homepage/jamugurihat-elephant-dead-news-12876037",
+      "published": "2026-12-08T11:41:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "বনভোজক লৈ ৰাজ্য চৰকাৰৰ পৰিবহণ বিভাগৰ SOP জাৰি",
+      "url": "https://www.asomiyapratidin.in/homepage/sop-issued-by-the-state-governments-transport-department-for-picnickers-12875788",
+      "published": "2026-12-08T10:52:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "ধনশিৰি ঘাটত মাছ মাৰিবলৈ গৈ বাঘৰ আক্ৰমণত কৰুণ মৃত্যু যুৱকৰ",
+      "url": "https://www.asomiyapratidin.in/homepage/tragic-death-of-a-young-man-in-a-tiger-attack-12875770",
+      "published": "2026-12-08T10:23:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "অসম জাতীয় বিদ্যালয়ৰ উদ্যোগত গ্ৰন্থমেলাৰ আয়োজন",
+      "url": "https://www.asomiyapratidin.in/homepage/ajb-book-faire-12875537",
+      "published": "2026-12-08T08:49:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "asomiya-pratidin",
+      "states": [],
+      "title": "শোণিতপুৰৰ খনামুখৰ বালিগাঁৱত অঘটন",
+      "url": "https://www.asomiyapratidin.in/homepage/balipara-elephant-death-12875499",
+      "published": "2026-12-08T08:24:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
       "source": "asomiya-pratidin",
       "states": [],
       "title": "ভাৰতীয় নৌসেনাৰ বিষয়া পদত নিৰ্বাচিত তেজপুৰ বিশ্ববিদ্যালয়ৰ এন চি চি কেডেট ভিক্টৰ",
@@ -2677,6 +4937,193 @@
     {
       "source": "the-sentinel",
       "states": [],
+      "title": "Letters to The EDITOR: Indian Higher Education",
+      "url": "https://www.sentinelassam.com/more-news/editorial/letters-to-the-editor-indian-higher-education",
+      "published": "2026-12-08T12:04:38+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Hazlewood, Pujara Revisit Controversial Moments from India-Australia Test Rivalry",
+      "url": "https://www.sentinelassam.com/sports-news/hazlewood-pujara-revisit-controversial-moments-from-india-australia-test-rivalry",
+      "published": "2026-12-08T10:26:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "French Football League Condemns Racist Remarks by OGC Nice Employee",
+      "url": "https://www.sentinelassam.com/sports-news/french-football-league-condemns-racist-remarks-by-ogc-nice-employee",
+      "published": "2026-12-08T10:24:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Deepti Sharma embraces vice-captaincy role ahead of one-off Test against South Africa",
+      "url": "https://www.sentinelassam.com/sports-news/deepti-sharma-embraces-vice-captaincy-role-ahead-of-one-off-test-against-south-africa",
+      "published": "2026-12-08T10:22:13+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Zubeen Garg Death Case: Supreme Court to Hear Shyamkanu Mahanta’s Bail Plea Today",
+      "url": "https://www.sentinelassam.com/breakingnews/zubeen-garg-death-case-supreme-court-to-hear-shyamkanu-mahantas-bail-plea-today",
+      "published": "2026-12-08T10:19:16+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Sri Lanka name Harshitha-led squad for home ODIs against Australia",
+      "url": "https://www.sentinelassam.com/sports-news/sri-lanka-name-harshitha-led-squad-for-home-odis-against-australia",
+      "published": "2026-12-08T10:16:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Chelsea Thrash Liverpool 3-0 as Manchester United End Winless Run in Premier League",
+      "url": "https://www.sentinelassam.com/sports-news/chelsea-thrash-liverpool-3-0-as-manchester-united-end-winless-run-in-premier-league",
+      "published": "2026-12-08T10:07:10+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Eating protein before bed offers health benefits",
+      "url": "https://www.sentinelassam.com/more-news/health/eating-protein-before-bed-offers-health-benefits",
+      "published": "2026-12-08T10:02:39+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "‘Call Me Bae Season 2’ Trailer Released, Featuring Ananya Panday and Shruti Haasan",
+      "url": "https://www.sentinelassam.com/more-news/entertainment/call-me-bae-season-2-trailer-released-featuring-ananya-panday-and-shruti-haasan",
+      "published": "2026-12-08T09:57:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Bigg Boss 20: Uditi Singh's Eviction Leaves Arishfa Khan in Tears",
+      "url": "https://www.sentinelassam.com/more-news/entertainment/bigg-boss-20-uditi-singhs-eviction-leaves-arishfa-khan-in-tears",
+      "published": "2026-12-08T09:50:49+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Taylor Swift’s appearance sparks pregnancy rumours",
+      "url": "https://www.sentinelassam.com/more-news/entertainment/taylor-swifts-appearance-sparks-pregnancy-rumours",
+      "published": "2026-12-08T09:47:41+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Cardi B Confirms Third Album and 2027 Tour, Rules Out Acting Comeback",
+      "url": "https://www.sentinelassam.com/more-news/entertainment/cardi-b-confirms-third-album-and-2027-tour-rules-out-acting-comeback",
+      "published": "2026-12-08T09:44:45+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Supreme Court Refuses Relief to Salman Khan Film Over Army Song Controversy",
+      "url": "https://www.sentinelassam.com/more-news/entertainment/supreme-court-refuses-relief-to-salman-khan-film-over-army-song-controversy",
+      "published": "2026-12-08T09:19:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "December 7, 1971: The Day Bangladesh’s Liberation Became Almost Inevitable",
+      "url": "https://www.sentinelassam.com/topheadlines/december-7-1971-the-day-bangladeshs-liberation-became-almost-inevitable",
+      "published": "2026-12-08T08:48:37+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Water Hyacinth Threatens Migratory Bird Habitats in Kaziranga, Machinery Use Sparks Concern",
+      "url": "https://www.sentinelassam.com/topheadlines/water-hyacinth-threatens-migratory-bird-habitats-in-kaziranga-machinery-use-sparks-concern",
+      "published": "2026-12-08T08:45:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Supreme Court to Hear Pleas Challenging Immunity for Election Commissioners in January",
+      "url": "https://www.sentinelassam.com/topheadlines/supreme-court-to-hear-pleas-challenging-immunity-for-election-commissioners-in-january",
+      "published": "2026-12-08T08:24:28+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Dulumoni Barman Found Murdered in Beltola; Boyfriend Arrested",
+      "url": "https://www.sentinelassam.com/breakingnews/dulumoni-barman-found-murdered-in-beltola-boyfriend-arrested",
+      "published": "2026-12-08T12:10:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
       "title": "APPSCCE Prelims 2026: 14,398 Candidates Appear Across 17 Districts",
       "url": "https://www.sentinelassam.com/breakingnews/appscce-prelims-2026-14398-candidates-appear-across-17-districts",
       "published": "2026-12-07T18:13:00+05:30",
@@ -2688,53 +5135,9 @@
     {
       "source": "the-sentinel",
       "states": [],
-      "title": "KSU Reaffirms ILP Demand on 32nd Death Anniversary of Bull Nongjop Lyngdoh",
-      "url": "https://www.sentinelassam.com/breakingnews/ksu-reaffirms-ilp-demand-on-32nd-death-anniversary-of-bull-nongjop-lyngdoh",
-      "published": "2026-12-07T16:57:08+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "US Team Searches for Missing WWII American Aircrew in Kaziranga",
-      "url": "https://www.sentinelassam.com/breakingnews/us-team-searches-for-missing-wwii-american-aircrew-in-kaziranga",
-      "published": "2026-12-07T16:42:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Dima Hasao Murder: Woman Arrested for Allegedly Killing Husband With Axe",
-      "url": "https://www.sentinelassam.com/breakingnews/dima-hasao-murder-woman-arrested-for-allegedly-killing-husband-with-axe",
-      "published": "2026-12-07T15:34:48+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
       "title": "Top Headlines",
       "url": "https://www.sentinelassam.com/topheadlines",
-      "published": "2026-12-07T18:45:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Bodoland Lottery Results – 7th December, 2026: Complete List of Winners and Ticket Numbers",
-      "url": "https://www.sentinelassam.com/liveblog/bodoland-lottery-results-7th-december-2026-complete-list-of-winners-and-ticket-numbers",
-      "published": "2026-12-07T17:56:52+05:30",
+      "published": "2026-12-08T12:10:21.866000+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -2785,69 +5188,586 @@
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
+      "source": "the-sentinel",
       "states": [],
-      "title": "Siju-o Skanggipa changna narang festival-ko ong·atenga",
-      "url": "https://hubnetwork.in/siju-o-skanggipa-changna-narang-festival-ko-ong%c2%b7atenga",
-      "published": "2026-12-07T21:08:50+05:30",
+      "title": "An Se-young Named BWF Women’s Singles Player of the Year After Remarkable 72-1 Season",
+      "url": "https://www.sentinelassam.com/sports-news/an-se-young-named-bwf-womens-singles-player-of-the-year-after-remarkable-72-1-season",
+      "published": "2026-12-08T12:21:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "ISSF Shooting World Cup Final: Simranpreet wins silver in women’s 25m pistol",
+      "url": "https://www.sentinelassam.com/sports-news/issf-shooting-world-cup-final-simranpreet-wins-silver-in-womens-25m-pistol",
+      "published": "2026-12-08T12:17:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "VVS Laxman Congratulates India U-19 Women on 5-0 T20 Series Sweep Against England",
+      "url": "https://www.sentinelassam.com/sports-news/vvs-laxman-congratulates-india-u-19-women-on-5-0-t20-series-sweep-against-england",
+      "published": "2026-12-08T12:13:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Latest entertainment News",
+      "url": "https://www.sentinelassam.com/more-news/entertainment",
+      "published": "2026-12-08T09:57:36.154000+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Today's Horoscope Prediction – 8th December, 2026: Leo, Libra, etc Zodiac Sunshine Birthday Forecast",
+      "url": "https://www.sentinelassam.com/more-news/horoscope/todays-horoscope-prediction-8th-december-2026-leo-libra-etc-zodiac-sunshine-birthday-forecast",
+      "published": "2026-12-08T06:23:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "50%-chi seat bariatna manchianiko a·dokni Congress jegala",
+      "url": "https://theshillongtimes.com/2026/12/08/50-chi-seat-bariatna-manchianiko-a%c2%b7dokni-congress-jegala",
+      "published": "2026-12-08T09:56:54+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
+      "source": "the-shillong-times",
       "states": [],
-      "title": "Ropeway Project-ko jegalanio VPP, JAC baksa bakrima",
-      "url": "https://hubnetwork.in/ropeway-project-ko-jegalanio-vpp-jac-baksa-bakrima",
-      "published": "2026-12-07T18:46:02+05:30",
+      "title": "CM-ko ka·mikkenatanina WGH-o mande saksako rim·a",
+      "url": "https://theshillongtimes.com/2026/12/08/cm-ko-ka%c2%b7mikkenatanina-wgh-o-mande-saksako-rim%c2%b7a",
+      "published": "2026-12-08T09:19:24+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Delimitation Bill-ko ra·chakna Dec 9 tariko Special Session-ko ong·atenga",
+      "url": "https://theshillongtimes.com/2026/12/08/delimitation-bill-ko-ra%c2%b7chakna-dec-9-tariko-special-session-ko-ong%c2%b7atenga",
+      "published": "2026-12-08T09:15:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Gital Assembly-o sak 90 MLA-rangna biap chakaigen: Speaker",
+      "url": "https://theshillongtimes.com/2026/12/08/gital-assembly-o-sak-90-mla-rangna-biap-chakaigen-speaker",
+      "published": "2026-12-08T09:13:38+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Why Aus-NZ Test series holds key to India’s WTC destiny",
+      "url": "https://theshillongtimes.com/2026/12/08/why-aus-nz-test-series-holds-key-to-indias-wtc-destiny",
+      "published": "2026-12-08T09:04:49+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Six Bihar U-19 cricketers suspended over alleged age fraud",
+      "url": "https://theshillongtimes.com/2026/12/08/six-bihar-u-19-cricketers-suspended-over-alleged-age-fraud",
+      "published": "2026-12-08T09:02:17+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Can Khairullah Nikmal become Afghanistan’s next IPL spin sensation?",
+      "url": "https://theshillongtimes.com/2026/12/08/can-khairullah-nikmal-become-afghanistans-next-ipl-spin-sensation",
+      "published": "2026-12-08T09:02:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Shahbaz Ahmed eyes 2027 ODI WC spot",
+      "url": "https://theshillongtimes.com/2026/12/08/shahbaz-ahmed-eyes-2027-odi-wc-spot",
+      "published": "2026-12-08T09:00:08+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Prasidh’s ODI numbers merit more than a quiet omission from SL series",
+      "url": "https://theshillongtimes.com/2026/12/08/prasidhs-odi-numbers-merit-more-than-a-quiet-omission-from-sl-series",
+      "published": "2026-12-08T08:32:30+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
+      "source": "the-shillong-times",
       "states": [],
-      "title": "Ropeway project-ko jegale okumu chakaniko dontongchina M’laya sorkari mol•mola",
-      "url": "https://hubnetwork.in/ropeway-project-ko-jegale-okumu-chakaniko-dontongchina-mlaya-sorkari-molmola",
-      "published": "2026-12-07T16:20:38+05:30",
+      "title": "RTI activist defends call to legalise sex trade",
+      "url": "https://theshillongtimes.com/2026/12/08/rti-activist-defends-call-to-legalise-sex-trade",
+      "published": "2026-12-08T06:50:15+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
+      "source": "the-shillong-times",
       "states": [],
-      "title": "Lampi songni game cha·giparang Lemongrass aro Citronella to-rangko US-ona watgen",
-      "url": "https://hubnetwork.in/lampi-songni-game-cha%C2%B7giparang-lemongrass-aro-citronella-to-rangko-us-ona-watgen",
-      "published": "2026-12-07T16:02:53+05:30",
+      "title": "Rahul Gandhi pens letter to LS MPs who voted against delimitation bill",
+      "url": "https://theshillongtimes.com/2026/12/08/rahul-gandhi-pens-letter-to-ls-mps-who-voted-against-delimitation-bill",
+      "published": "2026-12-08T07:49:55+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
+      "source": "the-shillong-times",
       "states": [],
-      "title": "Hek urges Bengal CM to protect Christians, ensure religious freedom",
-      "url": "https://hubnetwork.in/hek-urges-bengal-cm-to-protect-christians-ensure-religious-freedom",
-      "published": "2026-12-07T19:39:32+05:30",
+      "title": "National Nuggets",
+      "url": "https://theshillongtimes.com/2026/12/08/national-nuggets-1802",
+      "published": "2026-12-08T07:49:45+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
+      "source": "the-shillong-times",
       "states": [],
-      "title": "Kaziranga’s wildlife corridors: A gap between official maps and ground realities?",
-      "url": "https://hubnetwork.in/kazirangas-wildlife-corridors-a-gap-between-official-maps-and-ground-realities",
-      "published": "2026-12-07T18:42:07+05:30",
+      "title": "Govt seeks end to seven-day hunger strike, offers dialogue",
+      "url": "https://theshillongtimes.com/2026/12/08/govt-seeks-end-to-seven-day-hunger-strike-offers-dialogue",
+      "published": "2026-12-08T07:29:07+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "One held over Rs 20 lakh bounty threat against CM",
+      "url": "https://theshillongtimes.com/2026/12/08/one-held-over-rs-20-lakh-bounty-threat-against-cm",
+      "published": "2026-12-08T07:24:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Ardent wants sworn affidavits on ropeway project; Adelbert threatens to move NGT",
+      "url": "https://theshillongtimes.com/2026/12/08/ardent-wants-sworn-affidavits-on-ropeway-project-adelbert-threatens-to-move-ngt",
+      "published": "2026-12-08T07:23:34+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "CJP leaders extend support to JAC’s fight against ropeway",
+      "url": "https://theshillongtimes.com/2026/12/08/cjp-leaders-extend-support-to-jacs-fight-against-ropeway",
+      "published": "2026-12-08T07:22:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Mahila Congress calls for Sanbor’s ouster; BJP Mahila urges restraint",
+      "url": "https://theshillongtimes.com/2026/12/08/mahila-congress-calls-for-sanbors-ouster-bjp-mahila-urges-restraint",
+      "published": "2026-12-08T07:20:13+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Iran responsible for killing of Indian seafarers in Hormuz: US envoy to UN",
+      "url": "https://theshillongtimes.com/2026/12/08/iran-responsible-for-killing-of-indian-seafarers-in-hormuz-us-envoy-to-un",
+      "published": "2026-12-08T08:23:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Houthis attacked power plant on Farasan Island: Saudi coalition",
+      "url": "https://theshillongtimes.com/2026/12/08/houthis-attacked-power-plant-on-farasan-island-saudi-coalition",
+      "published": "2026-12-08T08:21:47+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Malaysia resumes search for MH370 flight missing for 12 years",
+      "url": "https://theshillongtimes.com/2026/12/08/malaysia-resumes-search-for-mh370-flight-missing-for-12-years",
+      "published": "2026-12-08T08:21:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Malaysia prepares to send back nearly 1,500 Myanmar nationals",
+      "url": "https://theshillongtimes.com/2026/12/08/malaysia-prepares-to-send-back-nearly-1500-myanmar-nationals",
+      "published": "2026-12-08T08:20:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed",
+      "url": "https://theshillongtimes.com/2026/12/08/nepal-flood-survivors-seethe-as-aid-lags-100-days-after-thousands-killed",
+      "published": "2026-12-08T08:19:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "B’desh marks 55th Maitri Diwas, emphasises friendship with India",
+      "url": "https://theshillongtimes.com/2026/12/08/bdesh-marks-55th-maitri-diwas-emphasises-friendship-with-india",
+      "published": "2026-12-08T08:18:51+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Israel LoP Eisenkot ready to oust Netanyahu, form govt",
+      "url": "https://theshillongtimes.com/2026/12/08/israel-lop-eisenkot-ready-to-oust-netanyahu-form-govt",
+      "published": "2026-12-08T08:28:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Masked Hezbollah supporters stand amid burning tires and debris blocking a highway leading to the presidential palace during a protest against the Lebanese government in Dahiyeh, Beirut’s southern suburbs, Lebanon, on Sunday. (PTI)",
+      "url": "https://theshillongtimes.com/2026/12/08/masked-hezbollah-supporters-stand-amid-burning-tires-and-debris-blocking-a-highway-leading-to-the-presidential-palace-during-a-protest-against-the-lebanese-government-in-dahiyeh-beiruts-so",
+      "published": "2026-12-08T08:24:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "SC refuses plea against ban on Madirapan song",
+      "url": "https://theshillongtimes.com/2026/12/08/sc-refuses-plea-against-ban-on-madirapan-song",
+      "published": "2026-12-08T08:15:17+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Entertainment Buzz",
+      "url": "https://theshillongtimes.com/2026/12/08/entertainment-buzz-593",
+      "published": "2026-12-08T08:14:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Taylor Swift’s surprise appearance at Toy Story 5 event fuels pregnancy rumours",
+      "url": "https://theshillongtimes.com/2026/12/08/taylor-swifts-surprise-appearance-at-toy-story-5-event-fuels-pregnancy-rumours",
+      "published": "2026-12-08T08:12:05+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Maatrubhumi earns Rs 30 crore at box office",
+      "url": "https://theshillongtimes.com/2026/12/08/maatrubhumi-earns-rs-30-crore-at-box-office",
+      "published": "2026-12-08T08:11:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Avengers: Doomsday brings back Thor’s mature, stoic version: Chris Hemsworth",
+      "url": "https://theshillongtimes.com/2026/12/08/avengers-doomsday-brings-back-thors-mature-stoic-version-chris-hemsworth",
+      "published": "2026-12-08T08:09:55+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Rymbui asks teachers to trust CM’s assurance as KJDSTA plans rally",
+      "url": "https://theshillongtimes.com/2026/12/08/rymbui-asks-teachers-to-trust-cms-assurance-as-kjdsta-plans-rally",
+      "published": "2026-12-08T07:20:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Hek seeks Bengal CM’s intervention to protect Christians",
+      "url": "https://theshillongtimes.com/2026/12/08/hek-seeks-bengal-cms-intervention-to-protect-christians",
+      "published": "2026-12-08T07:18:28+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "INDIA bloc leaders sharpen attack on NCP(SP) and RJD",
+      "url": "https://theshillongtimes.com/2026/12/08/india-bloc-leaders-sharpen-attack-on-ncpsp-and-rjd",
+      "published": "2026-12-08T07:46:42+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "A security official stands guard ahead of a scheduled visit of Congress leaders Rahul Gandhi and Priyanka Gandhi Vadra at the Mata Kheer Bhawani Temple, in Jammu and Kashmir on Monday. (PTI)",
+      "url": "https://theshillongtimes.com/2026/12/08/a-security-official-stands-guard-ahead-of-a-scheduled-visit-of-congress-leaders-rahul-gandhi-and-priyanka-gandhi-vadra-at-the-mata-kheer-bhawani-temple-in-jammu-and-kashmir-on-monday-pti",
+      "published": "2026-12-08T07:44:33+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "SC issues notice to Centre, EC on plea challenging appointments of CEC Gyanesh Kumar, ECs",
+      "url": "https://theshillongtimes.com/2026/12/08/sc-issues-notice-to-centre-ec-on-plea-challenging-appointments-of-cec-gyanesh-kumar-ecs",
+      "published": "2026-12-08T07:44:16+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "U Lum Shyllong Deserved Answers, Not Assurances",
+      "url": "https://theshillongtimes.com/2026/12/08/u-lum-shyllong-deserved-answers-not-assurances",
+      "published": "2026-12-08T08:02:06+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Biblical Quotes in the Assembly: Has the Constitution Been Consulted?",
+      "url": "https://theshillongtimes.com/2026/12/08/biblical-quotes-in-the-assembly-has-the-constitution-been-consulted",
+      "published": "2026-12-08T08:01:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Letters to the Editor",
+      "url": "https://theshillongtimes.com/2026/12/08/letters-to-the-editor-239",
+      "published": "2026-12-08T07:58:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Hazlewood warns India’s young guns of tougher times ahead",
+      "url": "https://theshillongtimes.com/2026/12/08/hazlewood-warns-indias-young-guns-of-tougher-times-ahead",
+      "published": "2026-12-08T09:00:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "4 ways to spark curiosity, imagination in kids",
+      "url": "https://theshillongtimes.com/2026/12/08/4-ways-to-spark-curiosity-imagination-in-kids",
+      "published": "2026-12-08T08:06:41+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "PM Modi’s Dec 10-17 four-nation tour to deepen India’s bilateral partnerships: MEA",
+      "url": "https://theshillongtimes.com/2026/12/07/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea",
+      "published": "2026-12-07T19:01:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [],
+      "title": "Trump warns shutdown could halt Ukraine funds, says Zelensky could get 1st G20 invite if he ends war with Russia",
+      "url": "https://www.morungexpress.com/trump-warns-shutdown-could-halt-ukraine-funds-says-zelensky-could-get-1st-g20-invite-if-he-ends-war-with-russia",
+      "published": "2026-12-08T10:35:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [],
+      "title": "US Democrats vow to end Iran war, Trump tariffs",
+      "url": "https://www.morungexpress.com/us-democrats-vow-to-end-iran-war-trump-tariffs",
+      "published": "2026-12-08T10:34:24+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [],
+      "title": "Can't trace all chips abroad, Nvidia general counsel tells US",
+      "url": "https://www.morungexpress.com/cant-trace-all-chips-abroad-nvidia-general-counsel-tells-us",
+      "published": "2026-12-08T10:26:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [],
+      "title": "'Big things might happen': Sergio Gor ahead of PM Modi's US visit",
+      "url": "https://www.morungexpress.com/big-things-might-happen-sergio-gor-ahead-of-pm-modis-us-visit",
+      "published": "2026-12-08T10:24:51+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [],
+      "title": "Shraddha Kapoor calls Eetha as beginning of ‘Shraddha Kapoor 2.0’, says she's never received this kind of respect before",
+      "url": "https://www.morungexpress.com/shraddha-kapoor-calls-eetha-as-beginning-of-shraddha-kapoor-20-says-shes-never-received-this-kind-of-respect-before",
+      "published": "2026-12-08T10:20:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [],
+      "title": "Lily Collins’ iconic ‘Emily in Paris’ look finds a permanent home at Smithsonian museum",
+      "url": "https://www.morungexpress.com/lily-collins-iconic-emily-in-paris-look-finds-a-permanent-home-at-smithsonian-museum",
+      "published": "2026-12-08T10:16:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-morung-express",
+      "states": [],
+      "title": "Stephen Baldwin says Sean Penn was never his ‘buddy’",
+      "url": "https://www.morungexpress.com/stephen-baldwin-says-sean-penn-was-never-his-buddy",
+      "published": "2026-12-08T10:15:14+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
       "scope": "unassigned"
     },
     {
@@ -3093,25 +6013,256 @@
       "scope": "unassigned"
     },
     {
-      "source": "the-shillong-times",
+      "source": "hub-news",
       "states": [],
-      "title": "PM Modi’s Dec 10-17 four-nation tour to deepen India’s bilateral partnerships: MEA",
-      "url": "https://theshillongtimes.com/2026/12/07/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea",
-      "published": "2026-12-07T19:01:11+05:30",
+      "title": "Hub News | 8 December 2026",
+      "url": "https://hubnetwork.in/hub-news-8-december-2026",
+      "published": "2026-12-08T07:00:06+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
     },
     {
-      "source": "the-shillong-times",
+      "source": "hub-news",
       "states": [],
-      "title": "Rajnath Singh unveils DRDO missile start-up hub ‘SRIJAN’",
-      "url": "https://theshillongtimes.com/2026/12/07/rajnath-singh-unveils-drdo-missile-start-up-hub-srijan",
-      "published": "2026-12-07T14:04:20+05:30",
+      "title": "Siju-o Skanggipa changna narang festival-ko ong·atenga",
+      "url": "https://hubnetwork.in/siju-o-skanggipa-changna-narang-festival-ko-ong%C2%B7atenga",
+      "published": "2026-12-07T21:08:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Ropeway Project-ko jegalanio VPP, JAC baksa bakrima",
+      "url": "https://hubnetwork.in/ropeway-project-ko-jegalanio-vpp-jac-baksa-bakrima",
+      "published": "2026-12-07T18:46:02+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Ropeway project-ko jegale okumu chakaniko dontongchina M’laya sorkari mol•mola",
+      "url": "https://hubnetwork.in/ropeway-project-ko-jegale-okumu-chakaniko-dontongchina-mlaya-sorkari-molmola",
+      "published": "2026-12-07T16:20:38+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Lampi songni game cha·giparang Lemongrass aro Citronella to-rangko US-ona watgen",
+      "url": "https://hubnetwork.in/lampi-songni-game-cha%C2%B7giparang-lemongrass-aro-citronella-to-rangko-us-ona-watgen",
+      "published": "2026-12-07T16:02:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Hub News : English Podcast : December 07",
+      "url": "https://hubnetwork.in/hub-news-english-podcast-december-07-2",
+      "published": "2026-12-07T19:52:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Hek urges Bengal CM to protect Christians, ensure religious freedom",
+      "url": "https://hubnetwork.in/hek-urges-bengal-cm-to-protect-christians-ensure-religious-freedom",
+      "published": "2026-12-07T19:39:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "highland-post",
+      "states": [],
+      "title": "From Demonetisation to Delimitation: Ten Years of Reshaping India",
+      "url": "https://highlandpost.com/from-demonetisation-to-delimitation-ten-years-of-reshaping-india",
+      "published": "2026-12-08T08:00:39+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "highland-post",
+      "states": [],
+      "title": "Small State, Big Stakes",
+      "url": "https://highlandpost.com/small-state-big-stakes",
+      "published": "2026-12-08T07:59:24+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Kutzungte a hmeichhe chawi kangin record siam",
+      "url": "https://theaizawlpost.org/kutzungte-a-hmeichhe-chawi-kangin-record-siam",
+      "published": "2026-12-08T11:07:16+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Billboard 200-ah ‘Grand Theft Auto VI: The Album’ a la No.1",
+      "url": "https://theaizawlpost.org/billboard-200-ah-grand-theft-auto-vi-the-album-a-la-no-1",
+      "published": "2026-12-08T11:05:05+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "A zawna vawi nga chak zo lo Arsenal",
+      "url": "https://theaizawlpost.org/a-zawna-vawi-nga-chak-zo-lo-arsenal",
+      "published": "2026-12-08T11:03:41+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "MMA India National Open 2026: Mizo fighter pathum kutah gold medal!!",
+      "url": "https://theaizawlpost.org/mma-india-national-open-2026-mizo-fighter-pathum-kutah-gold-medal",
+      "published": "2026-12-08T11:02:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Hmawrbawkna race-a hnehna ropui sualchhuaktu Verstappen",
+      "url": "https://theaizawlpost.org/hmawrbawkna-race-a-hnehna-ropui-sualchhuaktu-verstappen",
+      "published": "2026-12-08T11:01:33+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Cinema kan en ve lai ni te kha aw..AR leh Zodin Cinema hall-K. Hmingthankaia",
+      "url": "https://theaizawlpost.org/cinema-kan-en-ve-lai-ni-te-kha-aw-ar-leh-zodin-cinema-hall-k-hmingthankaia",
+      "published": "2026-12-08T11:00:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Sensiari II bawk",
+      "url": "https://theaizawlpost.org/sensiari-ii-bawk",
+      "published": "2026-12-08T10:59:48+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Hormuz-ah US fighter in US F-16 fighter jet kap tla palh niin sawi",
+      "url": "https://theaizawlpost.org/hormuz-ah-us-fighter-in-us-f-16-fighter-jet-kap-tla-palh-niin-sawi",
+      "published": "2026-12-08T10:59:03+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Pakistan in an ramchhunga inbeihnaah India inrawlhin puh, India in pha thung",
+      "url": "https://theaizawlpost.org/pakistan-in-an-ramchhunga-inbeihnaah-india-inrawlhin-puh-india-in-pha-thung",
+      "published": "2026-12-08T10:58:16+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Thlai phurhchhuahna atana hman tum monorail hawng",
+      "url": "https://theaizawlpost.org/thlai-phurhchhuahna-atana-hman-tum-monorail-hawng",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "AYUSH damdawi that zia hriatna atan free clinic nei",
+      "url": "https://theaizawlpost.org/ayush-damdawi-that-zia-hriatna-atan-free-clinic-nei",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "SpiceJet in harsatna tawk mek, tluchhe mai thei dinhmunah ding!",
+      "url": "https://theaizawlpost.org/spicejet-in-harsatna-tawk-mek-tluchhe-mai-thei-dinhmunah-ding",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Nikumah aiin kuminah lirthei thar tam tawh",
+      "url": "https://theaizawlpost.org/nikumah-aiin-kuminah-lirthei-thar-tam-tawh-2",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-aizawl-post",
+      "states": [],
+      "title": "Yemen hel pawl Houthis in drone hmangin Saudi Arabia bei",
+      "url": "https://theaizawlpost.org/yemen-hel-pawl-houthis-in-drone-hmangin-saudi-arabia-bei",
+      "published": "2026-12-08",
+      "precision": "date",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -3123,6 +6274,226 @@
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Maruti commissions 25 automated driving test tracks in Rajasthan",
+      "url": "https://nagalandpost.com/maruti-commissions-25-automated-driving-test-tracks-in-rajasthan",
+      "published": "2026-12-08T11:25:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Gold rallies Rs 3,300 to Rs 1.34 lakh per 10 gm as season buying lifts prices",
+      "url": "https://nagalandpost.com/gold-rallies-rs-3300-to-rs-1-34-lakh-per-10-gm-as-season-buying-lifts-prices",
+      "published": "2026-12-08T11:24:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Premier League: Gabriel rescues Arsenal in 1-1 draw against Tottenham",
+      "url": "https://nagalandpost.com/premier-league-gabriel-rescues-arsenal-in-1-1-draw-against-tottenham",
+      "published": "2026-12-08T11:15:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "PVL: Kolkata Thunderbolts register first win of season",
+      "url": "https://nagalandpost.com/pvl-kolkata-thunderbolts-register-first-win-of-season",
+      "published": "2026-12-08T11:12:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "India working to become global defence manufacturing hub: Rajnath",
+      "url": "https://nagalandpost.com/india-working-to-become-global-defence-manufacturing-hub-rajnath",
+      "published": "2026-12-08T11:10:45+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Cong alleges ‘scam’ in UPPSC recruitment, says Adityanath govt mired in ‘corruption’",
+      "url": "https://nagalandpost.com/cong-alleges-scam-in-uppsc-recruitment-says-adityanath-govt-mired-in-corruption",
+      "published": "2026-12-08T11:09:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Parul University holds 10th convocation ceremony",
+      "url": "https://nagalandpost.com/parul-university-holds-10th-convocation-ceremony",
+      "published": "2026-12-08T11:08:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Aircraft shortage, rising ATF costs driving up airfares: Naidu",
+      "url": "https://nagalandpost.com/aircraft-shortage-rising-atf-costs-driving-up-airfares-naidu",
+      "published": "2026-12-08T11:07:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "SC issues notice to Centre, EC on plea challenging appointments of CEC, ECs",
+      "url": "https://nagalandpost.com/sc-issues-notice-to-centre-ec-on-plea-challenging-appointments-of-cec-ecs",
+      "published": "2026-12-08T11:05:19+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Stalin attacks CM Vijay’s ‘silence’ on Thirupparankundram issue",
+      "url": "https://nagalandpost.com/stalin-attacks-cm-vijays-silence-on-thirupparankundram-issue",
+      "published": "2026-12-08T11:04:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Amit Shah pays tributes to martyrs, veterans on Armed Forces Flag Day",
+      "url": "https://nagalandpost.com/amit-shah-pays-tributes-to-martyrs-veterans-on-armed-forces-flag-day",
+      "published": "2026-12-08T11:03:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Kishor calls ratification of delimitationBill by Bihar House ‘black day’ for state",
+      "url": "https://nagalandpost.com/kishor-calls-ratification-of-delimitationbill-by-bihar-house-black-day-for-state",
+      "published": "2026-12-08T11:02:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Removing ‘fake saint’ priority: Akhilesh",
+      "url": "https://nagalandpost.com/removing-fake-saint-priority-akhilesh",
+      "published": "2026-12-08T11:01:42+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "The Impartial Power Of God",
+      "url": "https://nagalandpost.com/the-impartial-power-of-god-2",
+      "published": "2026-12-08T10:54:06+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Power Plays Truant",
+      "url": "https://nagalandpost.com/power-plays-truant",
+      "published": "2026-12-08T10:53:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "On the riin and ilp resolution: Disappointment, disagreement, dissent",
+      "url": "https://nagalandpost.com/on-the-riin-and-ilp-resolution-disappointment-disagreement-dissent",
+      "published": "2026-12-08T10:52:46+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "“Look where your map has brought us to. This is certainly not a tourist village but a jungle.”",
+      "url": "https://nagalandpost.com/look-where-your-map-has-brought-us-to-this-is-certainly-not-a-tourist-village-but-a-jungle",
+      "published": "2026-12-08T10:26:49+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "SC seeks framework to verify journalists",
+      "url": "https://nagalandpost.com/sc-seeks-framework-to-verify-journalists",
+      "published": "2026-12-08T10:24:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "nagaland-post",
+      "states": [],
+      "title": "Five states ratify delimitation-linked women’s reservation Bill",
+      "url": "https://nagalandpost.com/five-states-ratify-delimitation-linked-womens-reservation-bill",
+      "published": "2026-12-08T10:14:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "mawphor",
+      "states": [],
+      "title": "Ka jingïoh rung laitlan ki mynder na khappud Indo-Bangladesh",
+      "url": "https://mawphor.com/ka-jingioh-rung-laitlan-ki-mynder-na-khappud-indo-bangladesh-3",
+      "published": "2026-12-08T11:33:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -3150,17 +6521,6 @@
     {
       "source": "northeast-now",
       "states": [],
-      "title": "How to Live in Present Moment and Find Inner Peace",
-      "url": "https://nenow.in/opinion/how-to-live-in-present-moment-and-find-inner-peace.html",
-      "published": "2026-12-07T19:54:47+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "northeast-now",
-      "states": [],
       "title": "Tourists stranded in Atal Tunnel breaks into a dance, netizens praise them for turning serious moments light into positive period",
       "url": "https://nenow.in/web-stories/tourists-stranded-in-atal-tunnel-breaks-into-a-dance-netizens-praise-them-for-making-serious-moments-light-into-a-positive-time",
       "published": "2026-12-07T17:13:56+05:30",
@@ -3171,28 +6531,28 @@
     }
   ],
   "status": {
-    "asomiya-pratidin": {
-      "status": "collected (partial)",
-      "detail": "9 attributed, 24 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:36:16+05:30",
-      "dated_metadata": 60,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
     "imphal-free-press": {
-      "status": "none found in crawl",
-      "detail": "6 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:36:16+05:30",
+      "status": "collected (partial)",
+      "detail": "2 attributed, 1 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:23:33+05:30",
       "dated_metadata": 6,
       "errors": [
         "HTTP 403"
       ]
     },
+    "asomiya-pratidin": {
+      "status": "collected (partial)",
+      "detail": "10 attributed, 32 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:23:37+05:30",
+      "dated_metadata": 61,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
     "echo-of-arunachal": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-08T03:36:24+05:30",
+      "checked_at": "2026-12-08T12:23:48+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3200,34 +6560,34 @@
     },
     "barak-bulletin": {
       "status": "collected (partial)",
-      "detail": "1 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:36:41+05:30",
-      "dated_metadata": 37,
+      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:24:04+05:30",
+      "dated_metadata": 35,
       "errors": []
     },
-    "the-sangai-express": {
-      "status": "none found in crawl",
-      "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:36:50+05:30",
-      "dated_metadata": 9,
+    "the-assam-tribune": {
+      "status": "collected (partial)",
+      "detail": "16 attributed, 16 pending state review; bounded public crawl. 16 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:24:11+05:30",
+      "dated_metadata": 108,
       "errors": [
         "HTTP 404"
       ]
     },
-    "the-assam-tribune": {
-      "status": "collected (partial)",
-      "detail": "5 attributed, 16 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:36:56+05:30",
-      "dated_metadata": 126,
+    "the-sangai-express": {
+      "status": "none found in crawl",
+      "detail": "9 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-08T12:24:11+05:30",
+      "dated_metadata": 9,
       "errors": [
         "HTTP 404"
       ]
     },
     "the-sentinel": {
       "status": "collected (partial)",
-      "detail": "14 attributed, 10 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:37:01+05:30",
-      "dated_metadata": 56,
+      "detail": "44 attributed, 28 pending state review; bounded public crawl. 53 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:24:27+05:30",
+      "dated_metadata": 102,
       "errors": [
         "HTTP 404"
       ]
@@ -3235,7 +6595,7 @@
     "the-arunachal-times": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-08T03:37:10+05:30",
+      "checked_at": "2026-12-08T12:24:33+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3244,71 +6604,73 @@
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-08T03:37:14+05:30",
+      "checked_at": "2026-12-08T12:24:37+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "the-sports-room": {
-      "status": "none found in crawl",
-      "detail": "46 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:37:42+05:30",
-      "dated_metadata": 46,
+    "the-shillong-times": {
+      "status": "collected (partial)",
+      "detail": "5 attributed, 41 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:24:49+05:30",
+      "dated_metadata": 65,
       "errors": []
     },
     "zonet-and-lps": {
       "status": "manual review",
       "detail": "Broadcast source. News bulletins need review; no transcript collection configured."
     },
-    "hub-news": {
-      "status": "collected (partial)",
-      "detail": "17 attributed, 6 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:37:52+05:30",
-      "dated_metadata": 41,
+    "the-sports-room": {
+      "status": "none found in crawl",
+      "detail": "46 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-08T12:25:09+05:30",
+      "dated_metadata": 46,
       "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
-      "detail": "33 attributed, 22 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:37:56+05:30",
+      "detail": "34 attributed, 29 pending state review; bounded public crawl. 34 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:25:13+05:30",
       "dated_metadata": 125,
       "errors": [
         "HTTP 404"
       ]
     },
-    "mawphor": {
-      "status": "none found in crawl",
-      "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:37:58+05:30",
-      "dated_metadata": 75,
-      "errors": []
-    },
-    "the-aizawl-post": {
-      "status": "none found in crawl",
-      "detail": "65 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:38:00+05:30",
-      "dated_metadata": 65,
-      "errors": []
-    },
-    "the-shillong-times": {
+    "hub-news": {
       "status": "collected (partial)",
-      "detail": "3 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:38:04+05:30",
-      "dated_metadata": 70,
+      "detail": "21 attributed, 7 pending state review; bounded public crawl. 25 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:25:32+05:30",
+      "dated_metadata": 43,
       "errors": []
+    },
+    "ukhrul-times": {
+      "status": "collected (partial)",
+      "detail": "6 attributed, 0 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:25:37+05:30",
+      "dated_metadata": 10,
+      "errors": [
+        "robots unavailable or disallows URL"
+      ]
     },
     "highland-post": {
       "status": "collected (partial)",
-      "detail": "10 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:38:09+05:30",
+      "detail": "13 attributed, 2 pending state review; bounded public crawl. 16 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:25:39+05:30",
       "dated_metadata": 65,
+      "errors": []
+    },
+    "the-aizawl-post": {
+      "status": "collected (partial)",
+      "detail": "4 attributed, 14 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:25:47+05:30",
+      "dated_metadata": 46,
       "errors": []
     },
     "tripura-times": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-08T03:38:10+05:30",
+      "checked_at": "2026-12-08T12:25:49+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -3321,55 +6683,53 @@
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-08T03:38:15+05:30",
+      "checked_at": "2026-12-08T12:25:55+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "ukhrul-times": {
+    "meghalaya-monitor": {
       "status": "collected (partial)",
-      "detail": "6 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:38:20+05:30",
-      "dated_metadata": 10,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
+      "detail": "3 attributed, 1 pending state review; bounded public crawl. 3 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:26:03+05:30",
+      "dated_metadata": 71,
+      "errors": []
+    },
+    "nagaland-post": {
+      "status": "collected (partial)",
+      "detail": "33 attributed, 19 pending state review; bounded public crawl. 33 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:26:15+05:30",
+      "dated_metadata": 294,
+      "errors": []
     },
     "sikkim-chronicle": {
       "status": "none found in crawl",
       "detail": "42 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:38:44+05:30",
+      "checked_at": "2026-12-08T12:26:16+05:30",
       "dated_metadata": 42,
-      "errors": []
-    },
-    "meghalaya-monitor": {
-      "status": "collected (partial)",
-      "detail": "3 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:38:46+05:30",
-      "dated_metadata": 71,
       "errors": []
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-08T03:38:47+05:30",
+      "checked_at": "2026-12-08T12:26:16+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "nagaland-post": {
-      "status": "none found in crawl",
-      "detail": "355 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:38:55+05:30",
-      "dated_metadata": 355,
+    "eastern-mirror": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-08T12:26:21+05:30",
+      "dated_metadata": 0,
       "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-08T03:38:55+05:30",
+      "checked_at": "2026-12-08T12:26:21+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -3378,64 +6738,68 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-08T03:38:55+05:30",
+      "checked_at": "2026-12-08T12:26:21+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
+    "mawphor": {
+      "status": "collected (partial)",
+      "detail": "12 attributed, 1 pending state review; bounded public crawl. 12 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:26:21+05:30",
+      "dated_metadata": 61,
+      "errors": [
+        "source time budget reached"
+      ]
+    },
     "tripura-star-news": {
       "status": "collected (partial)",
-      "detail": "10 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:38:57+05:30",
+      "detail": "10 attributed, 1 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:27:02+05:30",
       "dated_metadata": 31,
-      "errors": []
-    },
-    "eastern-mirror": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-08T03:39:03+05:30",
-      "dated_metadata": 0,
-      "errors": []
-    },
-    "eastmojo": {
-      "status": "collected (partial)",
-      "detail": "6 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:39:30+05:30",
-      "dated_metadata": 79,
       "errors": []
     },
     "sikkim-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-08T03:39:38+05:30",
+      "checked_at": "2026-12-08T12:27:15+05:30",
       "dated_metadata": 0,
       "errors": [
         "ReadTimeout"
       ]
     },
     "mokokchung-times": {
-      "status": "none found in crawl",
-      "detail": "33 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-08T03:39:39+05:30",
-      "dated_metadata": 33,
+      "status": "collected (partial)",
+      "detail": "15 attributed, 0 pending state review; bounded public crawl. 15 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:27:33+05:30",
+      "dated_metadata": 31,
       "errors": [
         "HTTP 404"
       ]
     },
     "india-today-ne": {
       "status": "collected (partial)",
-      "detail": "30 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:40:02+05:30",
+      "detail": "34 attributed, 1 pending state review; bounded public crawl. 46 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:27:36+05:30",
       "dated_metadata": 53,
       "errors": []
     },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "25 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-08T03:40:02+05:30",
+      "detail": "34 attributed, 1 pending state review; bounded public crawl. 38 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:27:38+05:30",
       "dated_metadata": 75,
       "errors": []
+    },
+    "eastmojo": {
+      "status": "collected (partial)",
+      "detail": "6 attributed, 0 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-08T12:28:08+05:30",
+      "dated_metadata": 78,
+      "errors": [
+        "HTTP 429"
+      ]
     }
   }
 }
