@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-10",
   "mode": "collected",
-  "generated_at": "2026-12-10T14:34:33+05:30",
+  "generated_at": "2026-12-10T15:55:37+05:30",
   "cutoff": "2026-12-10T14:00:00+05:30",
   "collected_through": "2026-12-10T14:00:00+05:30",
   "window": "09 Dec 2026 14:00 to 10 Dec 2026 14:00 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
@@ -108,7 +108,7 @@
       "published": "2026-12-10T13:48:02+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -251,7 +251,7 @@
       "published": "2026-12-10T13:30:29+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -329,7 +329,7 @@
       "published": "2026-12-10T13:15:19+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -382,7 +382,7 @@
       "published": "2026-12-10T13:00:00+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -909,7 +909,7 @@
       "published": "2026-12-10T11:38:37+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1104,7 +1104,7 @@
       "published": "2026-12-10T11:09:42+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1466,7 +1466,7 @@
       "published": "2026-12-10T10:40:53+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1592,12 +1592,12 @@
       "states": [
         "Assam"
       ],
-      "title": "Justice Ujjal Bhuyan calls custodial violence, encounter killings ‘anti-national’; flags Assam Human Rights Commission’s inaction",
+      "title": "Justice Ujjal Bhuyan calls custodial violence, encounter killings ‘anti-national’, flags Assam Human Right ...",
       "url": "https://nenow.in/national/justice-ujjal-bhuyan-calls-custodial-violence-encounter-killings-anti-national-flags-assam-human-rights-commissions-inaction.html",
       "published": "2026-12-10T10:28:49+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1802,7 +1802,7 @@
       "published": "2026-12-10T09:47:39+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1867,7 +1867,7 @@
       "published": "2026-12-10T09:13:54+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -2256,6 +2256,19 @@
       "scope": "state"
     },
     {
+      "source": "imphal-free-press",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Hornbill Festival Waste Audit: 28,139 kg Generated, 20,674 kg Kept Off the Dumpsite, Nagaland Says",
+      "url": "https://www.ifp.co.in/hornbill-festival-waste-audit-2026",
+      "published": "2026-12-10T06:54:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
       "source": "barak-bulletin",
       "states": [
         "Assam"
@@ -2393,6 +2406,32 @@
       "title": "Nagaland reach U-23 State A Trophy Plate final, to face Bihar",
       "url": "https://mokokchungtimes.com/nagaland-reach-u-23-state-a-trophy-plate-final-to-face-bihar",
       "published": "2026-12-10T03:20:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Over 20 tonnes of Hornbill Festival waste diverted through composting, recycling",
+      "url": "https://mokokchungtimes.com/over-20-tonnes-of-hornbill-festival-waste-diverted-through-composting-recycling",
+      "published": "2026-12-10T02:35:08+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Nine tribes showcase indigenous traditions at Cultural Connect in Kisama",
+      "url": "https://mokokchungtimes.com/nine-tribes-showcase-indigenous-traditions-at-cultural-connect-in-kisama",
+      "published": "2026-12-10T02:31:31+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -4695,6 +4734,17 @@
       "scope": "unassigned"
     },
     {
+      "source": "imphal-free-press",
+      "states": [],
+      "title": "DoNER Schemes: Cabinet Approves ₹30,000 Crore for 2026 to 2031 and Merges Three Into PM-DevINE 2.0",
+      "url": "https://www.ifp.co.in/doner-schemes-cabinet-pm-devine-2-0",
+      "published": "2026-12-10T11:33:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
       "source": "the-assam-tribune",
       "states": [],
       "title": "Mahito Shikama named Honda CEO as Mibe takes chair role",
@@ -4961,105 +5011,6 @@
     {
       "source": "the-sentinel",
       "states": [],
-      "title": "Vaibhav Sooryavanshi Named Bihar Captain for Vijay Hazare Trophy 2026-27",
-      "url": "https://www.sentinelassam.com/sports-news/vaibhav-sooryavanshi-named-bihar-captain-for-vijay-hazare-trophy-2026-27",
-      "published": "2026-12-10T10:54:18+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "FC Goa Thrash Odisha FC 5-3 After Christian Borrego’s First-Half Hat-Trick in ISL",
-      "url": "https://www.sentinelassam.com/sports-news/fc-goa-thrash-odisha-fc-5-3-after-christian-borregos-first-half-hat-trick-in-isl",
-      "published": "2026-12-10T10:39:49+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Pat Cummins Faces Boos from Perth Crowd as Sandpaper Controversy Resurfaces",
-      "url": "https://www.sentinelassam.com/sports-news/pat-cummins-faces-boos-from-perth-crowd-as-sandpaper-controversy-resurfaces",
-      "published": "2026-12-10T10:36:28+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Christian Eriksen Announces Retirement from Professional Football at 34",
-      "url": "https://www.sentinelassam.com/sports-news/christian-eriksen-announces-retirement-from-professional-football-at-34",
-      "published": "2026-12-10T10:33:03+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Sayali and Sneh Shine as India Dismiss South Africa for 276 in One-Off Test",
-      "url": "https://www.sentinelassam.com/sports-news/sayali-and-sneh-shine-as-india-dismiss-south-africa-for-276-in-one-off-test",
-      "published": "2026-12-10T10:29:01+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Barcelona Beat Manchester City 2-1 as Slavia Praha Stun Bayern 5-3 in Champions League",
-      "url": "https://www.sentinelassam.com/sports-news/barcelona-beat-manchester-city-2-1-as-slavia-praha-stun-bayern-5-3-in-champions-league",
-      "published": "2026-12-10T10:25:11+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Afghanistan Launches Retaliatory Strikes on Pakistani Intelligence in Balochistan",
-      "url": "https://www.sentinelassam.com/breakingnews/afghanistan-launches-retaliatory-strikes-on-pakistani-intelligence-in-balochistan",
-      "published": "2026-12-09T15:58:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Iran Declares 9th December National Holiday Amid Winter Energy Crisis and Flu Outbreak",
-      "url": "https://www.sentinelassam.com/breakingnews/iran-declares-9th-december-national-holiday-amid-winter-energy-crisis-and-flu-outbreak",
-      "published": "2026-12-09T15:31:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "NYT probes: How China accessed Nvidia chips, Huang sheltered billions from tax",
-      "url": "https://www.sentinelassam.com/more-news/international/nyt-probes-how-china-accessed-nvidia-chips-huang-sheltered-billions-from-tax",
-      "published": "2026-12-09T14:12:02+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
       "title": "Six daily habits to manage chronic inflammation in winter",
       "url": "https://www.sentinelassam.com/more-news/health/six-daily-habits-to-manage-chronic-inflammation-in-winter",
       "published": "2026-12-10T09:51:10+05:30",
@@ -5181,53 +5132,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Sindarov crushes Gukesh in Game 12, moves within a draw of world title",
-      "url": "https://theshillongtimes.com/2026/12/10/sindarov-crushes-gukesh-in-game-12-moves-within-a-draw-of-world-title",
-      "published": "2026-12-10T09:00:09+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "Lakshya Sen stuns world No. 1 Kunlavut at World Tour Finals",
-      "url": "https://theshillongtimes.com/2026/12/10/lakshya-sen-stuns-world-no-1-kunlavut-at-world-tour-finals",
-      "published": "2026-12-10T08:57:08+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "Mandaviya, Telangana CM to attend KIYG opening ceremony",
-      "url": "https://theshillongtimes.com/2026/12/10/mandaviya-telangana-cm-to-attend-kiyg-opening-ceremony",
-      "published": "2026-12-10T08:53:50+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "Zverev, Rybakina headline singles draws at Australian Open",
-      "url": "https://theshillongtimes.com/2026/12/10/zverev-rybakina-headline-singles-draws-at-australian-open",
-      "published": "2026-12-10T08:53:20+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "VPP opposes seat expansion, refers to financial strain",
-      "url": "https://theshillongtimes.com/2026/12/10/vpp-opposes-seat-expansion-refers-to-financial-strain",
-      "published": "2026-12-10T06:40:54+05:30",
+      "title": "Claxton, Campbelle take Windies home as Pakistan falter in 1st T20I",
+      "url": "https://theshillongtimes.com/2026/12/10/claxton-campbelle-take-windies-home-as-pakistan-falter-in-1st-t20i",
+      "published": "2026-12-10T08:46:32+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -5236,9 +5143,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Iran-backed Houthis hit Saudi skyscraper; at least 13 injured",
-      "url": "https://theshillongtimes.com/2026/12/10/iran-backed-houthis-hit-saudi-skyscraper-at-least-13-injured",
-      "published": "2026-12-10T08:22:07+05:30",
+      "title": "Champion weightlifter gets four-year ban for failed dope test",
+      "url": "https://theshillongtimes.com/2026/12/10/champion-weightlifter-gets-four-year-ban-for-failed-dope-test",
+      "published": "2026-12-10T08:30:24+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -5291,6 +5198,17 @@
     {
       "source": "the-shillong-times",
       "states": [],
+      "title": "VPP opposes seat expansion, refers to financial strain",
+      "url": "https://theshillongtimes.com/2026/12/10/vpp-opposes-seat-expansion-refers-to-financial-strain",
+      "published": "2026-12-10T06:40:54+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
       "title": "Give 50% tickets to women: Mehtab challenges VPP",
       "url": "https://theshillongtimes.com/2026/12/10/give-50-tickets-to-women-mehtab-challenges-vpp",
       "published": "2026-12-10T06:36:03+05:30",
@@ -5324,6 +5242,39 @@
     {
       "source": "the-shillong-times",
       "states": [],
+      "title": "From Dhurandhar to Diljit: What India googled in 2026",
+      "url": "https://theshillongtimes.com/2026/12/10/from-dhurandhar-to-diljit-what-india-googled-in-2026",
+      "published": "2026-12-10T08:08:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Entertainment Buzz",
+      "url": "https://theshillongtimes.com/2026/12/10/entertainment-buzz-595",
+      "published": "2026-12-10T08:07:06+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Sonam Kapoor calls out BMC on rising air pollution in Mumbai",
+      "url": "https://theshillongtimes.com/2026/12/10/sonam-kapoor-calls-out-bmc-on-rising-air-pollution-in-mumbai",
+      "published": "2026-12-10T08:03:02+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
       "title": "Comic book icon Frank Miller, creator of Sin City and 300, passes away",
       "url": "https://theshillongtimes.com/2026/12/10/comic-book-icon-frank-miller-creator-of-sin-city-and-300-passes-away",
       "published": "2026-12-10T08:01:02+05:30",
@@ -5346,31 +5297,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Some Questions for the So-Called “Nature Lovers” & Dissenters Against the “Ropeway Project”",
-      "url": "https://theshillongtimes.com/2026/12/10/some-questions-for-the-so-called-nature-lovers-dissenters-against-the-ropeway-project",
-      "published": "2026-12-10T07:56:02+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "Who’s Mapping Springs & Rivers?",
-      "url": "https://theshillongtimes.com/2026/12/10/whos-mapping-springs-rivers",
-      "published": "2026-12-10T07:54:57+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "Letters to the Editor",
-      "url": "https://theshillongtimes.com/2026/12/10/letters-to-the-editor-241",
-      "published": "2026-12-10T07:53:43+05:30",
+      "title": "Iran-backed Houthis hit Saudi skyscraper; at least 13 injured",
+      "url": "https://theshillongtimes.com/2026/12/10/iran-backed-houthis-hit-saudi-skyscraper-at-least-13-injured",
+      "published": "2026-12-10T08:22:07+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -5404,39 +5333,6 @@
       "title": "Pak rejects Afghanistan claim of airstrikes in Balochistan",
       "url": "https://theshillongtimes.com/2026/12/10/pak-rejects-afghanistan-claim-of-airstrikes-in-balochistan",
       "published": "2026-12-10T08:15:07+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "From Dhurandhar to Diljit: What India googled in 2026",
-      "url": "https://theshillongtimes.com/2026/12/10/from-dhurandhar-to-diljit-what-india-googled-in-2026",
-      "published": "2026-12-10T08:08:31+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "Entertainment Buzz",
-      "url": "https://theshillongtimes.com/2026/12/10/entertainment-buzz-595",
-      "published": "2026-12-10T08:07:06+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-shillong-times",
-      "states": [],
-      "title": "Sonam Kapoor calls out BMC on rising air pollution in Mumbai",
-      "url": "https://theshillongtimes.com/2026/12/10/sonam-kapoor-calls-out-bmc-on-rising-air-pollution-in-mumbai",
-      "published": "2026-12-10T08:03:02+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -5492,6 +5388,83 @@
       "title": "‘Law and order low on order under BJP govt in UP’: Akhilesh after attack",
       "url": "https://theshillongtimes.com/2026/12/10/law-and-order-low-on-order-under-bjp-govt-in-up-akhilesh-after-attack",
       "published": "2026-12-10T07:41:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Some Questions for the So-Called “Nature Lovers” & Dissenters Against the “Ropeway Project”",
+      "url": "https://theshillongtimes.com/2026/12/10/some-questions-for-the-so-called-nature-lovers-dissenters-against-the-ropeway-project",
+      "published": "2026-12-10T07:56:02+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Who’s Mapping Springs & Rivers?",
+      "url": "https://theshillongtimes.com/2026/12/10/whos-mapping-springs-rivers",
+      "published": "2026-12-10T07:54:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Letters to the Editor",
+      "url": "https://theshillongtimes.com/2026/12/10/letters-to-the-editor-241",
+      "published": "2026-12-10T07:53:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Sindarov crushes Gukesh in Game 12, moves within a draw of world title",
+      "url": "https://theshillongtimes.com/2026/12/10/sindarov-crushes-gukesh-in-game-12-moves-within-a-draw-of-world-title",
+      "published": "2026-12-10T09:00:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Lakshya Sen stuns world No. 1 Kunlavut at World Tour Finals",
+      "url": "https://theshillongtimes.com/2026/12/10/lakshya-sen-stuns-world-no-1-kunlavut-at-world-tour-finals",
+      "published": "2026-12-10T08:57:08+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Mandaviya, Telangana CM to attend KIYG opening ceremony",
+      "url": "https://theshillongtimes.com/2026/12/10/mandaviya-telangana-cm-to-attend-kiyg-opening-ceremony",
+      "published": "2026-12-10T08:53:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Zverev, Rybakina headline singles draws at Australian Open",
+      "url": "https://theshillongtimes.com/2026/12/10/zverev-rybakina-headline-singles-draws-at-australian-open",
+      "published": "2026-12-10T08:53:20+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -5960,72 +5933,6 @@
       "scope": "unassigned"
     },
     {
-      "source": "highland-post",
-      "states": [],
-      "title": "Wake Up, India: What Ladakh’s Ballot-Paper Elections Teach Us About Saving Public Trust in Our Democracy",
-      "url": "https://highlandpost.com/wake-up-india-what-ladakhs-ballot-paper-elections-teach-us-about-saving-public-trust-in-our-democracy",
-      "published": "2026-12-10T08:00:33+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "highland-post",
-      "states": [],
-      "title": "The costly illusion of representation",
-      "url": "https://highlandpost.com/the-costly-illusion-of-representation",
-      "published": "2026-12-10T07:59:27+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "highland-post",
-      "states": [],
-      "title": "When will the law catch up with the KSU?",
-      "url": "https://highlandpost.com/when-will-the-law-catch-up-with-the-ksu",
-      "published": "2026-12-10T07:58:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "EKH-o Shubham Zero Waste Period Mission-ko a•bachengata",
-      "url": "https://hubnetwork.in/ekh-o-shubham-zero-waste-period-mission-ko-abachengata",
-      "published": "2026-12-10T13:45:12+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "VPP-ko ‘Confused People’s Party’ ine mingskachina CM aganani ja•man ding•chaogrikani ong•kata",
-      "url": "https://hubnetwork.in/vpp-ko-confused-peoples-party-ine-mingskachina-cm-aganani-jaman-dingchaogrikani-ongkata",
-      "published": "2026-12-09T15:04:50+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "“Do it in the streets, not in this sacred House”: Ampareen tears into VPP over Assembly drama",
-      "url": "https://hubnetwork.in/do-it-in-the-streets-not-in-this-sacred-house-ampareen-tears-into-vpp-over-assembly-drama",
-      "published": "2026-12-10T10:23:36+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
       "source": "hub-news",
       "states": [],
       "title": "Hub News : English Podcast : December 09",
@@ -6050,9 +5957,42 @@
     {
       "source": "hub-news",
       "states": [],
+      "title": "‘I folded my hands, but they did not spare me’: Injured cop recounts Nellie attack",
+      "url": "https://hubnetwork.in/i-folded-my-hands-but-they-did-not-spare-me-injured-cop-recounts-nellie-attack",
+      "published": "2026-12-10T13:45:19+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "“Do it in the streets, not in this sacred House”: Ampareen tears into VPP over Assembly drama",
+      "url": "https://hubnetwork.in/do-it-in-the-streets-not-in-this-sacred-house-ampareen-tears-into-vpp-over-assembly-drama",
+      "published": "2026-12-10T10:23:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
       "title": "Hub News | 10 December 2026",
       "url": "https://hubnetwork.in/hub-news-10-december-2026",
       "published": "2026-12-10T07:00:52+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "mawphor",
+      "states": [],
+      "title": "Hiar dor ka long briew ba jyllei ki kam sniew",
+      "url": "https://mawphor.com/hiar-dor-ka-long-briew-ba-jyllei-ki-kam-sniew-4",
+      "published": "2026-12-10T10:32:05+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -6191,14 +6131,36 @@
       "scope": "unassigned"
     },
     {
-      "source": "mawphor",
+      "source": "highland-post",
       "states": [],
-      "title": "Hiar dor ka long briew ba jyllei ki kam sniew",
-      "url": "https://mawphor.com/hiar-dor-ka-long-briew-ba-jyllei-ki-kam-sniew-4",
-      "published": "2026-12-10T10:32:05+05:30",
+      "title": "Wake Up, India: What Ladakh’s Ballot-Paper Elections Teach Us About Saving Public Trust in Our Democracy",
+      "url": "https://highlandpost.com/wake-up-india-what-ladakhs-ballot-paper-elections-teach-us-about-saving-public-trust-in-our-democracy",
+      "published": "2026-12-10T08:00:33+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher article metadata",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "highland-post",
+      "states": [],
+      "title": "The costly illusion of representation",
+      "url": "https://highlandpost.com/the-costly-illusion-of-representation",
+      "published": "2026-12-10T07:59:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "highland-post",
+      "states": [],
+      "title": "When will the law catch up with the KSU?",
+      "url": "https://highlandpost.com/when-will-the-law-catch-up-with-the-ksu",
+      "published": "2026-12-10T07:58:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
       "scope": "unassigned"
     },
     {
@@ -6577,29 +6539,28 @@
     }
   ],
   "status": {
-    "imphal-free-press": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: HTTP 403, HTTP 503",
-      "checked_at": "2026-12-10T14:30:07+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "HTTP 403",
-        "HTTP 503"
-      ]
-    },
     "asomiya-pratidin": {
       "status": "collected (partial)",
       "detail": "7 attributed, 31 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:30:18+05:30",
-      "dated_metadata": 61,
+      "checked_at": "2026-12-10T15:51:16+05:30",
+      "dated_metadata": 60,
       "errors": [
         "HTTP 404"
+      ]
+    },
+    "imphal-free-press": {
+      "status": "collected (partial)",
+      "detail": "1 attributed, 1 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:51:21+05:30",
+      "dated_metadata": 11,
+      "errors": [
+        "HTTP 403"
       ]
     },
     "echo-of-arunachal": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-10T14:30:29+05:30",
+      "checked_at": "2026-12-10T15:51:29+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -6608,14 +6569,14 @@
     "barak-bulletin": {
       "status": "collected (partial)",
       "detail": "4 attributed, 0 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:30:40+05:30",
+      "checked_at": "2026-12-10T15:51:36+05:30",
       "dated_metadata": 31,
       "errors": []
     },
     "the-sangai-express": {
       "status": "none found in crawl",
       "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-10T14:30:53+05:30",
+      "checked_at": "2026-12-10T15:51:48+05:30",
       "dated_metadata": 9,
       "errors": [
         "HTTP 404"
@@ -6624,16 +6585,16 @@
     "the-assam-tribune": {
       "status": "collected (partial)",
       "detail": "17 attributed, 13 pending state review; bounded public crawl. 17 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:30:54+05:30",
-      "dated_metadata": 108,
+      "checked_at": "2026-12-10T15:52:02+05:30",
+      "dated_metadata": 111,
       "errors": [
         "HTTP 404"
       ]
     },
     "the-sentinel": {
       "status": "collected (partial)",
-      "detail": "57 attributed, 26 pending state review; bounded public crawl. 70 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:31:09+05:30",
+      "detail": "47 attributed, 17 pending state review; bounded public crawl. 70 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:52:07+05:30",
       "dated_metadata": 131,
       "errors": [
         "HTTP 404"
@@ -6642,7 +6603,7 @@
     "the-arunachal-times": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-10T14:31:15+05:30",
+      "checked_at": "2026-12-10T15:52:15+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -6651,7 +6612,7 @@
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-10T14:31:19+05:30",
+      "checked_at": "2026-12-10T15:52:20+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -6659,9 +6620,9 @@
     },
     "the-shillong-times": {
       "status": "collected (partial)",
-      "detail": "6 attributed, 36 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:31:34+05:30",
-      "dated_metadata": 62,
+      "detail": "2 attributed, 38 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:52:37+05:30",
+      "dated_metadata": 69,
       "errors": []
     },
     "zonet-and-lps": {
@@ -6671,114 +6632,112 @@
     "the-sports-room": {
       "status": "needs state review",
       "detail": "1 dated items await state attribution.",
-      "checked_at": "2026-12-10T14:31:53+05:30",
+      "checked_at": "2026-12-10T15:52:47+05:30",
       "dated_metadata": 44,
       "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
       "detail": "38 attributed, 39 pending state review; bounded public crawl. 38 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:31:56+05:30",
+      "checked_at": "2026-12-10T15:52:50+05:30",
       "dated_metadata": 149,
       "errors": [
         "HTTP 404"
       ]
     },
-    "highland-post": {
-      "status": "collected (partial)",
-      "detail": "16 attributed, 3 pending state review; bounded public crawl. 16 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:32:06+05:30",
-      "dated_metadata": 64,
-      "errors": [
-        "ConnectionError"
-      ]
-    },
-    "ukhrul-times": {
-      "status": "collected (partial)",
-      "detail": "4 attributed, 0 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:32:12+05:30",
-      "dated_metadata": 10,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
-    },
     "hub-news": {
       "status": "collected (partial)",
-      "detail": "17 attributed, 6 pending state review; bounded public crawl. 27 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:32:20+05:30",
-      "dated_metadata": 52,
-      "errors": []
-    },
-    "the-aizawl-post": {
-      "status": "collected (partial)",
-      "detail": "1 attributed, 12 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:32:27+05:30",
-      "dated_metadata": 66,
-      "errors": []
-    },
-    "tripura-times": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: HTTP 403",
-      "checked_at": "2026-12-10T14:32:31+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "HTTP 403"
-      ]
-    },
-    "dainik-sambad": {
-      "status": "manual review",
-      "detail": "Publisher e-paper requires a subscription; review licensed content manually. No paywall bypass."
-    },
-    "tripurainfo": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-10T14:32:36+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "meghalaya-monitor": {
-      "status": "collected (partial)",
-      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:32:47+05:30",
-      "dated_metadata": 73,
+      "detail": "11 attributed, 5 pending state review; bounded public crawl. 27 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:53:05+05:30",
+      "dated_metadata": 61,
       "errors": []
     },
     "mawphor": {
       "status": "collected (partial)",
       "detail": "12 attributed, 1 pending state review; bounded public crawl. 12 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:32:54+05:30",
+      "checked_at": "2026-12-10T15:53:19+05:30",
       "dated_metadata": 65,
       "errors": []
     },
-    "nagaland-post": {
+    "ukhrul-times": {
       "status": "collected (partial)",
-      "detail": "27 attributed, 26 pending state review; bounded public crawl. 27 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:32:56+05:30",
-      "dated_metadata": 290,
-      "errors": []
-    },
-    "northeast-live": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-10T14:32:56+05:30",
-      "dated_metadata": 0,
+      "detail": "4 attributed, 0 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:53:21+05:30",
+      "dated_metadata": 10,
       "errors": [
         "robots unavailable or disallows URL"
+      ]
+    },
+    "the-aizawl-post": {
+      "status": "collected (partial)",
+      "detail": "1 attributed, 12 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:53:25+05:30",
+      "dated_metadata": 66,
+      "errors": []
+    },
+    "highland-post": {
+      "status": "collected (partial)",
+      "detail": "16 attributed, 3 pending state review; bounded public crawl. 16 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:53:28+05:30",
+      "dated_metadata": 65,
+      "errors": []
+    },
+    "dainik-sambad": {
+      "status": "manual review",
+      "detail": "Publisher e-paper requires a subscription; review licensed content manually. No paywall bypass."
+    },
+    "tripura-times": {
+      "status": "unavailable",
+      "detail": "Landing page and feeds not accessible: HTTP 403",
+      "checked_at": "2026-12-10T15:53:29+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 403"
+      ]
+    },
+    "tripurainfo": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-10T15:53:33+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 404"
       ]
     },
     "sikkim-chronicle": {
       "status": "none found in crawl",
       "detail": "43 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-10T14:33:00+05:30",
+      "checked_at": "2026-12-10T15:53:50+05:30",
       "dated_metadata": 43,
+      "errors": []
+    },
+    "meghalaya-monitor": {
+      "status": "collected (partial)",
+      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:53:51+05:30",
+      "dated_metadata": 73,
+      "errors": []
+    },
+    "northeast-live": {
+      "status": "unavailable",
+      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
+      "checked_at": "2026-12-10T15:53:51+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "robots unavailable or disallows URL"
+      ]
+    },
+    "nagaland-post": {
+      "status": "collected (partial)",
+      "detail": "27 attributed, 26 pending state review; bounded public crawl. 27 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:53:53+05:30",
+      "dated_metadata": 290,
       "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL 1 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:33:00+05:30",
+      "checked_at": "2026-12-10T15:53:53+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -6787,7 +6746,7 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-10T14:33:00+05:30",
+      "checked_at": "2026-12-10T15:53:53+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -6796,51 +6755,51 @@
     "eastern-mirror": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-10T14:33:03+05:30",
+      "checked_at": "2026-12-10T15:53:59+05:30",
       "dated_metadata": 0,
       "errors": []
     },
     "tripura-star-news": {
       "status": "collected (partial)",
       "detail": "10 attributed, 7 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:33:40+05:30",
+      "checked_at": "2026-12-10T15:54:28+05:30",
       "dated_metadata": 42,
-      "errors": []
-    },
-    "eastmojo": {
-      "status": "collected (partial)",
-      "detail": "6 attributed, 0 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:34:00+05:30",
-      "dated_metadata": 79,
       "errors": []
     },
     "mokokchung-times": {
       "status": "collected (partial)",
-      "detail": "10 attributed, 0 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:34:12+05:30",
+      "detail": "12 attributed, 0 pending state review; bounded public crawl. 12 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:54:34+05:30",
       "dated_metadata": 31,
       "errors": [
         "HTTP 404"
       ]
     },
+    "eastmojo": {
+      "status": "collected (partial)",
+      "detail": "6 attributed, 0 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:54:48+05:30",
+      "dated_metadata": 79,
+      "errors": []
+    },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "31 attributed, 1 pending state review; bounded public crawl. 37 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:34:27+05:30",
-      "dated_metadata": 79,
+      "detail": "27 attributed, 1 pending state review; bounded public crawl. 37 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:55:06+05:30",
+      "dated_metadata": 87,
       "errors": []
     },
     "india-today-ne": {
       "status": "collected (partial)",
-      "detail": "34 attributed, 0 pending state review; bounded public crawl. 41 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-10T14:34:32+05:30",
+      "detail": "29 attributed, 0 pending state review; bounded public crawl. 41 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-10T15:55:06+05:30",
       "dated_metadata": 53,
       "errors": []
     },
     "sikkim-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-10T14:34:33+05:30",
+      "checked_at": "2026-12-10T15:55:37+05:30",
       "dated_metadata": 0,
       "errors": [
         "ReadTimeout",
