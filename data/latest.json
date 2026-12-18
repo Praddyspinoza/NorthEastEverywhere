@@ -1,11 +1,219 @@
 {
   "edition": "2026-12-18",
   "mode": "collected",
-  "generated_at": "2026-12-18T07:00:50+05:30",
+  "generated_at": "2026-12-18T08:06:40+05:30",
   "cutoff": "2026-12-18T14:00:00+05:30",
-  "collected_through": "2026-12-18T06:56:32.002064+05:30",
-  "window": "17 Dec 2026 14:00 to 18 Dec 2026 06:56 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
+  "collected_through": "2026-12-18T08:02:08.936522+05:30",
+  "window": "17 Dec 2026 14:00 to 18 Dec 2026 08:02 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
   "articles": [
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "CoMSO seeks Assembly resolution against MMDR Amendment, wants Meghalaya exempted",
+      "url": "https://highlandpost.com/comso-seeks-assembly-resolution-against-mmdr-amendment-wants-meghalaya-exempted",
+      "published": "2026-12-18T08:01:54+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Two arrested after fatal shooting in Meghalaya's Nonglyput, firearm recovered",
+      "url": "https://www.indiatodayne.in/meghalaya/story/meghalaya-nonglyput-fatal-shooting-two-arrested-firearm-recovered-1489097-2026-12-18",
+      "published": "2026-12-18T08:01:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Will safety audit apply to Meghalaya’s rat holes?",
+      "url": "https://highlandpost.com/will-safety-audit-apply-to-meghalayas-rat-holes",
+      "published": "2026-12-18T07:59:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam to Highlight Semiconductor and Industrial Opportunities at Vibrant Gujarat 2027",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-to-highlight-semiconductor-and-industrial-opportunities-at-vibrant-gujarat-2027",
+      "published": "2026-12-18T07:59:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya leads Northeast in water summit action points: Minister Marcuise N Marak",
+      "url": "https://www.indiatodayne.in/meghalaya/story/meghalaya-leads-northeast-water-summit-28-action-points-1489095-2026-12-18",
+      "published": "2026-12-18T07:53:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Gauhati University, RIS plan MoU to strengthen research-policy collaboration",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/gauhati-university-ris-plan-mou-to-strengthen-research-policy-collaboration",
+      "published": "2026-12-18T07:53:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya High Court flags rise in limestone mining leases, questions enforcement of 2019 report",
+      "url": "https://www.indiatodayne.in/meghalaya/story/meghalaya-high-court-flags-rise-in-limestone-mining-leases-questions-enforcement-of-2019-report-1489093-2026-12-18",
+      "published": "2026-12-18T07:52:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "NIA Probes Emerging HuT Radicalisation Links Between South India, Assam and West Bengal",
+      "url": "https://www.sentinelassam.com/topheadlines/nia-probes-emerging-hut-radicalisation-links-between-south-india-assam-and-west-bengal",
+      "published": "2026-12-18T07:50:13+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Roads Witness Surge in Accidents and Fatalities, MoRTH Report Reveals Alarming Trends",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-roads-witness-surge-in-accidents-and-fatalities-morth-report-reveals-alarming-trends",
+      "published": "2026-12-18T07:46:24+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Guwahati: Water crisis continues to hit residents as Jal Board yet to restore supply",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/guwahati-water-crisis-continues-to-hit-residents-as-jal-board-yet-to-restore-supply",
+      "published": "2026-12-18T07:42:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "ED Attaches Assets Worth ₹28.81 Crore in Disproportionate Assets Case Against Assam Official",
+      "url": "https://www.sentinelassam.com/topheadlines/ed-attaches-assets-worth-2881-crore-in-disproportionate-assets-case-against-assam-official",
+      "published": "2026-12-18T07:38:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Government Mandates 'Transgender' Category in State Recruitment Forms",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-government-mandates-transgender-category-in-state-recruitment-forms",
+      "published": "2026-12-18T07:36:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: 1,000 Wild Elephants Venture Out of Forests for Food Between October and February",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-1000-wild-elephants-venture-out-of-forests-for-food-between-october-and-february",
+      "published": "2026-12-18T07:35:40+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Seven Assam Border Outposts Non-Operational Amid Inter-State Tensions",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/seven-assam-border-outposts-non-operational-amid-inter-state-tensions",
+      "published": "2026-12-18T07:29:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam to Introduce New Land Policy to Curb Encroachment, Says CM Himanta Biswa Sarma",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-to-introduce-new-land-policy-to-curb-encroachment-says-cm-himanta-biswa-sarma",
+      "published": "2026-12-18T07:28:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Blaze near Hatigaon Police Station leaves house gutted in Guwahati",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/blaze-near-hatigaon-police-station-leaves-house-gutted-in-guwahati",
+      "published": "2026-12-18T07:23:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
     {
       "source": "the-shillong-times",
       "states": [
@@ -146,7 +354,7 @@
       "published": "2026-12-18T06:34:33+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -239,6 +447,19 @@
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "highland-post",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Hek to meet Bengal CM over attacks on Christians",
+      "url": "https://highlandpost.com/hek-to-meet-bengal-cm-over-attacks-on-christians",
+      "published": "2026-12-18T02:32:33+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1081,7 +1302,7 @@
       "published": "2026-12-17T20:26:40+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -2985,6 +3206,17 @@
     {
       "source": "the-sentinel",
       "states": [],
+      "title": "Ministry of External Affairs Debunks AI-Generated Fake Claims on 'Trump's Trust in Modi' Viral Posts",
+      "url": "https://www.sentinelassam.com/topheadlines/ministry-of-external-affairs-debunks-ai-generated-fake-claims-on-trumps-trust-in-modi-viral-posts",
+      "published": "2026-12-18T07:31:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
       "title": "Today's Horoscope Prediction – 18th December, 2026: Leo, Libra, etc Zodiac Sunshine Birthday Forecast",
       "url": "https://www.sentinelassam.com/more-news/horoscope/todays-horoscope-prediction-18th-december-2026-leo-libra-etc-zodiac-sunshine-birthday-forecast-2",
       "published": "2026-12-18T06:00:00+05:30",
@@ -3009,18 +3241,7 @@
       "states": [],
       "title": "Top Headlines",
       "url": "https://www.sentinelassam.com/topheadlines",
-      "published": "2026-12-17T18:30:07.125000+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "APW Moves CBI Over Alleged NEET Question Paper Leak Involving Suspended Handique College Professor",
-      "url": "https://www.sentinelassam.com/breakingnews/apw-moves-cbi-over-alleged-neet-question-paper-leak-involving-suspended-handique-college-professor",
-      "published": "2026-12-17T14:47:22+05:30",
+      "published": "2026-12-18T07:50:13.104000+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -3029,9 +3250,119 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Lower Mawprem warehouse gutted in fire, loss of Rs 8 lakh likely",
-      "url": "https://theshillongtimes.com/2026/12/18/lower-mawprem-warehouse-gutted-in-fire-loss-of-rs-8-lakh-likely",
-      "published": "2026-12-18T06:26:14+05:30",
+      "title": "Hasina’s lawyers move UN experts over death sentence, seek fair retrial",
+      "url": "https://theshillongtimes.com/2026/12/18/hasinas-lawyers-move-un-experts-over-death-sentence-seek-fair-retrial",
+      "published": "2026-12-18T08:01:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Nepal confirms four peacekeepers killed in Syria attack, eleven injured",
+      "url": "https://theshillongtimes.com/2026/12/18/nepal-confirms-four-peacekeepers-killed-in-syria-attack-eleven-injured",
+      "published": "2026-12-18T08:01:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "POT POURRI",
+      "url": "https://theshillongtimes.com/2026/12/18/pot-pourri-1209",
+      "published": "2026-12-18T07:59:34+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Avengers: Doomsday, Dune: Part Three create history",
+      "url": "https://theshillongtimes.com/2026/12/18/avengers-doomsday-dune-part-three-create-history",
+      "published": "2026-12-18T07:54:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Entertainment Buzz",
+      "url": "https://theshillongtimes.com/2026/12/18/entertainment-buzz-603",
+      "published": "2026-12-18T07:52:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Shiloh Jolie asks for privacy",
+      "url": "https://theshillongtimes.com/2026/12/18/shiloh-jolie-asks-for-privacy",
+      "published": "2026-12-18T07:49:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "One held in Jaipur for firing outside Balaji Telefilms’ Mumbai office",
+      "url": "https://theshillongtimes.com/2026/12/18/one-held-in-jaipur-for-firing-outside-balaji-telefilms-mumbai-office",
+      "published": "2026-12-18T07:48:17+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Team Golmaal 5 joins Big B on KBC",
+      "url": "https://theshillongtimes.com/2026/12/18/team-golmaal-5-joins-big-b-on-kbc",
+      "published": "2026-12-18T07:47:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "From left, Kevin Hart, Jack Black, Karen Gillan and Dwayne Johnson, cast members in Jumanji: Open World, pose together at the premiere of the film in Los Angeles on Wednesday. (PTI)",
+      "url": "https://theshillongtimes.com/2026/12/18/from-left-kevin-hart-jack-black-karen-gillan-and-dwayne-johnson-cast-members-in-jumanji-open-world-pose-together-at-the-premiere-of-the-film-in-los-angeles-on-wednesday-pti",
+      "published": "2026-12-18T07:46:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Netflix India releases year-end video featuring Saif, Sunny Deol, Jaideep Ahlawat",
+      "url": "https://theshillongtimes.com/2026/12/18/netflix-india-releases-year-end-video-featuring-saif-sunny-deol-jaideep-ahlawat",
+      "published": "2026-12-18T07:44:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Today in City",
+      "url": "https://theshillongtimes.com/2026/12/18/today-in-city-245",
+      "published": "2026-12-18T06:45:03+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -3040,9 +3371,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "EU FTA promises unprecedented market access, economic opportunities, strategic realignment",
-      "url": "https://theshillongtimes.com/2026/12/17/eu-fta-promises-unprecedented-market-access-economic-opportunities-strategic-realignment",
-      "published": "2026-12-17T21:32:33+05:30",
+      "title": "Three more bodies located as WB mine blast toll rises to 36",
+      "url": "https://theshillongtimes.com/2026/12/18/three-more-bodies-located-as-wb-mine-blast-toll-rises-to-36",
+      "published": "2026-12-18T07:34:01+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -3051,9 +3382,86 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "NSCN-IM says Centre resumes Naga peace talks based on 2015 Framework Agreement",
-      "url": "https://theshillongtimes.com/2026/12/17/nscn-im-says-centre-resumes-naga-peace-talks-based-on-2015-framework-agreement",
-      "published": "2026-12-17T21:28:34+05:30",
+      "title": "National Nuggets",
+      "url": "https://theshillongtimes.com/2026/12/18/national-nuggets-1812",
+      "published": "2026-12-18T07:31:49+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "High Court leaves Sanbor’s arrest to police discretion",
+      "url": "https://theshillongtimes.com/2026/12/18/high-court-leaves-sanbors-arrest-to-police-discretion",
+      "published": "2026-12-18T07:09:25+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "National Games: Govt assures full safety for women athletes",
+      "url": "https://theshillongtimes.com/2026/12/18/national-games-govt-assures-full-safety-for-women-athletes",
+      "published": "2026-12-18T07:06:51+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Forest clearance pending for high-speed corridor: NHIDCL",
+      "url": "https://theshillongtimes.com/2026/12/18/forest-clearance-pending-for-high-speed-corridor-nhidcl",
+      "published": "2026-12-18T07:04:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Hek to meet WB CM on church attacks; seeks protection ahead of Christmas",
+      "url": "https://theshillongtimes.com/2026/12/18/hek-to-meet-wb-cm-on-church-attacks-seeks-protection-ahead-of-christmas",
+      "published": "2026-12-18T07:03:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Teachers’ meet: Pay hike, service, timely salaries on agenda",
+      "url": "https://theshillongtimes.com/2026/12/18/teachers-meet-pay-hike-service-timely-salaries-on-agenda",
+      "published": "2026-12-18T07:00:16+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "HYC warns MDA Govt to end silence on ropeway row",
+      "url": "https://theshillongtimes.com/2026/12/18/hyc-warns-mda-govt-to-end-silence-on-ropeway-row",
+      "published": "2026-12-18T06:58:03+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "CoMSO ups opposition to amended MMDR Act",
+      "url": "https://theshillongtimes.com/2026/12/18/comso-ups-opposition-to-amended-mmdr-act",
+      "published": "2026-12-18T06:38:36+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -3084,9 +3492,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Winter Tales celebrates homegrown creativity",
-      "url": "https://theshillongtimes.com/2026/12/18/winter-tales-celebrates-homegrown-creativity",
-      "published": "2026-12-18T06:29:26+05:30",
+      "title": "EU FTA promises unprecedented market access, economic opportunities, strategic realignment",
+      "url": "https://theshillongtimes.com/2026/12/17/eu-fta-promises-unprecedented-market-access-economic-opportunities-strategic-realignment",
+      "published": "2026-12-17T21:32:33+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -3106,9 +3514,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Mamata alleges conspiracy behind fire at Bengal CEO office in Kolkata",
-      "url": "https://theshillongtimes.com/2026/12/17/mamata-alleges-conspiracy-behind-fire-at-bengal-ceo-office-in-kolkata",
-      "published": "2026-12-17T21:23:41+05:30",
+      "title": "HC directs state to ban operation of non-compliant limestone miners",
+      "url": "https://theshillongtimes.com/2026/12/18/hc-directs-state-to-ban-operation-of-non-compliant-limestone-miners",
+      "published": "2026-12-18T06:55:48+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -3117,9 +3525,86 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Kulti mine disaster: Three more bodies recovered; death toll rises to 36",
-      "url": "https://theshillongtimes.com/2026/12/17/kulti-mine-disaster-three-more-bodies-recovered-death-toll-rises-to-36",
-      "published": "2026-12-17T21:20:33+05:30",
+      "title": "M’laya identifies 785 critical water sources for protection",
+      "url": "https://theshillongtimes.com/2026/12/18/mlaya-identifies-785-critical-water-sources-for-protection",
+      "published": "2026-12-18T06:52:02+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Punjab Congress leader murder: Shooters identified, says state SSP",
+      "url": "https://theshillongtimes.com/2026/12/18/punjab-congress-leader-murder-shooters-identified-says-state-ssp",
+      "published": "2026-12-18T07:30:46+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Ranchi: Over 70 aspirants, student leaders detained ahead of ‘student movement 2.0’",
+      "url": "https://theshillongtimes.com/2026/12/18/ranchi-over-70-aspirants-student-leaders-detained-ahead-of-student-movement-2-0",
+      "published": "2026-12-18T07:29:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Artists take part in a cultural performance ahead of President Droupadi Murmu’s participation in the state-level launch of the ‘Value-based Society for Golden Era of Tamil Nadu’ programme, in Chennai on Thursday. (PTI)",
+      "url": "https://theshillongtimes.com/2026/12/18/artists-take-part-in-a-cultural-performance-ahead-of-president-droupadi-murmus-participation-in-the-state-level-launch-of-the-value-based-society-for-golden-era-of-tamil-nadu",
+      "published": "2026-12-18T07:27:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Nongsangu FC crowned champions of 1st Shyntor Football League",
+      "url": "https://hubnetwork.in/nongsangu-fc-crowned-champions-of-1st-shyntor-football-league",
+      "published": "2026-12-17T19:34:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "DREAM program-ni chu•sokanina Social Welfare Minister mittelpila",
+      "url": "https://hubnetwork.in/dream-program-ni-chusokanina-social-welfare-minister-mittelpila",
+      "published": "2026-12-17T17:43:37+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "M’laya sorkarini a•bachengatgipa MeghGo mobility app-chi namgnirangko man•enga",
+      "url": "https://hubnetwork.in/mlaya-sorkarini-abachengatgipa-meghgo-mobility-app-chi-namgnirangko-manenga",
+      "published": "2026-12-17T16:34:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "CoMSO asks KHADC, JHADC, GHADC to take united stand against MMDR Amendment",
+      "url": "https://hubnetwork.in/comso-asks-khadc-jhadc-ghadc-to-take-united-stand-against-mmdr-amendment",
+      "published": "2026-12-17T18:41:21+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -3533,55 +4018,22 @@
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
+      "source": "highland-post",
       "states": [],
-      "title": "Nongsangu FC crowned champions of 1st Shyntor Football League",
-      "url": "https://hubnetwork.in/nongsangu-fc-crowned-champions-of-1st-shyntor-football-league",
-      "published": "2026-12-17T19:34:26+05:30",
+      "title": "The Demand for Relocation of Ropeway Project Has Serious Merit",
+      "url": "https://highlandpost.com/the-demand-for-relocation-of-ropeway-project-has-serious-merit",
+      "published": "2026-12-18T08:00:26+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
     },
     {
-      "source": "hub-news",
-      "states": [],
-      "title": "DREAM program-ni chu•sokanina Social Welfare Minister mittelpila",
-      "url": "https://hubnetwork.in/dream-program-ni-chusokanina-social-welfare-minister-mittelpila",
-      "published": "2026-12-17T17:43:37+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "CoMSO asks KHADC, JHADC, GHADC to take united stand against MMDR Amendment",
-      "url": "https://hubnetwork.in/comso-asks-khadc-jhadc-ghadc-to-take-united-stand-against-mmdr-amendment",
-      "published": "2026-12-17T18:41:21+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "hub-news",
-      "states": [],
-      "title": "M’laya sorkarini a•bachengatgipa MeghGo mobility app-chi namgnirangko man•enga",
-      "url": "https://hubnetwork.in/mlaya-sorkarini-abachengatgipa-meghgo-mobility-app-chi-namgnirangko-manenga",
-      "published": "2026-12-17T16:34:11+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
       "source": "highland-post",
       "states": [],
-      "title": "WB mine blast: Toll 36; rescuers make final push to reach 720 meters to reach 26 trapped miners",
-      "url": "https://highlandpost.com/wb-mine-blast-toll-36-rescuers-make-final-push-to-reach-720-meters-to-reach-26-trapped-miners",
-      "published": "2026-12-17T21:30:49+05:30",
+      "title": "Reclaiming Public Spaces",
+      "url": "https://highlandpost.com/reclaiming-public-spaces",
+      "published": "2026-12-18T07:58:59+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -3590,12 +4042,12 @@
     {
       "source": "highland-post",
       "states": [],
-      "title": "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
-      "url": "https://highlandpost.com/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy",
-      "published": "2026-12-17T18:47:57+05:30",
+      "title": "WB mine blast: Toll 36; rescuers make final push to reach 720 meters to reach 26 trapped miners",
+      "url": "https://highlandpost.com/wb-mine-blast-toll-36-rescuers-make-final-push-to-reach-720-meters-to-reach-26-trapped-miners",
+      "published": "2026-12-17T16:00:49+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -3722,6 +4174,17 @@
     {
       "source": "northeast-now",
       "states": [],
+      "title": "Adrishya: A visually striking Assamese thriller held back by uneven pacing",
+      "url": "https://nenow.in/entertainment/adrishya-a-visually-striking-assamese-thriller-held-back-by-uneven-pacing.html",
+      "published": "2026-12-18T07:40:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "northeast-now",
+      "states": [],
       "title": "Rohingya struggle: A global imperative of justice and accountability",
       "url": "https://nenow.in/opinion/rohingya-struggle-a-global-imperative-of-justice-and-accountability.html",
       "published": "2026-12-17T23:32:00+05:30",
@@ -3768,7 +4231,7 @@
     "asomiya-pratidin": {
       "status": "collected (partial)",
       "detail": "7 attributed, 18 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:56:45+05:30",
+      "checked_at": "2026-12-18T08:02:21+05:30",
       "dated_metadata": 60,
       "errors": [
         "HTTP 404"
@@ -3777,7 +4240,7 @@
     "imphal-free-press": {
       "status": "collected (partial)",
       "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:56:51+05:30",
+      "checked_at": "2026-12-18T08:02:27+05:30",
       "dated_metadata": 11,
       "errors": [
         "HTTP 403"
@@ -3786,7 +4249,7 @@
     "echo-of-arunachal": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-18T06:57:01+05:30",
+      "checked_at": "2026-12-18T08:02:37+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3795,14 +4258,14 @@
     "barak-bulletin": {
       "status": "collected (partial)",
       "detail": "5 attributed, 0 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:57:06+05:30",
+      "checked_at": "2026-12-18T08:02:43+05:30",
       "dated_metadata": 29,
       "errors": []
     },
     "the-sangai-express": {
       "status": "none found in crawl",
       "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-18T06:57:21+05:30",
+      "checked_at": "2026-12-18T08:03:00+05:30",
       "dated_metadata": 9,
       "errors": [
         "HTTP 404"
@@ -3811,7 +4274,7 @@
     "the-assam-tribune": {
       "status": "collected (partial)",
       "detail": "7 attributed, 12 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:57:27+05:30",
+      "checked_at": "2026-12-18T08:03:11+05:30",
       "dated_metadata": 149,
       "errors": [
         "HTTP 404"
@@ -3819,9 +4282,9 @@
     },
     "the-sentinel": {
       "status": "collected (partial)",
-      "detail": "21 attributed, 4 pending state review; bounded public crawl. 21 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:57:33+05:30",
-      "dated_metadata": 56,
+      "detail": "29 attributed, 4 pending state review; bounded public crawl. 32 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:03:12+05:30",
+      "dated_metadata": 67,
       "errors": [
         "HTTP 404"
       ]
@@ -3829,7 +4292,7 @@
     "the-arunachal-times": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-18T06:57:36+05:30",
+      "checked_at": "2026-12-18T08:03:15+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3838,7 +4301,7 @@
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-18T06:57:40+05:30",
+      "checked_at": "2026-12-18T08:03:20+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3846,9 +4309,9 @@
     },
     "the-shillong-times": {
       "status": "collected (partial)",
-      "detail": "13 attributed, 9 pending state review; bounded public crawl. 15 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:58:05+05:30",
-      "dated_metadata": 64,
+      "detail": "4 attributed, 29 pending state review; bounded public crawl. 15 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:03:45+05:30",
+      "dated_metadata": 65,
       "errors": []
     },
     "zonet-and-lps": {
@@ -3857,115 +4320,117 @@
     },
     "the-sports-room": {
       "status": "none found in crawl",
-      "detail": "43 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-18T06:58:11+05:30",
-      "dated_metadata": 43,
+      "detail": "44 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-18T08:03:51+05:30",
+      "dated_metadata": 44,
+      "errors": []
+    },
+    "hub-news": {
+      "status": "collected (partial)",
+      "detail": "19 attributed, 4 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:03:53+05:30",
+      "dated_metadata": 42,
       "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
       "detail": "22 attributed, 37 pending state review; bounded public crawl. 22 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:58:15+05:30",
+      "checked_at": "2026-12-18T08:03:55+05:30",
       "dated_metadata": 132,
       "errors": [
         "HTTP 404"
       ]
     },
-    "hub-news": {
-      "status": "collected (partial)",
-      "detail": "20 attributed, 4 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:58:16+05:30",
-      "dated_metadata": 43,
+    "the-aizawl-post": {
+      "status": "none found in crawl",
+      "detail": "66 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-18T08:04:24+05:30",
+      "dated_metadata": 66,
       "errors": []
     },
-    "highland-post": {
-      "status": "collected (partial)",
-      "detail": "8 attributed, 2 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:58:40+05:30",
-      "dated_metadata": 65,
+    "mawphor": {
+      "status": "none found in crawl",
+      "detail": "75 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-18T08:04:25+05:30",
+      "dated_metadata": 75,
       "errors": []
     },
     "ukhrul-times": {
       "status": "collected (partial)",
       "detail": "4 attributed, 0 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:58:48+05:30",
+      "checked_at": "2026-12-18T08:04:27+05:30",
       "dated_metadata": 10,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "mawphor": {
-      "status": "none found in crawl",
-      "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-18T06:58:51+05:30",
-      "dated_metadata": 75,
-      "errors": []
-    },
     "tripura-times": {
       "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-18T06:58:52+05:30",
+      "detail": "Landing page and feeds not accessible: HTTP 403",
+      "checked_at": "2026-12-18T08:04:31+05:30",
       "dated_metadata": 0,
       "errors": [
-        "robots unavailable or disallows URL"
+        "HTTP 403"
       ]
     },
     "dainik-sambad": {
       "status": "manual review",
       "detail": "Publisher e-paper requires a subscription; review licensed content manually. No paywall bypass."
     },
-    "the-aizawl-post": {
-      "status": "none found in crawl",
-      "detail": "66 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-18T06:58:53+05:30",
-      "dated_metadata": 66,
-      "errors": []
-    },
-    "sikkim-express": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: HTTP 500",
-      "checked_at": "2026-12-18T06:58:56+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "HTTP 500"
-      ]
-    },
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-18T06:58:57+05:30",
+      "checked_at": "2026-12-18T08:04:36+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "meghalaya-monitor": {
+    "sikkim-express": {
+      "status": "unavailable",
+      "detail": "Landing page and feeds not accessible: HTTP 500",
+      "checked_at": "2026-12-18T08:04:40+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 500"
+      ]
+    },
+    "highland-post": {
       "status": "collected (partial)",
-      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:59:15+05:30",
-      "dated_metadata": 73,
+      "detail": "8 attributed, 3 pending state review; bounded public crawl. 11 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:04:47+05:30",
+      "dated_metadata": 62,
       "errors": []
+    },
+    "mokokchung-times": {
+      "status": "collected (partial)",
+      "detail": "11 attributed, 0 pending state review; bounded public crawl. 11 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:04:50+05:30",
+      "dated_metadata": 31,
+      "errors": [
+        "HTTP 404"
+      ]
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-18T06:59:15+05:30",
+      "checked_at": "2026-12-18T08:04:50+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "eastern-mirror": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-18T06:59:22+05:30",
-      "dated_metadata": 0,
+    "meghalaya-monitor": {
+      "status": "collected (partial)",
+      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:04:54+05:30",
+      "dated_metadata": 73,
       "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL 1 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:59:22+05:30",
+      "checked_at": "2026-12-18T08:04:54+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -3974,60 +4439,58 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-18T06:59:22+05:30",
+      "checked_at": "2026-12-18T08:04:54+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
+    "eastern-mirror": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-18T08:05:02+05:30",
+      "dated_metadata": 0,
+      "errors": []
+    },
     "sikkim-chronicle": {
       "status": "collected (partial)",
       "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:59:27+05:30",
+      "checked_at": "2026-12-18T08:05:02+05:30",
       "dated_metadata": 40,
-      "errors": []
-    },
-    "nagaland-post": {
-      "status": "collected (partial)",
-      "detail": "7 attributed, 10 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:59:39+05:30",
-      "dated_metadata": 338,
       "errors": []
     },
     "tripura-star-news": {
       "status": "collected (partial)",
       "detail": "10 attributed, 0 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:59:40+05:30",
+      "checked_at": "2026-12-18T08:05:12+05:30",
       "dated_metadata": 29,
       "errors": []
     },
-    "mokokchung-times": {
+    "nagaland-post": {
       "status": "collected (partial)",
-      "detail": "11 attributed, 0 pending state review; bounded public crawl. 11 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T06:59:43+05:30",
-      "dated_metadata": 31,
-      "errors": [
-        "HTTP 404"
-      ]
+      "detail": "7 attributed, 10 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:05:13+05:30",
+      "dated_metadata": 338,
+      "errors": []
     },
     "eastmojo": {
       "status": "collected (partial)",
       "detail": "5 attributed, 1 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T07:00:08+05:30",
+      "checked_at": "2026-12-18T08:05:47+05:30",
       "dated_metadata": 80,
       "errors": []
     },
     "india-today-ne": {
       "status": "collected (partial)",
-      "detail": "32 attributed, 0 pending state review; bounded public crawl. 32 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T07:00:40+05:30",
+      "detail": "34 attributed, 0 pending state review; bounded public crawl. 35 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:06:14+05:30",
       "dated_metadata": 53,
       "errors": []
     },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "25 attributed, 4 pending state review; bounded public crawl. 25 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-18T07:00:50+05:30",
+      "detail": "25 attributed, 5 pending state review; bounded public crawl. 25 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-18T08:06:40+05:30",
       "dated_metadata": 75,
       "errors": []
     }
