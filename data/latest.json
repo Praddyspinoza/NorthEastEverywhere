@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-25",
   "mode": "collected",
-  "generated_at": "2026-12-25T20:41:34+05:30",
+  "generated_at": "2026-12-25T21:31:11+05:30",
   "cutoff": "2026-12-25T14:00:00+05:30",
   "collected_through": "2026-12-25T14:00:00+05:30",
   "window": "24 Dec 2026 14:00 to 25 Dec 2026 14:00 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
@@ -55,7 +55,7 @@
       "published": "2026-12-25T13:39:06+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -2509,39 +2509,6 @@
       "scope": "unassigned"
     },
     {
-      "source": "asomiya-pratidin",
-      "states": [],
-      "title": "অসমত Level-I Regional Trauma Centre স্থাপনৰ বিষয় উত্থাপন সাংসদ যোগেন মোহনৰ",
-      "url": "https://www.asomiyapratidin.in/homepage/level-i-regional-trauma-centre-jogen-mohan-news-12945477",
-      "published": "2026-12-24T20:08:50+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "asomiya-pratidin",
-      "states": [],
-      "title": "হোজাইৰ বৰববহা পথাৰত অচিনাকি মহিলাৰ মৃতদেহ উদ্ধাৰ",
-      "url": "https://www.asomiyapratidin.in/homepage/dead-body-of-an-unknown-woman-found-in-the-borbaha-field-in-hojai-12945387",
-      "published": "2026-12-24T19:44:06+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "asomiya-pratidin",
-      "states": [],
-      "title": "জনতা ভৱনত স্বাস্থ্য মন্ত্ৰী অশোক সিংহলৰ সংবাদমেল...",
-      "url": "https://www.asomiyapratidin.in/homepage/terrible-road-accident-in-chamguris-amanipahukhata-12945325",
-      "published": "2026-12-24T19:21:16+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
       "source": "barak-bulletin",
       "states": [],
       "title": "Karimganj Train Accident: Two Teenagers Run Over Near Baraigram",
@@ -3568,8 +3535,8 @@
   "status": {
     "asomiya-pratidin": {
       "status": "collected (partial)",
-      "detail": "7 attributed, 20 pending state review; bounded public crawl. 13 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:37:36+05:30",
+      "detail": "6 attributed, 17 pending state review; bounded public crawl. 13 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-25T21:27:10+05:30",
       "dated_metadata": 64,
       "errors": [
         "HTTP 404"
@@ -3578,7 +3545,7 @@
     "imphal-free-press": {
       "status": "none found in crawl",
       "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:37:38+05:30",
+      "checked_at": "2026-12-25T21:27:12+05:30",
       "dated_metadata": 9,
       "errors": [
         "HTTP 403"
@@ -3587,7 +3554,7 @@
     "echo-of-arunachal": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-25T20:37:51+05:30",
+      "checked_at": "2026-12-25T21:27:25+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3596,14 +3563,14 @@
     "barak-bulletin": {
       "status": "collected (partial)",
       "detail": "3 attributed, 1 pending state review; bounded public crawl. 3 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:37:56+05:30",
+      "checked_at": "2026-12-25T21:27:29+05:30",
       "dated_metadata": 31,
       "errors": []
     },
     "the-sangai-express": {
       "status": "none found in crawl",
       "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:38:05+05:30",
+      "checked_at": "2026-12-25T21:27:41+05:30",
       "dated_metadata": 9,
       "errors": [
         "HTTP 404"
@@ -3612,7 +3579,7 @@
     "the-assam-tribune": {
       "status": "collected (partial)",
       "detail": "15 attributed, 21 pending state review; bounded public crawl. 15 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:38:17+05:30",
+      "checked_at": "2026-12-25T21:27:49+05:30",
       "dated_metadata": 134,
       "errors": [
         "HTTP 404"
@@ -3621,7 +3588,7 @@
     "the-sentinel": {
       "status": "collected (partial)",
       "detail": "19 attributed, 4 pending state review; bounded public crawl. 38 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:38:19+05:30",
+      "checked_at": "2026-12-25T21:27:52+05:30",
       "dated_metadata": 63,
       "errors": [
         "HTTP 404"
@@ -3630,7 +3597,7 @@
     "the-arunachal-times": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-25T20:38:29+05:30",
+      "checked_at": "2026-12-25T21:27:56+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3639,35 +3606,35 @@
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-25T20:38:32+05:30",
+      "checked_at": "2026-12-25T21:28:00+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "the-shillong-times": {
-      "status": "collected (partial)",
-      "detail": "5 attributed, 41 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:38:54+05:30",
-      "dated_metadata": 65,
+    "the-sports-room": {
+      "status": "none found in crawl",
+      "detail": "44 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-25T21:28:28+05:30",
+      "dated_metadata": 44,
       "errors": []
     },
     "zonet-and-lps": {
       "status": "manual review",
       "detail": "Broadcast source. News bulletins need review; no transcript collection configured."
     },
-    "the-sports-room": {
-      "status": "none found in crawl",
-      "detail": "44 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:38:55+05:30",
-      "dated_metadata": 44,
+    "the-shillong-times": {
+      "status": "collected (partial)",
+      "detail": "5 attributed, 41 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-25T21:28:28+05:30",
+      "dated_metadata": 65,
       "errors": []
     },
     "the-morung-express": {
       "status": "needs state review",
       "detail": "23 dated items await state attribution.",
-      "checked_at": "2026-12-25T20:38:59+05:30",
-      "dated_metadata": 46,
+      "checked_at": "2026-12-25T21:28:32+05:30",
+      "dated_metadata": 54,
       "errors": [
         "HTTP 404"
       ]
@@ -3675,38 +3642,36 @@
     "hub-news": {
       "status": "collected (partial)",
       "detail": "12 attributed, 2 pending state review; bounded public crawl. 13 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:39:17+05:30",
-      "dated_metadata": 46,
-      "errors": [
-        "ReadTimeout"
-      ]
+      "checked_at": "2026-12-25T21:28:38+05:30",
+      "dated_metadata": 47,
+      "errors": []
     },
     "highland-post": {
       "status": "none found in crawl",
       "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:39:19+05:30",
+      "checked_at": "2026-12-25T21:28:53+05:30",
       "dated_metadata": 75,
       "errors": []
     },
     "mawphor": {
       "status": "none found in crawl",
       "detail": "74 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:39:26+05:30",
+      "checked_at": "2026-12-25T21:28:58+05:30",
       "dated_metadata": 74,
       "errors": []
     },
     "the-aizawl-post": {
       "status": "none found in crawl",
       "detail": "66 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:39:40+05:30",
+      "checked_at": "2026-12-25T21:29:08+05:30",
       "dated_metadata": 66,
       "errors": []
     },
-    "ukhrul-times": {
-      "status": "collected (partial)",
-      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:39:41+05:30",
-      "dated_metadata": 10,
+    "tripura-times": {
+      "status": "unavailable",
+      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
+      "checked_at": "2026-12-25T21:29:10+05:30",
+      "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
@@ -3715,19 +3680,19 @@
       "status": "manual review",
       "detail": "Publisher e-paper requires a subscription; review licensed content manually. No paywall bypass."
     },
-    "tripura-times": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: HTTP 403",
-      "checked_at": "2026-12-25T20:39:44+05:30",
-      "dated_metadata": 0,
+    "ukhrul-times": {
+      "status": "collected (partial)",
+      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-25T21:29:13+05:30",
+      "dated_metadata": 10,
       "errors": [
-        "HTTP 403"
+        "robots unavailable or disallows URL"
       ]
     },
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-25T20:39:45+05:30",
+      "checked_at": "2026-12-25T21:29:14+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -3736,21 +3701,21 @@
     "eastern-mirror": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-25T20:39:57+05:30",
+      "checked_at": "2026-12-25T21:29:29+05:30",
       "dated_metadata": 0,
       "errors": []
     },
     "sikkim-chronicle": {
       "status": "none found in crawl",
       "detail": "41 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:39:59+05:30",
+      "checked_at": "2026-12-25T21:29:30+05:30",
       "dated_metadata": 41,
       "errors": []
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-25T20:39:59+05:30",
+      "checked_at": "2026-12-25T21:29:31+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -3759,14 +3724,14 @@
     "meghalaya-monitor": {
       "status": "collected (partial)",
       "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:40:06+05:30",
+      "checked_at": "2026-12-25T21:29:34+05:30",
       "dated_metadata": 74,
       "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-25T20:40:06+05:30",
+      "checked_at": "2026-12-25T21:29:34+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -3775,7 +3740,7 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-25T20:40:07+05:30",
+      "checked_at": "2026-12-25T21:29:34+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -3784,53 +3749,52 @@
     "tripura-star-news": {
       "status": "collected (partial)",
       "detail": "8 attributed, 0 pending state review; bounded public crawl. 12 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:40:52+05:30",
+      "checked_at": "2026-12-25T21:30:20+05:30",
       "dated_metadata": 51,
       "errors": []
     },
     "eastmojo": {
       "status": "collected (partial)",
       "detail": "4 attributed, 1 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:40:54+05:30",
+      "checked_at": "2026-12-25T21:30:21+05:30",
       "dated_metadata": 81,
       "errors": []
     },
     "nagaland-post": {
       "status": "none found in crawl",
       "detail": "347 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-25T20:41:04+05:30",
+      "checked_at": "2026-12-25T21:30:38+05:30",
       "dated_metadata": 347,
-      "errors": [
-        "source time budget reached"
-      ]
-    },
-    "mokokchung-times": {
-      "status": "collected (partial)",
-      "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:41:11+05:30",
-      "dated_metadata": 39,
-      "errors": [
-        "HTTP 404"
-      ]
+      "errors": []
     },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "19 attributed, 0 pending state review; bounded public crawl. 37 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:41:13+05:30",
-      "dated_metadata": 93,
+      "detail": "17 attributed, 0 pending state review; bounded public crawl. 37 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-25T21:30:43+05:30",
+      "dated_metadata": 95,
       "errors": []
     },
     "india-today-ne": {
       "status": "collected (partial)",
       "detail": "16 attributed, 0 pending state review; bounded public crawl. 32 retained in edition, including earlier checked links.",
-      "checked_at": "2026-12-25T20:41:17+05:30",
+      "checked_at": "2026-12-25T21:30:45+05:30",
       "dated_metadata": 53,
       "errors": []
+    },
+    "mokokchung-times": {
+      "status": "collected (partial)",
+      "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-25T21:30:49+05:30",
+      "dated_metadata": 38,
+      "errors": [
+        "HTTP 404",
+        "source time budget reached"
+      ]
     },
     "sikkim-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-25T20:41:34+05:30",
+      "checked_at": "2026-12-25T21:31:11+05:30",
       "dated_metadata": 0,
       "errors": [
         "ReadTimeout",
