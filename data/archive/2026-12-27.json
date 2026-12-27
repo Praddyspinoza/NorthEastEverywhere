@@ -1,11 +1,50 @@
 {
   "edition": "2026-12-27",
   "mode": "collected",
-  "generated_at": "2026-12-27T05:32:32+05:30",
+  "generated_at": "2026-12-27T06:59:38+05:30",
   "cutoff": "2026-12-27T14:00:00+05:30",
-  "collected_through": "2026-12-27T05:28:08.923781+05:30",
-  "window": "26 Dec 2026 14:00 to 27 Dec 2026 05:28 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
+  "collected_through": "2026-12-27T06:55:27.355623+05:30",
+  "window": "26 Dec 2026 14:00 to 27 Dec 2026 06:55 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
   "articles": [
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Assam"
+      ],
+      "title": "Katakey asks how bodies reached Assam undetected",
+      "url": "https://theshillongtimes.com/2026/12/27/katakey-asks-how-bodies-reached-assam-undetected",
+      "published": "2026-12-27T06:18:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Prayers and festive crowds mark Christmas in Shillong",
+      "url": "https://theshillongtimes.com/2026/12/27/prayers-and-festive-crowds-mark-christmas-in-shillong",
+      "published": "2026-12-27T05:58:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "2 Meghalaya boys save toddler from drowning, win national bravery award",
+      "url": "https://theshillongtimes.com/2026/12/27/2-meghalaya-boys-save-toddler-from-drowning-win-national-bravery-award",
+      "published": "2026-12-27T05:54:19+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
     {
       "source": "meghalaya-monitor",
       "states": [
@@ -432,7 +471,7 @@
       "published": "2026-12-26T20:41:32+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -797,7 +836,7 @@
       "published": "2026-12-26T18:46:03+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -1720,9 +1759,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Govt aims to empower women to take decisions: FM Sitharaman",
-      "url": "https://theshillongtimes.com/2026/12/26/govt-aims-to-empower-women-to-take-decisions-fm-sitharaman",
-      "published": "2026-12-26T20:37:16+05:30",
+      "title": "Tension outside Chinakuri mine as families protest dewatering delay",
+      "url": "https://theshillongtimes.com/2026/12/27/tension-outside-chinakuri-mine-as-families-protest-dewatering-delay",
+      "published": "2026-12-27T06:52:59+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -1731,9 +1770,9 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Bengal: Shah Rukh Khan-starrer ‘King’ screening halted following protests",
-      "url": "https://theshillongtimes.com/2026/12/26/bengal-shah-rukh-khan-starrer-king-screening-halted-following-protests",
-      "published": "2026-12-26T20:33:15+05:30",
+      "title": "People perform a ritual as they pay tributes to the 2004 Indian Ocean tsunami victims, marking its 22nd anniversary, at Marina Beach in Chennai, Tamil Nadu on Saturday. (PTI)",
+      "url": "https://theshillongtimes.com/2026/12/27/people-perform-a-ritual-as-they-pay-tributes-to-the-2004-indian-ocean-tsunami-victims-marking-its-22nd-anniversary-at-marina-beach-in-chennai-tamil-nadu-on-saturday-pti",
+      "published": "2026-12-27T06:51:59+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -1742,12 +1781,144 @@
     {
       "source": "the-shillong-times",
       "states": [],
-      "title": "Punjab: Jailed MP Amritpal Singh gets court nod to attend Lok Sabha",
-      "url": "https://theshillongtimes.com/2026/12/26/punjab-jailed-mp-amritpal-singh-gets-court-nod-to-attend-lok-sabha",
-      "published": "2026-12-26T20:28:55+05:30",
+      "title": "National Nuggets",
+      "url": "https://theshillongtimes.com/2026/12/27/national-nuggets-1820",
+      "published": "2026-12-27T06:51:03+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Police personnel use water cannons on Congress workers protesting against the BJP government, in Jabalpur, Madhya Pradesh on Saturday. (PTI)",
+      "url": "https://theshillongtimes.com/2026/12/27/police-personnel-use-water-cannons-on-congress-workers-protesting-against-the-bjp-government-in-jabalpur-madhya-pradesh-on-saturday-pti",
+      "published": "2026-12-27T06:49:50+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Congress slams govt over LPG cylinder costs",
+      "url": "https://theshillongtimes.com/2026/12/27/congress-slams-govt-over-lpg-cylinder-costs",
+      "published": "2026-12-27T06:48:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Despite reminders, EC fails to reply to Parl panel on voter data privacy",
+      "url": "https://theshillongtimes.com/2026/12/27/despite-reminders-ec-fails-to-reply-to-parl-panel-on-voter-data-privacy",
+      "published": "2026-12-27T06:48:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Congress hails Manmohan Singh on death anniversary",
+      "url": "https://theshillongtimes.com/2026/12/27/congress-hails-manmohan-singh-on-death-anniversary",
+      "published": "2026-12-27T06:46:42+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Protests in parts of Bengal as drivers oppose encounter killing of school van crash accused",
+      "url": "https://theshillongtimes.com/2026/12/27/protests-in-parts-of-bengal-as-drivers-oppose-encounter-killing-of-school-van-crash-accused",
+      "published": "2026-12-27T06:45:40+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Chandigarh MC polls: BJP-SAD alliance wins 18 out of 35 wards, setback for AAP",
+      "url": "https://theshillongtimes.com/2026/12/27/chandigarh-mc-polls-bjp-sad-alliance-wins-18-out-of-35-wards-setback-for-aap",
+      "published": "2026-12-27T06:45:22+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "President urges parents to hone kids’ hidden talents at PMRBP ceremony",
+      "url": "https://theshillongtimes.com/2026/12/27/president-urges-parents-to-hone-kids-hidden-talents-at-pmrbp-ceremony",
+      "published": "2026-12-27T06:42:10+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Stronger UAE-India ties opening space for family investments",
+      "url": "https://theshillongtimes.com/2026/12/27/stronger-uae-india-ties-opening-space-for-family-investments",
+      "published": "2026-12-27T06:31:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "BLOOD COAL: Bodies moved, mine site cleared",
+      "url": "https://theshillongtimes.com/2026/12/27/blood-coal-bodies-moved-mine-site-cleared",
+      "published": "2026-12-27T06:25:55+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "VPP questions govt over recurring mine tragedies",
+      "url": "https://theshillongtimes.com/2026/12/27/vpp-questions-govt-over-recurring-mine-tragedies",
+      "published": "2026-12-27T06:19:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "COAL MINE ACCIDENTS IN STATE SINCE 2014 NGT BAN",
+      "url": "https://theshillongtimes.com/2026/12/27/coal-mine-accidents-in-state-since-2014-ngt-ban",
+      "published": "2026-12-27T06:17:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "M’laya, other NE states seek stronger role for NEC as regional think tank",
+      "url": "https://theshillongtimes.com/2026/12/27/mlaya-other-ne-states-seek-stronger-role-for-nec-as-regional-think-tank",
+      "published": "2026-12-27T05:58:14+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -1758,7 +1929,7 @@
       "published": "2026-12-26T20:24:38+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -1769,7 +1940,7 @@
       "published": "2026-12-26T16:09:29+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -1780,7 +1951,7 @@
       "published": "2026-12-26T16:04:47+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -1791,7 +1962,7 @@
       "published": "2026-12-26T16:02:06+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -1802,7 +1973,51 @@
       "published": "2026-12-26T15:35:58+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Bengal: Shah Rukh Khan-starrer ‘King’ screening halted following protests",
+      "url": "https://theshillongtimes.com/2026/12/26/bengal-shah-rukh-khan-starrer-king-screening-halted-following-protests",
+      "published": "2026-12-26T20:33:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Probe demanded into WGH schoolteachers’ appointments",
+      "url": "https://theshillongtimes.com/2026/12/27/probe-demanded-into-wgh-schoolteachers-appointments",
+      "published": "2026-12-27T05:55:06+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Car drags man 3 km after row over spilled tea in Bhopal; four held",
+      "url": "https://theshillongtimes.com/2026/12/27/car-drags-man-3-km-after-row-over-spilled-tea-in-bhopal-four-held",
+      "published": "2026-12-27T06:41:15+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "A silhouette image of a bird taking flight from the top of a structure against the rising sun on a foggy winter morning, in New Delhi on Saturday. (PTI)",
+      "url": "https://theshillongtimes.com/2026/12/27/a-silhouette-image-of-a-bird-taking-flight-from-the-top-of-a-structure-against-the-rising-sun-on-a-foggy-winter-morning-in-new-delhi-on-saturday-pti",
+      "published": "2026-12-27T06:41:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -1960,14 +2175,14 @@
       "scope": "unassigned"
     },
     {
-      "source": "india-today-ne",
+      "source": "northeast-now",
       "states": [],
-      "title": "'We don't want to hurt sentiments': Director Sidharth Anand removes controversial Durga Puja scene from 'King'",
-      "url": "https://www.indiatodayne.in/entertainment/story/we-dont-want-to-hurt-sentiments-director-sidharth-anand-removes-controversial-durga-puja-scene-from-king-1492323-2026-12-26",
-      "published": "2026-12-26T15:33:51+05:30",
+      "title": "Horoscope today, December 27, 2026: Check your astrological predictions here",
+      "url": "https://nenow.in/lifestyle/horoscope-today-december-27-2026-check-your-astrological-predictions-here.html",
+      "published": "2026-12-27T06:30:00+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher article metadata",
+      "method": "publisher feed",
       "scope": "unassigned"
     },
     {
@@ -2002,23 +2217,34 @@
       "summary": "",
       "method": "publisher article metadata",
       "scope": "unassigned"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [],
+      "title": "'We don't want to hurt sentiments': Director Sidharth Anand removes controversial Durga Puja scene from 'King'",
+      "url": "https://www.indiatodayne.in/entertainment/story/we-dont-want-to-hurt-sentiments-director-sidharth-anand-removes-controversial-durga-puja-scene-from-king-1492323-2026-12-26",
+      "published": "2026-12-26T15:33:51+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
     }
   ],
   "status": {
-    "echo-of-arunachal": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-27T05:28:19+05:30",
-      "dated_metadata": 0,
+    "asomiya-pratidin": {
+      "status": "collected (partial)",
+      "detail": "9 attributed, 15 pending state review; bounded public crawl. 9 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:55:42+05:30",
+      "dated_metadata": 62,
       "errors": [
         "HTTP 404"
       ]
     },
-    "asomiya-pratidin": {
-      "status": "collected (partial)",
-      "detail": "9 attributed, 15 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:28:24+05:30",
-      "dated_metadata": 62,
+    "echo-of-arunachal": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-27T06:55:45+05:30",
+      "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
@@ -2026,7 +2252,7 @@
     "imphal-free-press": {
       "status": "none found in crawl",
       "detail": "12 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:28:29+05:30",
+      "checked_at": "2026-12-27T06:55:47+05:30",
       "dated_metadata": 12,
       "errors": [
         "HTTP 403"
@@ -2035,7 +2261,7 @@
     "the-sangai-express": {
       "status": "none found in crawl",
       "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:28:54+05:30",
+      "checked_at": "2026-12-27T06:56:12+05:30",
       "dated_metadata": 9,
       "errors": [
         "HTTP 404"
@@ -2044,14 +2270,14 @@
     "barak-bulletin": {
       "status": "none found in crawl",
       "detail": "39 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:28:59+05:30",
+      "checked_at": "2026-12-27T06:56:17+05:30",
       "dated_metadata": 39,
       "errors": []
     },
     "the-assam-tribune": {
       "status": "collected (partial)",
-      "detail": "5 attributed, 11 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:29:03+05:30",
+      "detail": "5 attributed, 11 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:56:21+05:30",
       "dated_metadata": 131,
       "errors": [
         "HTTP 404"
@@ -2060,7 +2286,7 @@
     "the-arunachal-times": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-27T05:29:09+05:30",
+      "checked_at": "2026-12-27T06:56:28+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2068,8 +2294,8 @@
     },
     "the-sentinel": {
       "status": "collected (partial)",
-      "detail": "18 attributed, 4 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:29:11+05:30",
+      "detail": "18 attributed, 4 pending state review; bounded public crawl. 18 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:56:30+05:30",
       "dated_metadata": 55,
       "errors": [
         "HTTP 404"
@@ -2078,7 +2304,7 @@
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-27T05:29:14+05:30",
+      "checked_at": "2026-12-27T06:56:33+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2086,56 +2312,56 @@
     },
     "the-shillong-times": {
       "status": "collected (partial)",
-      "detail": "1 attributed, 8 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:29:38+05:30",
-      "dated_metadata": 66,
+      "detail": "4 attributed, 24 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:57:01+05:30",
+      "dated_metadata": 65,
       "errors": []
     },
     "zonet-and-lps": {
       "status": "manual review",
       "detail": "Broadcast source. News bulletins need review; no transcript collection configured."
     },
-    "highland-post": {
+    "the-sports-room": {
       "status": "none found in crawl",
-      "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:30:00+05:30",
-      "dated_metadata": 75,
+      "detail": "44 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-27T06:57:05+05:30",
+      "dated_metadata": 44,
       "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
-      "detail": "4 attributed, 10 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:30:05+05:30",
+      "detail": "4 attributed, 10 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:57:10+05:30",
       "dated_metadata": 63,
       "errors": [
         "HTTP 404"
       ]
     },
-    "hub-news": {
-      "status": "collected (partial)",
-      "detail": "7 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:30:07+05:30",
-      "dated_metadata": 44,
-      "errors": []
-    },
-    "the-sports-room": {
+    "highland-post": {
       "status": "none found in crawl",
-      "detail": "44 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:30:09+05:30",
-      "dated_metadata": 44,
+      "detail": "75 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-27T06:57:18+05:30",
+      "dated_metadata": 75,
       "errors": []
     },
     "mawphor": {
       "status": "none found in crawl",
       "detail": "74 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:30:24+05:30",
+      "checked_at": "2026-12-27T06:57:21+05:30",
       "dated_metadata": 74,
+      "errors": []
+    },
+    "hub-news": {
+      "status": "collected (partial)",
+      "detail": "7 attributed, 2 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:57:22+05:30",
+      "dated_metadata": 44,
       "errors": []
     },
     "ukhrul-times": {
       "status": "collected (partial)",
-      "detail": "1 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:30:28+05:30",
+      "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:57:45+05:30",
       "dated_metadata": 10,
       "errors": [
         "robots unavailable or disallows URL"
@@ -2144,7 +2370,7 @@
     "the-aizawl-post": {
       "status": "none found in crawl",
       "detail": "66 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:30:29+05:30",
+      "checked_at": "2026-12-27T06:57:47+05:30",
       "dated_metadata": 66,
       "errors": []
     },
@@ -2155,7 +2381,7 @@
     "tripura-times": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: HTTP 403",
-      "checked_at": "2026-12-27T05:30:33+05:30",
+      "checked_at": "2026-12-27T06:57:50+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 403"
@@ -2164,7 +2390,7 @@
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-27T05:30:34+05:30",
+      "checked_at": "2026-12-27T06:57:52+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2173,39 +2399,39 @@
     "sikkim-chronicle": {
       "status": "none found in crawl",
       "detail": "41 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:31:02+05:30",
+      "checked_at": "2026-12-27T06:57:55+05:30",
       "dated_metadata": 41,
       "errors": []
     },
-    "eastern-mirror": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-27T05:31:04+05:30",
-      "dated_metadata": 0,
-      "errors": []
+    "meghalaya-monitor": {
+      "status": "collected (partial)",
+      "detail": "6 attributed, 1 pending state review; bounded public crawl. 6 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:58:10+05:30",
+      "dated_metadata": 65,
+      "errors": [
+        "HTTP 500"
+      ]
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-27T05:31:05+05:30",
+      "checked_at": "2026-12-27T06:58:10+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "meghalaya-monitor": {
-      "status": "collected (partial)",
-      "detail": "6 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:31:05+05:30",
-      "dated_metadata": 66,
-      "errors": [
-        "HTTP 500"
-      ]
+    "eastern-mirror": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-27T06:58:10+05:30",
+      "dated_metadata": 0,
+      "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-27T05:31:05+05:30",
+      "checked_at": "2026-12-27T06:58:10+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -2214,67 +2440,67 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-27T05:31:05+05:30",
+      "checked_at": "2026-12-27T06:58:10+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "tripura-star-news": {
-      "status": "collected (partial)",
-      "detail": "10 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:31:25+05:30",
-      "dated_metadata": 31,
-      "errors": []
-    },
     "mokokchung-times": {
       "status": "collected (partial)",
-      "detail": "3 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:31:31+05:30",
+      "detail": "3 attributed, 0 pending state review; bounded public crawl. 3 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:58:31+05:30",
       "dated_metadata": 36,
       "errors": [
         "HTTP 404"
       ]
     },
-    "nagaland-post": {
-      "status": "none found in crawl",
-      "detail": "346 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-27T05:31:49+05:30",
-      "dated_metadata": 346,
+    "tripura-star-news": {
+      "status": "collected (partial)",
+      "detail": "9 attributed, 1 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:58:33+05:30",
+      "dated_metadata": 10,
       "errors": [
-        "source time budget reached"
+        "ReadTimeout"
       ]
     },
     "eastmojo": {
       "status": "collected (partial)",
-      "detail": "4 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:32:02+05:30",
+      "detail": "4 attributed, 0 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:59:00+05:30",
       "dated_metadata": 81,
+      "errors": []
+    },
+    "nagaland-post": {
+      "status": "none found in crawl",
+      "detail": "346 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-27T06:59:10+05:30",
+      "dated_metadata": 346,
+      "errors": []
+    },
+    "northeast-now": {
+      "status": "collected (partial)",
+      "detail": "18 attributed, 4 pending state review; bounded public crawl. 18 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:59:14+05:30",
+      "dated_metadata": 75,
       "errors": []
     },
     "india-today-ne": {
       "status": "collected (partial)",
-      "detail": "20 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:32:22+05:30",
+      "detail": "20 attributed, 1 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-27T06:59:27+05:30",
       "dated_metadata": 53,
       "errors": []
     },
     "sikkim-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-27T05:32:26+05:30",
+      "checked_at": "2026-12-27T06:59:38+05:30",
       "dated_metadata": 0,
       "errors": [
         "ReadTimeout",
         "source time budget reached"
       ]
-    },
-    "northeast-now": {
-      "status": "collected (partial)",
-      "detail": "18 attributed, 3 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-27T05:32:32+05:30",
-      "dated_metadata": 75,
-      "errors": []
     }
   }
 }
