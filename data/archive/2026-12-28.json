@@ -1,11 +1,194 @@
 {
   "edition": "2026-12-28",
   "mode": "collected",
-  "generated_at": "2026-12-28T05:46:04+05:30",
+  "generated_at": "2026-12-28T07:37:58+05:30",
   "cutoff": "2026-12-28T14:00:00+05:30",
-  "collected_through": "2026-12-28T05:42:45.341830+05:30",
-  "window": "27 Dec 2026 14:00 to 28 Dec 2026 05:42 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
+  "collected_through": "2026-12-28T07:33:34.154795+05:30",
+  "window": "27 Dec 2026 14:00 to 28 Dec 2026 07:33 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
   "articles": [
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: AASU confers Pratima Barua Pandey Memorial Award to Prafulla Sharma",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-aasu-confers-pratima-barua-pandey-memorial-award-to-prafulla-sharma",
+      "published": "2026-12-28T07:27:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Assam"
+      ],
+      "title": "Thlangmoui blast: Assam reports put death toll at 18",
+      "url": "https://theshillongtimes.com/2026/12/28/thlangmoui-blast-assam-reports-put-death-toll-at-18",
+      "published": "2026-12-28T06:36:51+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "(Top) Rescue and search operation under way at the accident site at Thlangmoui in East Jaintia Hills. (Below) A suspected coal-laden truck seen in East Jaintia Hills on Saturday. (Photos contributed)",
+      "url": "https://theshillongtimes.com/2026/12/28/top-rescue-and-search-operation-under-way-at-the-accident-site-at-thlangmoui-in-east-jaintia-hills-below-a-suspected-coal-laden-truck-seen-in-east-jaintia-hills-on-saturday-photos-contributed",
+      "published": "2026-12-28T06:34:26+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Assam"
+      ],
+      "title": "Katakey panel to meet today, focus on how bodies entered Assam undetected",
+      "url": "https://theshillongtimes.com/2026/12/28/katakey-panel-to-meet-today-focus-on-how-bodies-entered-assam-undetected",
+      "published": "2026-12-28T06:22:38+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Assam",
+        "Meghalaya"
+      ],
+      "title": "Ambulance from Shillong used to ferry victims’ bodies to Assam",
+      "url": "https://theshillongtimes.com/2026/12/28/ambulance-from-shillong-used-to-ferry-victims-bodies-to-assam",
+      "published": "2026-12-28T06:21:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Centre pumps Rs 650 crore into Sohra tourism circuit",
+      "url": "https://theshillongtimes.com/2026/12/28/centre-pumps-rs-650-crore-into-sohra-tourism-circuit",
+      "published": "2026-12-28T06:12:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Shillong Jottings",
+      "url": "https://theshillongtimes.com/2026/12/28/shillong-jottings-465",
+      "published": "2026-12-28T06:11:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Mann Ki Baat telecast in Khasi and Garo for the first time",
+      "url": "https://theshillongtimes.com/2026/12/28/mann-ki-baat-telecast-in-khasi-and-garo-for-the-first-time",
+      "published": "2026-12-28T06:07:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Nikon opens first Northeast Vision Lounge in Shillong",
+      "url": "https://theshillongtimes.com/2026/12/28/nikon-opens-first-northeast-vision-lounge-in-shillong",
+      "published": "2026-12-28T06:04:23+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Pynursla bypass alignment likely to be shifted to avoid cemetery",
+      "url": "https://theshillongtimes.com/2026/12/28/pynursla-bypass-alignment-likely-to-be-shifted-to-avoid-cemetery",
+      "published": "2026-12-28T06:02:49+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [
+        "Assam"
+      ],
+      "title": "Jirang MLA orders resumption of hall construction at Assam border",
+      "url": "https://theshillongtimes.com/2026/12/28/jirang-mla-orders-resumption-of-hall-construction-at-assam-border",
+      "published": "2026-12-28T05:58:12+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "meghalaya-monitor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "TUR condemns criminalisation of governance",
+      "url": "https://meghalayamonitor.com/tur-condemns-criminalisation-of-governance",
+      "published": "2026-12-28T02:38:49+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "meghalaya-monitor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "FKJGP seeks judicial probe into mine blast incident",
+      "url": "https://meghalayamonitor.com/fkjgp-seeks-judicial-probe-into-mine-blast-incident",
+      "published": "2026-12-28T02:22:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "meghalaya-monitor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Three held for death of miners in East Jaintia Hills",
+      "url": "https://meghalayamonitor.com/three-held-for-death-of-miners-in-east-jaintia-hills",
+      "published": "2026-12-28T01:47:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
     {
       "source": "india-today-ne",
       "states": [
@@ -72,6 +255,19 @@
       "scope": "state"
     },
     {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "NDRF finds three more interconnected rat-hole mines at Meghalaya blast site",
+      "url": "https://hubnetwork.in/ndrf-finds-three-more-interconnected-rat-hole-mines-at-meghalaya-blast-site",
+      "published": "2026-12-27T22:30:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
       "source": "india-today-ne",
       "states": [
         "Assam"
@@ -124,6 +320,19 @@
       "scope": "state"
     },
     {
+      "source": "hub-news",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "NPCC flags NIT Nagaland crisis, seeks time-bound action from Centre",
+      "url": "https://hubnetwork.in/npcc-flags-nit-nagaland-crisis-seeks-time-bound-action-from-centre",
+      "published": "2026-12-27T22:18:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
       "source": "india-today-ne",
       "states": [
         "Assam"
@@ -147,6 +356,19 @@
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "meghalaya-monitor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "CoMSO wants people to oppose MMDR amendment Act",
+      "url": "https://meghalayamonitor.com/comso-wants-people-to-oppose-mmdr-amendment-act",
+      "published": "2026-12-27T21:49:38+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
       "scope": "state"
     },
     {
@@ -246,6 +468,19 @@
       "title": "KSUK embark ‘Education for All’ initiative",
       "url": "https://www.morungexpress.com/ksuk-embark-education-for-all-initiative",
       "published": "2026-12-27T21:24:38+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Assam"
+      ],
+      "title": "Two deaths, one question: Why do Tinsukia’s remote villages still struggle for healthcare?",
+      "url": "https://hubnetwork.in/two-deaths-one-question-why-do-tinsukias-remote-villages-still-struggle-for-healthcare",
+      "published": "2026-12-27T21:23:31+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -419,6 +654,19 @@
       "scope": "state"
     },
     {
+      "source": "hub-news",
+      "states": [
+        "Assam"
+      ],
+      "title": "Sonowal Kachari Council takes charge; Assam CM announces Rs 25-crore development package",
+      "url": "https://hubnetwork.in/sonowal-kachari-council-takes-charge-assam-cm-announces-rs-25-crore-development-package",
+      "published": "2026-12-27T20:08:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
       "source": "northeast-now",
       "states": [],
       "title": "“পৰিস্থিতি অনুসৰি নিশ্চিতভাৱে বলিং কৰিব”- মহম্মদ ছামিক আৰএলডিলৈ আদৰণি জনাই মন্তব্য জয়ন্ত চৌধুৰীৰ",
@@ -453,6 +701,19 @@
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "mokokchung-times",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "NPCC seeks time-bound intervention over vacancies, academic delays at NIT Nagaland",
+      "url": "https://mokokchungtimes.com/npcc-seeks-time-bound-intervention-over-vacancies-academic-delays-at-nit-nagaland",
+      "published": "2026-12-27T19:47:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -494,6 +755,19 @@
       "scope": "state"
     },
     {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "₹650 crore for Sohra, ₹175 crore for Golden Spice: Meghalaya leads Centre’s Northeast development review",
+      "url": "https://hubnetwork.in/%e2%82%b9650-crore-for-sohra-%e2%82%b9175-crore-for-golden-spice-meghalaya-leads-centres-northeast-development-review",
+      "published": "2026-12-27T19:20:30+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
       "source": "northeast-now",
       "states": [
         "Assam"
@@ -514,6 +788,19 @@
       "title": "Manipur to introduce monthly pension scheme for sportspersons without government jobs from 2027",
       "url": "https://www.indiatodayne.in/manipur/story/manipur-to-introduce-monthly-pension-scheme-for-sportspersons-without-government-jobs-from-2027-1492614-2026-12-27",
       "published": "2026-12-27T18:51:45+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Meghalaya coal mine blast: NDRF identifies three more interconnected mines in East Jaintia Hills",
+      "url": "https://www.indiatodayne.in/meghalaya/story/meghalaya-coal-mine-blast-ndrf-identifies-three-more-interconnected-mines-in-east-jaintia-hills-1492612-2026-12-27",
+      "published": "2026-12-27T18:44:43+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
@@ -546,6 +833,19 @@
       "scope": "state"
     },
     {
+      "source": "hub-news",
+      "states": [
+        "Nagaland"
+      ],
+      "title": "Nagaland churches mark year’s final Sunday with thanksgiving and prayer",
+      "url": "https://hubnetwork.in/nagaland-churches-mark-years-final-sunday-with-thanksgiving-and-prayer",
+      "published": "2026-12-27T18:27:58+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
       "source": "india-today-ne",
       "states": [
         "Assam"
@@ -561,7 +861,7 @@
     {
       "source": "northeast-now",
       "states": [],
-      "title": "সোমবাৰে সঁচাকৈয়ে বাংলাদেশলৈ উভতিব পাৰিবনে শ্বেখ হাছিনা? পেট্ৰাপ’ল-বেনাপোল সীমান্তত কিয় কটকটীয়া পহৰা?",
+      "title": "সোমবাৰে সঁচাকৈয়ে বাংলাদেশলৈ উভতিব পাৰিবনে শ্বেখ হাছিনা? কটকটীয়া পহৰা পেট্ৰাপ’ল-বেনাপোল সীমান্তত",
       "url": "https://assam.nenow.in/sheikh-hasina-bangladesh-return-tight-security-at-petrapole-benapole-border-ahead-of-her-reported-monday-return-amid-political-unrest",
       "published": "2026-12-27T18:17:19+05:30",
       "precision": "time",
@@ -619,6 +919,19 @@
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "hub-news",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "Sohra sees fewer rainy days, longer dry spells as monsoon patterns shift: IMD study",
+      "url": "https://hubnetwork.in/sohra-sees-fewer-rainy-days-longer-dry-spells-as-monsoon-patterns-shift-imd-study",
+      "published": "2026-12-27T17:29:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
       "scope": "state"
     },
     {
@@ -802,6 +1115,19 @@
       "scope": "state"
     },
     {
+      "source": "meghalaya-monitor",
+      "states": [
+        "Meghalaya"
+      ],
+      "title": "CM holds review meeting, seeks action",
+      "url": "https://meghalayamonitor.com/cm-holds-review-meeting-seeks-action",
+      "published": "2026-12-27T15:36:57+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
       "source": "india-today-ne",
       "states": [
         "Manipur"
@@ -835,7 +1161,7 @@
       "published": "2026-12-27T15:32:46+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher feed",
+      "method": "publisher article metadata",
       "scope": "state"
     },
     {
@@ -849,6 +1175,19 @@
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "ukhrul-times",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Manipur: Proposed 30 Seats Could Shortchange Hills, Activist Questions Silence of Hill Representatives",
+      "url": "https://ukhrultimes.com/manipur-proposed-30-seats-could-shortchange-hills",
+      "published": "2026-12-27T15:21:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
       "scope": "state"
     },
     {
@@ -875,6 +1214,19 @@
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "ukhrul-times",
+      "states": [
+        "Manipur"
+      ],
+      "title": "MPP Calls for Strong Regional Party to Safeguard Manipur’s Interests",
+      "url": "https://ukhrultimes.com/mpp-calls-for-strong-regional-party-to-safeguard-manipurs-interests",
+      "published": "2026-12-27T14:37:52+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
       "scope": "state"
     },
     {
@@ -1315,6 +1667,248 @@
       "scope": "unassigned"
     },
     {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Today's Horoscope Prediction – 28th December, 2026: Leo, Libra, etc Zodiac Sunshine Birthday Forecast",
+      "url": "https://www.sentinelassam.com/more-news/horoscope/todays-horoscope-prediction-28th-december-2026-leo-libra-etc-zodiac-sunshine-birthday-forecast",
+      "published": "2026-12-28T05:44:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "‘Crosses a line’, Virat Kohli hits out at fans for mobbing car with children inside",
+      "url": "https://assamtribune.com/video/crosses-a-line-virat-kohli-hits-out-at-fans-for-mobbing-car-with-children-inside-1624423",
+      "published": "2026-12-27T16:31:42+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Food has no morality- judging it can harm your health",
+      "url": "https://theshillongtimes.com/2026/12/28/food-has-no-morality-judging-it-can-harm-your-health",
+      "published": "2026-12-28T07:31:29+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "U Kiang Nangbah’s Forgotten Story",
+      "url": "https://theshillongtimes.com/2026/12/28/u-kiang-nangbahs-forgotten-story",
+      "published": "2026-12-28T07:26:21+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "My Experience as a Beneficiary of the Mid-Day Meal Scheme",
+      "url": "https://theshillongtimes.com/2026/12/28/my-experience-as-a-beneficiary-of-the-mid-day-meal-scheme",
+      "published": "2026-12-28T07:22:41+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Hasina heads home",
+      "url": "https://theshillongtimes.com/2026/12/28/hasina-heads-home",
+      "published": "2026-12-28T07:20:43+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Letters to the Editor",
+      "url": "https://theshillongtimes.com/2026/12/28/letters-to-the-editor-254",
+      "published": "2026-12-28T07:18:59+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Hasina ‘headed’ to Kolkata ahead of return to B’desh",
+      "url": "https://theshillongtimes.com/2026/12/28/hasina-headed-to-kolkata-ahead-of-return-to-bdesh",
+      "published": "2026-12-28T07:07:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "National Nuggets",
+      "url": "https://theshillongtimes.com/2026/12/28/national-nuggets-1821",
+      "published": "2026-12-28T07:04:36+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "WB mine blast: Rescue op enters 14th day, 20 still feared trapped",
+      "url": "https://theshillongtimes.com/2026/12/28/wb-mine-blast-rescue-op-enters-14th-day-20-still-feared-trapped",
+      "published": "2026-12-28T07:02:34+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Bihar voters in UP? Rahul Gandhi alleges ‘vote chori’, slams BJP-EC",
+      "url": "https://theshillongtimes.com/2026/12/28/bihar-voters-in-up-rahul-gandhi-alleges-vote-chori-slams-bjp-ec",
+      "published": "2026-12-28T07:01:49+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Cricketer Mohammed Shami joins RLD",
+      "url": "https://theshillongtimes.com/2026/12/28/cricketer-mohammed-shami-joins-rld",
+      "published": "2026-12-28T06:59:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Continued illegal coal mining blot for MDA: Hek",
+      "url": "https://theshillongtimes.com/2026/12/28/continued-illegal-coal-mining-blot-for-mda-hek",
+      "published": "2026-12-28T06:30:40+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Conrad directs arrest of those behind mine blast",
+      "url": "https://theshillongtimes.com/2026/12/28/conrad-directs-arrest-of-those-behind-mine-blast",
+      "published": "2026-12-28T06:26:13+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "Groups, activist demand probe into mine blast",
+      "url": "https://theshillongtimes.com/2026/12/28/groups-activist-demand-probe-into-mine-blast",
+      "published": "2026-12-28T06:24:07+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "60 families get aid on U Kiang Nangbah anniv",
+      "url": "https://theshillongtimes.com/2026/12/28/60-families-get-aid-on-u-kiang-nangbah-anniv",
+      "published": "2026-12-28T06:05:46+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-shillong-times",
+      "states": [],
+      "title": "‘They threatened us not to speak’: Survivor finally breaks silence",
+      "url": "https://theshillongtimes.com/2026/12/28/they-threatened-us-not-to-speak-survivor-finally-breaks-silence",
+      "published": "2026-12-28T06:20:04+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "50 years of faith: Viswema Catholic Youth Association celebrate Golden Jubilee",
+      "url": "https://hubnetwork.in/50-years-of-faith-viswema-catholic-youth-association-celebrate-golden-jubilee",
+      "published": "2026-12-27T22:11:44+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Tiger sighting puts Tezu on alert, forest department issues safety advisory",
+      "url": "https://hubnetwork.in/tiger-sighting-puts-tezu-on-alert-forest-department-issues-safety-advisory",
+      "published": "2026-12-27T20:42:56+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Boko-ni Umchek picnic cha·chakram biapo gari bolsako wa·al kama",
+      "url": "https://hubnetwork.in/boko-ni-umchek-picnic-cha%c2%b7chakram-biapo-gari-bolsako-wa%c2%b7al-kama",
+      "published": "2026-12-27T19:00:35+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Boko jolo sakgipinni gueko pale cha·anina garini driver-ko rim·a",
+      "url": "https://hubnetwork.in/boko-jolo-sakgipinni-gueko-pale-cha%C2%B7anina-garini-driver-ko-rim%C2%B7a",
+      "published": "2026-12-27T17:25:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "hub-news",
+      "states": [],
+      "title": "Koela a·kolo goprete a·sel ong·aniko CM nipilanga, dos donggipa manderangni kosako rakgipa ja·kuko de·china ge·eta",
+      "url": "https://hubnetwork.in/koela-a%C2%B7kolo-goprete-a%C2%B7sel-ong%C2%B7aniko-cm-nipilanga-dos-donggipa-manderangni-kosako-rakgipa-ja%C2%B7kuko-de%C2%B7china-ge%C2%B7eta",
+      "published": "2026-12-27T15:42:07+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
       "source": "the-morung-express",
       "states": [],
       "title": "3rd T20I: India hold off Sri Lanka fightback to win by 17 runs, complete 3-0 sweep",
@@ -1634,22 +2228,22 @@
       "scope": "unassigned"
     },
     {
-      "source": "the-assam-tribune",
+      "source": "ukhrul-times",
       "states": [],
-      "title": "‘Crosses a line’, Virat Kohli hits out at fans for mobbing car with children inside",
-      "url": "https://assamtribune.com/video/crosses-a-line-virat-kohli-hits-out-at-fans-for-mobbing-car-with-children-inside-1624423",
-      "published": "2026-12-27T16:31:42+05:30",
+      "title": "Bangladesh unrest prompts heightened security along India border; Bengal DGP inspects Petrapole",
+      "url": "https://ukhrultimes.com/bangladesh-unrest-prompts-heightened-security-along-india-border-bengal-dgp-inspects-petrapole",
+      "published": "2026-12-27T20:19:58+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
     },
     {
-      "source": "the-shillong-times",
+      "source": "northeast-now",
       "states": [],
-      "title": "Mayawati slams BJP, other Oppn parties, says election freebies cannot end people’s hardships",
-      "url": "https://theshillongtimes.com/2026/12/27/mayawati-slams-bjp-other-oppn-parties-says-election-freebies-cannot-end-peoples-hardships",
-      "published": "2026-12-27T14:00:47+05:30",
+      "title": "Horoscope today, December 28, 2026: Check your astrological predictions here",
+      "url": "https://nenow.in/lifestyle/horoscope-today-december-28-2026-check-your-astrological-predictions-here.html",
+      "published": "2026-12-28T06:30:00+05:30",
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
@@ -1676,1131 +2270,22 @@
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Is a third front a viable option in Maharashtra? What history shows",
-      "url": "https://indianexpress.com/article/political-pulse/maharashtra-third-front-politics-supriya-sule-bjp-shiv-sena-ncp-congress-11023264",
-      "published": "2026-12-28T05:30:44+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Demand up in smoke: As exports dry up, tobacco farmers bat for foreign investment",
-      "url": "https://indianexpress.com/article/india/demand-up-in-smoke-as-exports-dry-up-tobacco-farmers-bat-for-foreign-investment-11023319",
-      "published": "2026-12-28T05:30:42+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "PM Modi calls for Nasha Mukt Bharat Jan Andolan, drug abuse awareness for youth",
-      "url": "https://indianexpress.com/article/india/narendra-modi-nasha-mukt-bharat-jan-andolan-11023355",
-      "published": "2026-12-28T05:30:33+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Snowed in for two weeks in Kargil, truck drivers make do with depleting rations – and kindness of locals",
-      "url": "https://indianexpress.com/article/india/kargil-snowfall-truckers-stranded-11023292",
-      "published": "2026-12-28T05:30:26+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Sheikh Hasina return: Will provide security up to border, says Bengal CM; her supporters wait at Petrapole",
-      "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-bengal-petrapole-border-security-suvendu-adhikari-11023307",
-      "published": "2026-12-28T05:30:25+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Congress finalises tie-up with two regional parties as Shivakumar flies down to Goa",
-      "url": "https://indianexpress.com/article/india/congress-finalises-tie-up-with-two-regional-parties-as-shivakumar-flies-down-to-goa-11023303",
-      "published": "2026-12-28T05:20:56+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Partition’s ‘invisible’ refugees now a step closer to home of their own in Gadchiroli",
-      "url": "https://indianexpress.com/article/india/partition-refugees-rehabilitation-maharashtra-gadchiroli-land-rights-11023329",
-      "published": "2026-12-28T05:20:32+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Cyber sleuths in Bengaluru track AI-powered attacks on fintech firms",
-      "url": "https://indianexpress.com/article/india/ai-cyber-attacks-fintech-banks-india-payment-gateway-hack-11023316",
-      "published": "2026-12-28T05:20:28+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Punjab and Haryana High Court quashes Amritpal Singh’s parole for Parliament session",
-      "url": "https://indianexpress.com/article/legal-news/punjab-and-haryana-high-court-quashes-amritpal-singhs-parole-for-parliament-session-11023352",
-      "published": "2026-12-28T05:20:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "American couple held in Jaipur filmed minors using hidden cameras in US: Police",
-      "url": "https://indianexpress.com/article/india/jaipur-american-couple-james-brady-mckneely-shelby-arrest-child-abuse-case-11023296",
-      "published": "2026-12-28T05:20:09+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today",
-      "url": "https://indianexpress.com/article/india/sheikh-hasina-return-bangladesh-border-petrapole-security-awami-league-11023297",
-      "published": "2026-12-28T05:20:06+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Firm with BJP links hired to manage UP CEO’s social media, alleges Akhilesh Yadav",
-      "url": "https://indianexpress.com/article/cities/lucknow/firm-with-bjp-links-hired-to-manage-up-ceos-social-media-alleges-akhilesh-yadav-11023345",
-      "published": "2026-12-28T04:58:37+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "US-Iran War Live Updates: Tanker hit by unidentified projectile in Strait of Hormuz, UKMTO says",
-      "url": "https://indianexpress.com/article/world/us-israel-iran-war-bangladesh-sheikh-hasina-return-live-updates-trump-warns-tehran-strike-hormuz-shipping-india-oil-prices-11023347",
-      "published": "2026-12-28T04:57:31+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Saraswat Bank suspends digital banking services over cyber incident",
-      "url": "https://indianexpress.com/article/cities/mumbai/saraswat-bank-suspends-digital-banking-services-over-cyber-incident-11023342",
-      "published": "2026-12-28T04:30:06+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Homebuyers’ body seeks change in ministry in charge of RERA, writes to PM Modi",
-      "url": "https://indianexpress.com/article/india/homebuyers-body-seeks-change-in-ministry-in-charge-of-rera-writes-to-pm-modi-11023334",
-      "published": "2026-12-28T04:23:38+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "It is India’s duty to convey message of oneness to entire world: RSS chief Mohan Bhagwat",
-      "url": "https://indianexpress.com/article/cities/ahmedabad/it-is-indias-duty-to-convey-message-of-oneness-to-entire-world-rss-chief-mohan-bhagwat-11023338",
-      "published": "2026-12-28T04:19:37+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "TDB Board chief K Jayakumar, who made mark in world of film & books, dies while reviewing Sabarimala preparation",
-      "url": "https://indianexpress.com/article/india/kerala-tdb-board-chief-k-jayakumar-dead-sabarimala-temple-11023248",
-      "published": "2026-12-28T01:01:18+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Bigg Boss Kannada 13 winner: Dhanush lifts the trophy; Asiya is runner-up",
-      "url": "https://indianexpress.com/article/entertainment/regional/bigg-boss-kannada-season-13-winner-is-dhanush-manjunath-11023002",
-      "published": "2026-12-28T00:03:01+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Carlsen, Caruana, Arjun, Pragg… and a 15-year-old IM rated 300 points lower: A 6-way tie at top",
-      "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-arjun-erigaisi-praggnanandhaa-6-way-tie-world-rapid-11023241",
-      "published": "2026-12-27T23:51:27+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "The takeaway of a dead-rubber game: Captain Shreyas Iyer rediscovers touch",
-      "url": "https://indianexpress.com/article/sports/cricket/india-sri-lanka-third-t20i-pune-shreyas-iyer-clean-sweep-11023219",
-      "published": "2026-12-27T23:28:08+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Anaita Shroff Adajania on creating Angelina Jolie’s effortless India wardrobe: ‘Not a typical structured red-carpet look’",
-      "url": "https://indianexpress.com/article/lifestyle/fashion/stylist-vision-behind-dressing-angelina-jolie-on-india-tour-11013873",
-      "published": "2026-12-27T23:00:55+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Vijay Hazare: Nikin slams 4th straight hundred; Super Over spoils for Hyderabad",
-      "url": "https://indianexpress.com/article/sports/cricket/vijay-hazare-nikin-4th-straight-hundred-super-over-hyderabad-11023206",
-      "published": "2026-12-27T22:42:42+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "After fire, man crawls two storeys via balcony; falls to death from 5th floor",
-      "url": "https://indianexpress.com/article/cities/ahmedabad/rajkot-man-dies-falling-fifth-floor-pigeon-net-ac-fire-escape-11023197",
-      "published": "2026-12-27T22:31:39+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "BoM cyber heist: Bengaluru shell company with 2 untraceable proprietors leads to first arrests; Pune couple held",
-      "url": "https://indianexpress.com/article/cities/pune/pune-police-arrest-shruti-bafna-mayur-bafna-bank-of-maharashtra-92-crore-cyber-heist-mule-operators-11023194",
-      "published": "2026-12-27T22:30:41+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Even those facing voter ID-related issues won’t be left out: Yogi Adityanath on CM KAMAL Yojana disbursement",
-      "url": "https://indianexpress.com/article/cities/lucknow/yogi-adityanath-cm-kamal-yojana-voter-id-issues-disbursement-11023187",
-      "published": "2026-12-27T22:29:35+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Maratha quota: Manoj Jarange ends nine-day fast, gives govt three months to act",
-      "url": "https://indianexpress.com/article/cities/mumbai/manoj-jarange-patil-ends-hunger-strike-beed-mumbai-march-warning-kunbi-quota-11023190",
-      "published": "2026-12-27T22:26:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "From a Mumbai living room to HUL’s acquisition: How Aarti’s OZiva emerged as a wellness powerhouse",
-      "url": "https://indianexpress.com/article/cities/chandigarh/aarti-gill-oziva-journey-from-rs-20-lakh-debt-to-hul-acquisition-giga-capital-and-shark-tank-india-season-6-11023185",
-      "published": "2026-12-27T22:25:18+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Vandita Mishra writes: Rahul draws a neat and hard line. It may be problematic",
-      "url": "https://indianexpress.com/article/opinion/rahul-gandhi-congress-bjp-binary-regional-parties-delimitation-vote-11023177",
-      "published": "2026-12-27T22:21:03+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "After Assembly vandalism shocker, BJP celebrates Bastar sweep in civic elections",
-      "url": "https://indianexpress.com/article/india/after-assembly-vandalism-shocker-bjp-celebrates-bastar-sweep-in-civic-elections-11023168",
-      "published": "2026-12-27T22:18:46+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "From Oxford Street to Chandni Chowk: 5 famous shopping streets around the world",
-      "url": "https://indianexpress.com/article/lifestyle/destination-of-the-week/from-oxford-street-to-chandni-chowk-5-famous-shopping-streets-around-the-world-10914259",
-      "published": "2026-12-27T22:00:50+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Pune pub shootout: 3 teens held, hired by Rohit Godara gang on Telegram",
-      "url": "https://indianexpress.com/article/cities/pune/pune-pub-shootout-minors-detained-godara-gang-link-11023146",
-      "published": "2026-12-27T21:56:54+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Sheikh Hasina’s return: 70 Awami League leaders book Kolkata-Dhaka flights amid arrest threat",
-      "url": "https://indianexpress.com/article/world/70-awami-league-leaders-book-kolkata-dhaka-flights-sheikh-hasina-return-benapole-border-11023131",
-      "published": "2026-12-27T21:54:26+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Vaibhav Sooryavanshi has the shots, but the real deal is his temperament",
-      "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-shots-but-real-deal-temperament-11023133",
-      "published": "2026-12-27T21:37:02+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Restore public confidence through one resolved grievance at a time: LG to DDA",
-      "url": "https://indianexpress.com/article/cities/delhi/lg-dda-restore-public-confidence-resolve-grievances-11023138",
-      "published": "2026-12-27T21:35:49+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "After 10 days on the run covering 4 states, Vadodara salon assault accused surrenders",
-      "url": "https://indianexpress.com/article/cities/ahmedabad/vadodara-salon-assault-rashmi-kundra-surrenders-crime-branch-bail-rejected-11023136",
-      "published": "2026-12-27T21:30:07+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Private chats, Rs 15 lakh demand and a police trap: Two women held for blackmailing ex-Gujarat BJP MLA",
-      "url": "https://indianexpress.com/article/cities/ahmedabad/mahisagar-extortion-trap-former-bjp-mla-jignesh-sevak-two-women-arrested-11023127",
-      "published": "2026-12-27T21:25:05+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Coimbatore woman’s murder: Accused confesses, police probe relationship breakdown",
-      "url": "https://indianexpress.com/article/india/coimbatore-software-professional-swathi-murder-accused-r-sanjay-confesses-remanded-till-january-7-11023129",
-      "published": "2026-12-27T21:21:31+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Parmeet Sethi congratulates son Aaryamann on buying his first home: ‘I’m so proud of you’; why parental support matters",
-      "url": "https://indianexpress.com/article/lifestyle/parmeet-sethi-aaryamann-first-house-parental-support-11006696",
-      "published": "2026-12-27T21:00:48+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Gukesh out-earned Magnus Carlsen, Pragg to end 2nd in 2026 prize money list",
-      "url": "https://indianexpress.com/article/sports/chess/gukesh-out-earned-magnus-carlsen-pragg-2026-prize-money-list-11023117",
-      "published": "2026-12-27T20:55:23+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "UP CM Kamal Yojana: Who will get Rs 10,000 on Monday, who will have to wait?",
-      "url": "https://indianexpress.com/article/cities/lucknow/up-cm-kamal-yojana-rs-10000-beneficiaries-payment-11023114",
-      "published": "2026-12-27T20:47:53+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Pimpri-Chinchwad’s crisis: 1,500 tonnes of daily waste & just one saturated dump",
-      "url": "https://indianexpress.com/article/cities/pune/pimpri-chinchwad-moshi-garbage-depot-crisis-pcmc-january-31-2027-decentralised-waste-processing-centres-11023100",
-      "published": "2026-12-27T20:41:13+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Meerut youth enters his car to charge phone in Kashmir. Dies as snow buries vehicle",
-      "url": "https://indianexpress.com/article/india/meerut-youth-dies-kashmir-car-buried-snow-11023087",
-      "published": "2026-12-27T20:30:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "UPSC Essentials daily subject quiz : International Relations MCQs (Week 194) — Check out answers with explanations",
-      "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-quiz-international-relations-week-194-11023092",
-      "published": "2026-12-27T20:23:17+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Low dose, lower cost: ICMR plans immunotherapy trials to give more people access to latest cancer treatment",
-      "url": "https://indianexpress.com/article/health-wellness/icmr-considers-trials-on-low-and-ultra-low-dose-patented-cancer-immunotherapy-drugs-to-cut-costs-11023094",
-      "published": "2026-12-27T20:21:56+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Delhi HC restrains DDA from taking over library for Ladakh L-G’s camp office",
-      "url": "https://indianexpress.com/article/legal-news/delhi-hc-restrains-dda-safdarjung-enclave-library-vk-saxena-camp-office-11023095",
-      "published": "2026-12-27T20:20:21+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "‘March to Benapole’: Sheikh Hasina urges supporters as Dhaka warns of immediate arrest",
-      "url": "https://indianexpress.com/article/world/sheikh-hasina-urges-supporters-march-benapole-border-december-28-return-bangladesh-arrest-warning-11023011",
-      "published": "2026-12-27T20:03:53+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Now, private schools in Delhi can apply for recognition with single application",
-      "url": "https://indianexpress.com/article/cities/delhi/now-private-schools-in-delhi-can-apply-for-recognition-with-single-application-11023078",
-      "published": "2026-12-27T20:00:53+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Why some people sweat excessively even during winter",
-      "url": "https://indianexpress.com/article/lifestyle/health/why-some-people-sweat-excessively-even-during-winter-11012913",
-      "published": "2026-12-27T20:00:42+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Homecoming or extradition? The questions over Sheikh Hasina’s return to Bangladesh",
-      "url": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-return-bangladesh-death-sentence-extradition-11023054",
-      "published": "2026-12-27T19:49:59+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Karnataka minister’s Vande Mataram warning stirs row, BJP calls for apology",
-      "url": "https://indianexpress.com/article/cities/bangalore/karnataka-minister-shivaraj-tangadagi-vande-mataram-two-stanzas-warning-bjp-11023064",
-      "published": "2026-12-27T19:47:40+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Punjab 2027: Bhagwant Mann government highlights women-centric schemes ahead of Assembly polls",
-      "url": "https://indianexpress.com/article/news-today/punjab-2027-bhagwant-mann-government-highlights-women-centric-schemes-ahead-of-assembly-polls-11023029",
-      "published": "2026-12-27T19:40:49+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Heaters, a warm bed of paddy straw and extra meat: Delhi zoo residents brave the winter chill",
-      "url": "https://indianexpress.com/article/cities/delhi/national-zoological-park-winter-care-tigers-bears-reptiles-11023045",
-      "published": "2026-12-27T19:19:22+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Modern library, digital learning centre: Delhi to set up residential academy for 500 EWS UPSC aspirants",
-      "url": "https://indianexpress.com/article/education/delhi-govt-160-crore-upsc-residential-academy-bakoli-rekha-gupta-monthly-stipend-11023006",
-      "published": "2026-12-27T19:10:47+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "‘No patrolling on busy street?’: Road rage victim’s family after SUV repeatedly hits SUV",
-      "url": "https://indianexpress.com/article/cities/delhi/fatehpur-beri-road-rage-rahul-tanwar-family-protest-bns-murder-charge-11023037",
-      "published": "2026-12-27T19:07:03+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Woman in gang behind Rs 10-cr Surat jewellery heist held on way to Nepal",
-      "url": "https://indianexpress.com/article/cities/ahmedabad/surat-rs-10-crore-jewellery-heist-woman-caught-nepal-bus-11023017",
-      "published": "2026-12-27T19:01:44+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Qazi Touqeer’s brother Qazi Touseef reveals eating 50 eggs, two chickens daily: ‘Jinn disguised as a man’",
-      "url": "https://indianexpress.com/article/lifestyle/health/qazi-touseef-protein-rich-diet-2-chickens-40-50-eggs-a-day-11016273",
-      "published": "2026-12-27T18:58:08+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Railways steps in with 7 specials as J-K snowfall hits air, road traffic",
-      "url": "https://indianexpress.com/article/business/amid-heavy-snowfall-in-kashmir-railways-steps-in-and-runs-7-special-trains-11023012",
-      "published": "2026-12-27T18:53:15+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "UPSC Key: Hasina vows return, rat-hole mining, and online safety of citizens",
-      "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-key-hasina-vows-return-rat-hole-mining-online-safety-11022661",
-      "published": "2026-12-27T18:42:27+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "After Virat Kohli flags fan behaviour, Karnataka CM invites him back to Kabini",
-      "url": "https://indianexpress.com/article/cities/bangalore/karnataka-cm-dk-shivakumar-invites-virat-kohli-back-to-kabini-assures-security-after-fans-mob-car-11022989",
-      "published": "2026-12-27T18:41:56+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Poor waste processing reflects on Pune’s slipping Swacch Sarvekshan ranking",
-      "url": "https://indianexpress.com/article/cities/pune/poor-waste-processing-reflects-on-punes-slipping-swacch-sarvekshan-ranking-11023005",
-      "published": "2026-12-27T18:41:01+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Why Pakistan banned Al Jazeera: The trouble began well before Reko Diq attack",
-      "url": "https://indianexpress.com/article/explained/explained-global/why-pakistan-banned-al-jazeera-reko-diq-rules-11022973",
-      "published": "2026-12-27T18:21:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "The Boy Who Lived and the row that won’t die: Can you love Harry Potter but not J K Rowling",
-      "url": "https://indianexpress.com/article/books-and-literature/the-boy-who-lived-and-the-row-that-wont-die-can-you-love-harry-potter-and-not-j-k-rowling-11022959",
-      "published": "2026-12-27T18:17:24+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "10 lakh extra laddus, no VIPs: Tirupati tackles pilgrim rush like never before",
-      "url": "https://indianexpress.com/article/india/tirumala-rush-ttd-cancels-vip-darshans-december-27-28-29-halts-queues-ten-lakh-laddus-buffer-stock-11022972",
-      "published": "2026-12-27T18:16:12+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "AAP wrests seat from Congress, adds intrigue to Chandigarh mayoral contest",
-      "url": "https://indianexpress.com/article/political-pulse/chandigarh-mc-mayor-race-polls-aap-ward-19-repoll-lalit-mohan-bjp-sad-11022975",
-      "published": "2026-12-27T18:16:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "5 leopards caught, but which one killed labourer? Gujarat forest officials probe",
-      "url": "https://indianexpress.com/article/cities/ahmedabad/bharuch-five-leopards-trapped-labourer-killer-identification-11022960",
-      "published": "2026-12-27T18:05:58+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "When guilt takes over your relationship: Understanding moral OCD and its signs",
-      "url": "https://indianexpress.com/article/lifestyle/feelings/when-guilt-takes-over-your-relationship-understanding-moral-ocd-and-its-signs-11017099",
-      "published": "2026-12-27T17:56:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "India vs Sri Lanka 3rd T20I Highlights: IND beat SL by 17 runs, complete 3-0 clean sweep in Pune",
-      "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-ind-sl-pune-sooryavanshi-11020175",
-      "published": "2026-12-27T17:46:59+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "UGC NET December 2026 provisional answer key out; challenge window open till Dec 29",
-      "url": "https://indianexpress.com/article/education/ugc-net-december-2026-provisional-answer-key-out-challenge-window-how-to-check-ugcnet-nta-nic-in-11022946",
-      "published": "2026-12-27T17:40:29+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Left home for 45 minutes, never returned: Punjab Congress leader’s son shot dead",
-      "url": "https://indianexpress.com/article/cities/chandigarh/hoshiarpur-punjab-congress-leader-son-pratham-sharma-shot-dead-scooter-missing-11022929",
-      "published": "2026-12-27T17:35:12+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Salman Khan cuts birthday cake with Monster makers; Nayanthara calls him her ‘favourite human’",
-      "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-cuts-birthday-cake-with-monster-makers-nayanthara-favourite-human-11022879",
-      "published": "2026-12-27T17:33:20+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Cop’s viral threat adds to row over Bengal trucker’s ‘encounter’ killing",
-      "url": "https://indianexpress.com/article/cities/kolkata/cop-viral-video-rubel-sheikh-encounter-bengal-police-row-11022930",
-      "published": "2026-12-27T17:27:33+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "‘Can’t move freely in India’: Bangladesh says Sheikh Hasina can only be extradited, claims report",
-      "url": "https://indianexpress.com/article/world/sheikh-hasina-return-bangladesh-india-extradition-letter-mea-awami-league-11022913",
-      "published": "2026-12-27T17:24:51+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "After RJD rift, Bihar Congress looks to reclaim political ground with yatra",
-      "url": "https://indianexpress.com/article/india/bihar-congress-to-launch-yatra-after-january-15-over-delimitation-law-and-rjd-alliance-rift-11022921",
-      "published": "2026-12-27T17:11:25+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Amitabh Bachchan’s blog post on waiting offers a reminder we all need in today’s fast-paced world",
-      "url": "https://indianexpress.com/article/lifestyle/amitabh-bachchan-blog-waiting-importance-of-patience-11005314",
-      "published": "2026-12-27T16:56:11+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Why Sheikh Hasina plans to return to Bangladesh despite a death sentence",
-      "url": "https://indianexpress.com/article/cities/kolkata/sheikh-hasina-return-bangladesh-awami-league-hasan-mahmud-kolkata-petrapole-plan-11022890",
-      "published": "2026-12-27T16:34:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Corridors of Power: Punjab politics: Semi-finals, stumbles and sudden role reversals",
-      "url": "https://indianexpress.com/article/cities/chandigarh/aap-chandigarh-mc-loss-punjab-da-crorepati-ed-probes-osd-polls-11022893",
-      "published": "2026-12-27T16:29:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Why Bengaluru’s ministers snubbed CM Shivakumar ahead of civic polls",
-      "url": "https://indianexpress.com/article/political-pulse/bengaluru-ministers-snub-shivakumar-civic-polls-11022881",
-      "published": "2026-12-27T16:28:55+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Speeding tanker kills woman heading to college in Pune’s Pimpri-Chinchwad",
-      "url": "https://indianexpress.com/article/cities/pune/engineering-student-killed-old-pune-mumbai-highway-pimpri-chinchwad-11022882",
-      "published": "2026-12-27T16:18:17+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "‘Nearly 20% films undergo post-certification modifications’: CBFC chief after King row",
-      "url": "https://indianexpress.com/article/entertainment/bollywood/nearly-20-films-undergo-post-certification-modifications-cbfc-chief-after-king-row-11022738",
-      "published": "2026-12-27T16:14:51+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "2027 Outlook: Five shifts India needs to watch",
-      "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/2027-outlook-five-shifts-india-needs-to-watch-11021646",
-      "published": "2026-12-27T16:10:22+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "‘No idea how Pakistan is funding that’: ECB chief on PSL’s spending spree",
-      "url": "https://indianexpress.com/article/sports/cricket/psl-spending-spree-ecb-chief-richard-gould-ipl-pakistan-india-11022843",
-      "published": "2026-12-27T16:10:11+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "A hooch tragedy claimed 42 lives in Odisha. 25 days later, main accused nabbed in Ranchi",
-      "url": "https://indianexpress.com/article/india/odisha-hooch-tragedy-main-accused-arrested-ranchi-11022836",
-      "published": "2026-12-27T16:03:13+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Asus Nvidia laptop, Logitech MX Keypad, Epson printer and Ledger Nano: 4 devices to boost productivity",
-      "url": "https://indianexpress.com/article/technology/gadgets/nvidia-laptop-logitech-mx-keypad-epson-printer-and-ledger-nano-4-devices-to-boost-productivity-11022818",
-      "published": "2026-12-27T16:02:51+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "With ‘King’, it’s no longer show time for SRK. It’s family time",
-      "url": "https://indianexpress.com/article/opinion/columns/with-king-its-no-longer-show-time-for-srk-its-family-time-11022666",
-      "published": "2026-12-27T16:00:35+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "How to lose 10 kg in 3 months without a gym: Doctor shares the right approach",
-      "url": "https://indianexpress.com/article/lifestyle/fitness/how-to-lose-10-kg-in-3-months-without-gym-11013871",
-      "published": "2026-12-27T15:59:53+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Piyush Mishra on why he quit theatre after 20 years: ‘Left ideology ruined my mind’",
-      "url": "https://indianexpress.com/article/entertainment/bollywood/the-great-indian-kapil-show-piyush-mishra-on-why-he-quit-theatre-after-20-years-11022627",
-      "published": "2026-12-27T15:46:39+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Mohammad Shami begins new innings, joins RLD days after attending PM Modi’s rally",
-      "url": "https://indianexpress.com/article/political-pulse/mohammed-shami-joins-rld-jayant-chaudhary-amroha-2027-uttar-pradesh-polls-bjp-nda-11022797",
-      "published": "2026-12-27T15:36:15+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "CM Suvendu vows ‘complete security’ in Bengal to Sheikh Hasina for Bangladesh return",
-      "url": "https://indianexpress.com/article/cities/kolkata/sheikh-hasina-bangladesh-return-suvendu-adhikari-west-bengal-security-11022832",
-      "published": "2026-12-27T15:26:43+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Punjab woman doctor dies of gunshot wound, police suspect suicide",
-      "url": "https://indianexpress.com/article/cities/chandigarh/punjab-woman-doctor-dies-of-gunshot-wound-police-suspect-suicide-11022826",
-      "published": "2026-12-27T15:21:27+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Smooth ride near Purana Qila, traffic snarls around Sunder Nursery as holiday crowds swell",
-      "url": "https://indianexpress.com/article/cities/delhi/smooth-ride-near-purana-qila-traffic-snarls-around-sunder-nursery-as-holiday-crowds-swell-11022814",
-      "published": "2026-12-27T15:13:27+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Neetu Kapoor on the family’s attitude towards working women: ‘My father-in-law never said no’",
-      "url": "https://indianexpress.com/article/lifestyle/neetu-kapoor-expectations-of-kapoor-bahu-11011244",
-      "published": "2026-12-27T15:04:08+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Bigg Boss Kannada 13 Winner LIVE Updates: Dhanush is the winner of Sudeep’s show; Asiya is the runner-up",
-      "url": "https://indianexpress.com/article/entertainment/regional/bigg-boss-kannada-13-finale-winner-runner-up-live-updates-11022643",
-      "published": "2026-12-27T15:02:54+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "The Indian stock market’s 2027 performance will depend on these 5 factors",
-      "url": "https://indianexpress.com/article/explained/explained-economics/india-stock-markets-2027-performance-5-factors-11022792",
-      "published": "2026-12-27T15:00:53+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "‘Played for 15 years, talked for 50’: Kapil Dev on his respect for Sunil Gavaskar, Ravi Shastri as commentators",
-      "url": "https://indianexpress.com/article/sports/cricket/kapil-dev-sunil-gavaskar-ravi-shastri-harsha-bhogle-gautam-gambhir-commentators-respect-11022702",
-      "published": "2026-12-27T14:59:19+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Will Rahul Gandhi’s ‘gaddar’ jibes lead to further rejig in ‘tattering’ INDIA bloc",
-      "url": "https://indianexpress.com/article/political-pulse/rahul-gandhis-gaddar-gamble-will-it-strengthen-congress-or-isolate-it-11022784",
-      "published": "2026-12-27T14:56:43+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Border villages deserted after 1962 war are coming alive again: PM Modi",
-      "url": "https://indianexpress.com/article/india/mann-ki-baat-narendra-modi-border-villages-naxalism-trade-agreements-diaspora-11022774",
-      "published": "2026-12-27T14:38:56+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Kashmir snowfall disrupts road, air traffic; Railways helps 25,000 passengers, announces special trains",
-      "url": "https://indianexpress.com/article/india/kashmir-snowfall-railways-special-trains-11000-passengers-11022760",
-      "published": "2026-12-27T14:28:08+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Cotton acreage at historic low, ginners seek early clearance for Bollgard III",
-      "url": "https://indianexpress.com/article/cities/chandigarh/punjab-cotton-acreage-low-bollgard-iii-trials-geac-2028-29-11022769",
-      "published": "2026-12-27T14:22:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Why Anushka Sharma and Virat Kohli’s fight for their children’s privacy came to a head in Karnataka",
-      "url": "https://indianexpress.com/article/entertainment/bollywood/anushka-sharma-and-virat-kohlis-fight-for-their-childrens-privacy-came-to-a-head-in-karnataka-11022688",
-      "published": "2026-12-27T14:16:52+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Take one-day leave, get six offs: The 2027 Holiday Hacks you need to know",
-      "url": "https://indianexpress.com/article/cities/mumbai/maharashtra-2027-public-holidays-long-weekends-leave-hacks-11022732",
-      "published": "2026-12-27T14:06:11+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-indian-express-northeast",
-      "states": [],
-      "title": "Gordon Ramsay judges bonda on MasterChef USA: Why Indian cuisine deserves a bigger global stage",
-      "url": "https://indianexpress.com/article/lifestyle/food-wine/bonda-masterchef-usa-indian-regional-food-global-recognition-11016385",
-      "published": "2026-12-27T14:00:10+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
     }
   ],
   "status": {
     "echo-of-arunachal": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-28T05:42:50+05:30",
+      "checked_at": "2026-12-28T07:33:43+05:30",
       "dated_metadata": 0,
-      "errors": []
+      "errors": [
+        "HTTP 404"
+      ]
     },
     "asomiya-pratidin": {
       "status": "collected (partial)",
-      "detail": "8 attributed, 23 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:42:59+05:30",
+      "detail": "8 attributed, 23 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:33:49+05:30",
       "dated_metadata": 62,
       "errors": [
         "HTTP 404"
@@ -2808,44 +2293,8 @@
     },
     "imphal-free-press": {
       "status": "collected (partial)",
-      "detail": "2 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:43:04+05:30",
-      "dated_metadata": 12,
-      "errors": [
-        "HTTP 403"
-      ]
-    },
-    "ukhrul-times": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:06+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
-    },
-    "hub-news": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: HTTP 403",
-      "checked_at": "2026-12-28T05:43:20+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "HTTP 403"
-      ]
-    },
-    "highland-post": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:20+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
-    },
-    "barak-bulletin": {
-      "status": "none found in crawl",
-      "detail": "12 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-28T05:43:26+05:30",
+      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:33:54+05:30",
       "dated_metadata": 12,
       "errors": [
         "HTTP 403"
@@ -2854,8 +2303,42 @@
     "the-sangai-express": {
       "status": "none found in crawl",
       "detail": "9 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-28T05:43:29+05:30",
+      "checked_at": "2026-12-28T07:34:19+05:30",
       "dated_metadata": 9,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
+    "barak-bulletin": {
+      "status": "none found in crawl",
+      "detail": "39 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-28T07:34:23+05:30",
+      "dated_metadata": 39,
+      "errors": []
+    },
+    "the-arunachal-times": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-28T07:34:35+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
+    "the-sentinel": {
+      "status": "collected (partial)",
+      "detail": "10 attributed, 1 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:34:36+05:30",
+      "dated_metadata": 56,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
+    "the-assam-tribune": {
+      "status": "collected (partial)",
+      "detail": "7 attributed, 1 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:34:39+05:30",
+      "dated_metadata": 132,
       "errors": [
         "HTTP 404"
       ]
@@ -2863,83 +2346,73 @@
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-28T05:43:32+05:30",
+      "checked_at": "2026-12-28T07:34:42+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "mawphor": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:36+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
+    "the-shillong-times": {
+      "status": "collected (partial)",
+      "detail": "10 attributed, 15 pending state review; bounded public crawl. 10 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:35:03+05:30",
+      "dated_metadata": 65,
+      "errors": []
     },
     "zonet-and-lps": {
       "status": "manual review",
       "detail": "Broadcast source. News bulletins need review; no transcript collection configured."
     },
-    "meghalaya-monitor": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:36+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
+    "hub-news": {
+      "status": "collected (partial)",
+      "detail": "7 attributed, 5 pending state review; bounded public crawl. 7 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:35:25+05:30",
+      "dated_metadata": 41,
+      "errors": []
+    },
+    "the-sports-room": {
+      "status": "none found in crawl",
+      "detail": "44 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-28T07:35:26+05:30",
+      "dated_metadata": 44,
+      "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
-      "detail": "18 attributed, 29 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:43:40+05:30",
+      "detail": "18 attributed, 29 pending state review; bounded public crawl. 18 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:35:29+05:30",
       "dated_metadata": 78,
       "errors": [
         "HTTP 404"
       ]
     },
-    "the-sports-room": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:42+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
+    "highland-post": {
+      "status": "none found in crawl",
+      "detail": "75 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-28T07:35:37+05:30",
+      "dated_metadata": 75,
+      "errors": []
     },
-    "the-sentinel": {
+    "ukhrul-times": {
       "status": "collected (partial)",
-      "detail": "9 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:43:44+05:30",
-      "dated_metadata": 55,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "the-arunachal-times": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-28T05:43:47+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "the-aizawl-post": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:48+05:30",
-      "dated_metadata": 0,
+      "detail": "2 attributed, 1 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:35:49+05:30",
+      "dated_metadata": 10,
       "errors": [
         "robots unavailable or disallows URL"
       ]
+    },
+    "mawphor": {
+      "status": "none found in crawl",
+      "detail": "74 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-28T07:35:58+05:30",
+      "dated_metadata": 74,
+      "errors": []
     },
     "tripura-times": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:49+05:30",
+      "checked_at": "2026-12-28T07:35:59+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -2949,19 +2422,17 @@
       "status": "manual review",
       "detail": "Publisher e-paper requires a subscription; review licensed content manually. No paywall bypass."
     },
-    "the-assam-tribune": {
-      "status": "collected (partial)",
-      "detail": "7 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:43:52+05:30",
-      "dated_metadata": 132,
-      "errors": [
-        "HTTP 404"
-      ]
+    "the-aizawl-post": {
+      "status": "none found in crawl",
+      "detail": "66 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-28T07:36:00+05:30",
+      "dated_metadata": 66,
+      "errors": []
     },
-    "nagaland-post": {
+    "tripura-star-news": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:52+05:30",
+      "checked_at": "2026-12-28T07:36:01+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -2970,43 +2441,39 @@
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-28T05:43:54+05:30",
+      "checked_at": "2026-12-28T07:36:04+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "mokokchung-times": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:58+05:30",
+    "eastern-mirror": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2026-12-28T07:36:26+05:30",
       "dated_metadata": 0,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
+      "errors": []
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:43:58+05:30",
+      "checked_at": "2026-12-28T07:36:26+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "sikkim-chronicle": {
-      "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:44:04+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "robots unavailable or disallows URL"
-      ]
+    "meghalaya-monitor": {
+      "status": "collected (partial)",
+      "detail": "5 attributed, 0 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:36:37+05:30",
+      "dated_metadata": 70,
+      "errors": []
     },
-    "tripura-star-news": {
+    "the-indian-express-northeast": {
       "status": "unavailable",
-      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:44:08+05:30",
+      "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:36:38+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -3015,58 +2482,62 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2026-12-28T05:44:08+05:30",
+      "checked_at": "2026-12-28T07:36:38+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "the-shillong-times": {
-      "status": "needs state review",
-      "detail": "1 dated items await state attribution.",
-      "checked_at": "2026-12-28T05:44:16+05:30",
-      "dated_metadata": 74,
+    "sikkim-chronicle": {
+      "status": "none found in crawl",
+      "detail": "41 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-28T07:36:39+05:30",
+      "dated_metadata": 41,
       "errors": []
     },
-    "eastern-mirror": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-28T05:44:37+05:30",
-      "dated_metadata": 0,
-      "errors": []
+    "mokokchung-times": {
+      "status": "collected (partial)",
+      "detail": "1 attributed, 0 pending state review; bounded public crawl. 1 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:36:51+05:30",
+      "dated_metadata": 34,
+      "errors": [
+        "HTTP 404"
+      ]
     },
     "eastmojo": {
       "status": "none found in crawl",
       "detail": "85 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2026-12-28T05:45:03+05:30",
+      "checked_at": "2026-12-28T07:37:14+05:30",
       "dated_metadata": 85,
       "errors": []
     },
+    "nagaland-post": {
+      "status": "none found in crawl",
+      "detail": "343 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2026-12-28T07:37:15+05:30",
+      "dated_metadata": 343,
+      "errors": [
+        "source time budget reached"
+      ]
+    },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "18 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:45:07+05:30",
+      "detail": "18 attributed, 3 pending state review; bounded public crawl. 18 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:37:24+05:30",
       "dated_metadata": 75,
-      "errors": []
-    },
-    "the-indian-express-northeast": {
-      "status": "collected (partial)",
-      "detail": "1 attributed, 101 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:45:13+05:30",
-      "dated_metadata": 205,
       "errors": []
     },
     "india-today-ne": {
       "status": "collected (partial)",
-      "detail": "19 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2026-12-28T05:45:20+05:30",
+      "detail": "19 attributed, 0 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
+      "checked_at": "2026-12-28T07:37:50+05:30",
       "dated_metadata": 53,
       "errors": []
     },
     "sikkim-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2026-12-28T05:46:04+05:30",
+      "checked_at": "2026-12-28T07:37:58+05:30",
       "dated_metadata": 0,
       "errors": [
         "ReadTimeout",
