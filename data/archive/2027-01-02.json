@@ -1,11 +1,90 @@
 {
   "edition": "2027-01-02",
   "mode": "collected",
-  "generated_at": "2027-01-02T07:08:07+05:30",
+  "generated_at": "2027-01-02T08:13:03+05:30",
   "cutoff": "2027-01-02T14:00:00+05:30",
-  "collected_through": "2027-01-02T07:03:39.122541+05:30",
-  "window": "01 Jan 2027 14:00 to 02 Jan 2027 07:03 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
+  "collected_through": "2027-01-02T08:08:36.361255+05:30",
+  "window": "01 Jan 2027 14:00 to 02 Jan 2027 08:08 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
   "articles": [
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Cabinet Reshapes Peripheral Areas to Enhance Urban Planning",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-cabinet-reshapes-peripheral-areas-to-enhance-urban-planning",
+      "published": "2027-01-02T08:07:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Manipur"
+      ],
+      "title": "NIA arrests key accused in Manipur ethnic violence from Odisha",
+      "url": "https://nenow.in/north-east-news/manipur/nia-arrests-key-accused-in-manipur-ethnic-violence-from-odisha.html",
+      "published": "2027-01-02T08:06:55+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam",
+        "Meghalaya"
+      ],
+      "title": "Tendering Completed for Shillong-Silchar Corridor, Pre-Construction Activities Underway",
+      "url": "https://www.sentinelassam.com/topheadlines/tendering-completed-for-shillong-silchar-corridor-pre-construction-activities-underway",
+      "published": "2027-01-02T07:52:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Government Announces 3% DA Hike for Employees and Pensioners, Effective July 2026",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-government-announces-3-da-hike-for-employees-and-pensioners-effective-july-2026",
+      "published": "2027-01-02T07:44:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam: Tinsukia Police tackle insurgency threats, narcotics networks and rising cybercrime in 2026",
+      "url": "https://nenow.in/north-east-news/assam/assam-tinsukia-police-tackle-insurgency-threats-narcotics-networks-and-rising-cybercrime-in-2026.html",
+      "published": "2027-01-02T07:29:09+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam on Cusp of a New Era of Progress: CM Himanta Biswa Sarma",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-on-cusp-of-a-new-era-of-progress-cm-himanta-biswa-sarma",
+      "published": "2027-01-02T07:27:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
     {
       "source": "tripura-star-news",
       "states": [
@@ -1721,171 +1800,6 @@
       "scope": "unassigned"
     },
     {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Today's Horoscope Prediction – 2nd January 2027: Leo, Libra, etc Zodiac Sunshine Birthday Forecast",
-      "url": "https://www.sentinelassam.com/more-news/horoscope/todays-horoscope-prediction-2nd-january-2027-leo-libra-etc-zodiac-sunshine-birthday-forecast",
-      "published": "2027-01-02T05:09:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Gurez Avalanche Tragedy: Death Toll Rises to 42 as Army and IAF Intensify Rescue",
-      "url": "https://www.sentinelassam.com/breakingnews/gurez-avalanche-tragedy-death-toll-rises-to-42-as-army-and-iaf-intensify-rescue",
-      "published": "2027-01-01T18:10:13+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "5 Major Banking Rules Effective 1st January 2027: What Changes for Customers?",
-      "url": "https://www.sentinelassam.com/breakingnews/5-major-banking-rules-effective-1st-january-2027-what-changes-for-customers",
-      "published": "2027-01-01T17:12:53+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "SIM Binding Rules Take Effect Today: What Changes for WhatsApp, Telegram and Signal Users?",
-      "url": "https://www.sentinelassam.com/breakingnews/sim-binding-rules-take-effect-today-what-changes-for-whatsapp-telegram-and-signal-users",
-      "published": "2027-01-01T16:53:31+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Ananta Death Case: Mother Rejects Suicide Theory, Seeks Police Probe",
-      "url": "https://www.sentinelassam.com/breakingnews/ananta-death-case-mother-rejects-suicide-theory-seeks-police-probe",
-      "published": "2027-01-01T16:34:32+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Top Headlines",
-      "url": "https://www.sentinelassam.com/topheadlines",
-      "published": "2027-01-01T18:52:57.374000+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Central Government Holidays 2027: DoPT Notifies 17 Gazetted Holidays, Four Long Weekends",
-      "url": "https://www.sentinelassam.com/breakingnews/central-government-holidays-2027-dopt-notifies-17-gazetted-holidays-four-long-weekends",
-      "published": "2027-01-01T16:19:55+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "India Enters 2027 as World's Fourth-Largest Equity Market at $5.35 Trillion",
-      "url": "https://www.sentinelassam.com/topheadlines/india-enters-2027-as-worlds-fourth-largest-equity-market-at-535-trillion",
-      "published": "2027-01-01T15:51:49+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "National News",
-      "url": "https://www.sentinelassam.com/more-news/national-news",
-      "published": "2027-01-01T17:12:53.313000+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Latest International News",
-      "url": "https://www.sentinelassam.com/more-news/international",
-      "published": "2027-01-01T14:08:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "US Aims for Permanent Lunar Outpost by 2030 in Bold Space Strategy",
-      "url": "https://www.sentinelassam.com/more-news/international/us-aims-for-permanent-lunar-outpost-by-2030-in-bold-space-strategy",
-      "published": "2027-01-01T14:08:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Jannik Sinner reflects on 2026 campaign, looks ahead to 2027...",
-      "url": "https://www.sentinelassam.com/sports-news/jannik-sinner-reflects-on-2026-campaign-looks-ahead-to-2027",
-      "published": "2027-01-01T15:33:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Musetti Triumphs Over Djokovic in Thrilling Six Kings Slam Final",
-      "url": "https://www.sentinelassam.com/sports-news/musetti-triumphs-over-djokovic-in-thrilling-six-kings-slam-final",
-      "published": "2027-01-01T15:23:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Arsenal Extend Premier League Lead to Six Points with Comeback Win Over Fulham",
-      "url": "https://www.sentinelassam.com/sports-news/arsenal-extend-premier-league-lead-to-six-points-with-comeback-win-over-fulham",
-      "published": "2027-01-01T15:14:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-sentinel",
-      "states": [],
-      "title": "Kane Williamson Honoured with Knighthood for Services to Cricket",
-      "url": "https://www.sentinelassam.com/sports-news/kane-williamson-honoured-with-knighthood-for-services-to-cricket",
-      "published": "2027-01-01T15:05:00+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher article metadata",
-      "scope": "unassigned"
-    },
-    {
       "source": "the-assam-tribune",
       "states": [],
       "title": "Juwai Teer Result today January 1, 2026 First and Second round number",
@@ -1971,6 +1885,171 @@
       "precision": "time",
       "summary": "",
       "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Sheikh Hasina attacks Dhaka leadership, vows ‘light of dawn’ will come",
+      "url": "https://www.sentinelassam.com/topheadlines/sheikh-hasina-attacks-dhaka-leadership-vows-light-of-dawn-will-come",
+      "published": "2027-01-02T07:36:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Today's Horoscope Prediction – 2nd January 2027: Leo, Libra, etc Zodiac Sunshine Birthday Forecast",
+      "url": "https://www.sentinelassam.com/more-news/horoscope/todays-horoscope-prediction-2nd-january-2027-leo-libra-etc-zodiac-sunshine-birthday-forecast",
+      "published": "2027-01-02T05:09:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Gurez Avalanche Tragedy: Death Toll Rises to 42 as Army and IAF Intensify Rescue",
+      "url": "https://www.sentinelassam.com/breakingnews/gurez-avalanche-tragedy-death-toll-rises-to-42-as-army-and-iaf-intensify-rescue",
+      "published": "2027-01-01T18:10:13+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "5 Major Banking Rules Effective 1st January 2027: What Changes for Customers?",
+      "url": "https://www.sentinelassam.com/breakingnews/5-major-banking-rules-effective-1st-january-2027-what-changes-for-customers",
+      "published": "2027-01-01T17:12:53+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "SIM Binding Rules Take Effect Today: What Changes for WhatsApp, Telegram and Signal Users?",
+      "url": "https://www.sentinelassam.com/breakingnews/sim-binding-rules-take-effect-today-what-changes-for-whatsapp-telegram-and-signal-users",
+      "published": "2027-01-01T16:53:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Ananta Death Case: Mother Rejects Suicide Theory, Seeks Police Probe",
+      "url": "https://www.sentinelassam.com/breakingnews/ananta-death-case-mother-rejects-suicide-theory-seeks-police-probe",
+      "published": "2027-01-01T16:34:32+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Top Headlines",
+      "url": "https://www.sentinelassam.com/topheadlines",
+      "published": "2027-01-02T07:52:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "National News",
+      "url": "https://www.sentinelassam.com/more-news/national-news",
+      "published": "2027-01-01T17:12:53.313000+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Central Government Holidays 2027: DoPT Notifies 17 Gazetted Holidays, Four Long Weekends",
+      "url": "https://www.sentinelassam.com/breakingnews/central-government-holidays-2027-dopt-notifies-17-gazetted-holidays-four-long-weekends",
+      "published": "2027-01-01T16:19:55+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Latest International News",
+      "url": "https://www.sentinelassam.com/more-news/international",
+      "published": "2027-01-01T14:08:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "US Aims for Permanent Lunar Outpost by 2030 in Bold Space Strategy",
+      "url": "https://www.sentinelassam.com/more-news/international/us-aims-for-permanent-lunar-outpost-by-2030-in-bold-space-strategy",
+      "published": "2027-01-01T14:08:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Jannik Sinner reflects on 2026 campaign, looks ahead to 2027...",
+      "url": "https://www.sentinelassam.com/sports-news/jannik-sinner-reflects-on-2026-campaign-looks-ahead-to-2027",
+      "published": "2027-01-01T15:33:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Musetti Triumphs Over Djokovic in Thrilling Six Kings Slam Final",
+      "url": "https://www.sentinelassam.com/sports-news/musetti-triumphs-over-djokovic-in-thrilling-six-kings-slam-final",
+      "published": "2027-01-01T15:23:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Arsenal Extend Premier League Lead to Six Points with Comeback Win Over Fulham",
+      "url": "https://www.sentinelassam.com/sports-news/arsenal-extend-premier-league-lead-to-six-points-with-comeback-win-over-fulham",
+      "published": "2027-01-01T15:14:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [],
+      "title": "Kane Williamson Honoured with Knighthood for Services to Cricket",
+      "url": "https://www.sentinelassam.com/sports-news/kane-williamson-honoured-with-knighthood-for-services-to-cricket",
+      "published": "2027-01-01T15:05:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
       "scope": "unassigned"
     },
     {
@@ -2225,24 +2304,13 @@
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
-    },
-    {
-      "source": "northeast-now",
-      "states": [],
-      "title": "Romantic Affairs (2026): Beyond romance, a story of love, care and human relationships",
-      "url": "https://nenow.in/top-news/romantic-affairs-2026-beyond-romance-a-story-of-love-care-and-human-relationships.html",
-      "published": "2027-01-01T18:47:06+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
     }
   ],
   "status": {
     "the-sangai-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T07:03:42+05:30",
+      "checked_at": "2027-01-02T08:08:39+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2251,7 +2319,7 @@
     "echo-of-arunachal": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T07:03:48+05:30",
+      "checked_at": "2027-01-02T08:08:45+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2259,8 +2327,8 @@
     },
     "asomiya-pratidin": {
       "status": "collected (partial)",
-      "detail": "4 attributed, 25 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:03:55+05:30",
+      "detail": "4 attributed, 25 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:08:52+05:30",
       "dated_metadata": 63,
       "errors": [
         "HTTP 404"
@@ -2269,7 +2337,7 @@
     "imphal-free-press": {
       "status": "none found in crawl",
       "detail": "12 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:04:05+05:30",
+      "checked_at": "2027-01-02T08:09:02+05:30",
       "dated_metadata": 12,
       "errors": [
         "HTTP 403"
@@ -2278,42 +2346,24 @@
     "barak-bulletin": {
       "status": "none found in crawl",
       "detail": "39 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:04:29+05:30",
+      "checked_at": "2027-01-02T08:09:27+05:30",
       "dated_metadata": 39,
       "errors": []
     },
-    "the-arunachal-times": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T07:04:39+05:30",
-      "dated_metadata": 0,
+    "the-assam-tribune": {
+      "status": "collected (partial)",
+      "detail": "8 attributed, 8 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:09:39+05:30",
+      "dated_metadata": 145,
       "errors": [
         "HTTP 404"
       ]
     },
     "the-sentinel": {
       "status": "collected (partial)",
-      "detail": "16 attributed, 15 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:04:42+05:30",
-      "dated_metadata": 56,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "the-assam-tribune": {
-      "status": "collected (partial)",
-      "detail": "8 attributed, 8 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:04:43+05:30",
-      "dated_metadata": 145,
-      "errors": [
-        "HTTP 404"
-      ]
-    },
-    "vanglaini": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T07:04:47+05:30",
-      "dated_metadata": 0,
+      "detail": "18 attributed, 15 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:09:44+05:30",
+      "dated_metadata": 59,
       "errors": [
         "HTTP 404"
       ]
@@ -2321,48 +2371,66 @@
     "the-shillong-times": {
       "status": "none found in crawl",
       "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:05:03+05:30",
+      "checked_at": "2027-01-02T08:09:59+05:30",
       "dated_metadata": 75,
       "errors": []
+    },
+    "the-arunachal-times": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2027-01-02T08:10:00+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 404"
+      ]
+    },
+    "vanglaini": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2027-01-02T08:10:03+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 404"
+      ]
     },
     "zonet-and-lps": {
       "status": "manual review",
       "detail": "Broadcast source. News bulletins need review; no transcript collection configured."
     },
-    "the-sports-room": {
-      "status": "none found in crawl",
-      "detail": "43 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:05:18+05:30",
-      "dated_metadata": 43,
-      "errors": []
-    },
     "hub-news": {
       "status": "collected (partial)",
-      "detail": "11 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:05:19+05:30",
+      "detail": "11 attributed, 1 pending state review; bounded public crawl. 11 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:10:14+05:30",
       "dated_metadata": 40,
       "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
-      "detail": "3 attributed, 15 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:05:22+05:30",
+      "detail": "3 attributed, 15 pending state review; bounded public crawl. 3 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:10:18+05:30",
       "dated_metadata": 49,
       "errors": [
         "HTTP 404"
       ]
     },
+    "the-sports-room": {
+      "status": "none found in crawl",
+      "detail": "43 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2027-01-02T08:10:21+05:30",
+      "dated_metadata": 43,
+      "errors": []
+    },
     "highland-post": {
       "status": "none found in crawl",
       "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:05:25+05:30",
+      "checked_at": "2027-01-02T08:10:22+05:30",
       "dated_metadata": 75,
       "errors": []
     },
     "ukhrul-times": {
       "status": "collected (partial)",
-      "detail": "2 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:05:45+05:30",
+      "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:10:43+05:30",
       "dated_metadata": 10,
       "errors": [
         "robots unavailable or disallows URL"
@@ -2371,14 +2439,14 @@
     "mawphor": {
       "status": "none found in crawl",
       "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:05:50+05:30",
+      "checked_at": "2027-01-02T08:10:49+05:30",
       "dated_metadata": 75,
       "errors": []
     },
     "tripura-times": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: HTTP 403, HTTP 404",
-      "checked_at": "2027-01-02T07:05:53+05:30",
+      "checked_at": "2027-01-02T08:10:52+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 403",
@@ -2392,7 +2460,7 @@
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T07:05:58+05:30",
+      "checked_at": "2027-01-02T08:10:57+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2401,44 +2469,44 @@
     "the-aizawl-post": {
       "status": "none found in crawl",
       "detail": "66 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:05:59+05:30",
+      "checked_at": "2027-01-02T08:11:14+05:30",
       "dated_metadata": 66,
       "errors": []
     },
-    "eastern-mirror": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T07:06:18+05:30",
-      "dated_metadata": 0,
+    "meghalaya-monitor": {
+      "status": "collected (partial)",
+      "detail": "5 attributed, 2 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:11:14+05:30",
+      "dated_metadata": 68,
       "errors": []
     },
     "sikkim-chronicle": {
       "status": "none found in crawl",
       "detail": "41 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:06:18+05:30",
+      "checked_at": "2027-01-02T08:11:16+05:30",
       "dated_metadata": 41,
       "errors": []
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2027-01-02T07:06:18+05:30",
+      "checked_at": "2027-01-02T08:11:16+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "meghalaya-monitor": {
-      "status": "collected (partial)",
-      "detail": "5 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:06:26+05:30",
-      "dated_metadata": 68,
+    "eastern-mirror": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2027-01-02T08:11:20+05:30",
+      "dated_metadata": 0,
       "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2027-01-02T07:06:26+05:30",
+      "checked_at": "2027-01-02T08:11:20+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -2447,48 +2515,48 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2027-01-02T07:06:26+05:30",
+      "checked_at": "2027-01-02T08:11:21+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
+    "tripura-star-news": {
+      "status": "collected (partial)",
+      "detail": "9 attributed, 2 pending state review; bounded public crawl. 9 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:11:33+05:30",
+      "dated_metadata": 32,
+      "errors": []
+    },
     "mokokchung-times": {
       "status": "collected (partial)",
-      "detail": "3 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:06:32+05:30",
+      "detail": "3 attributed, 0 pending state review; bounded public crawl. 3 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:11:37+05:30",
       "dated_metadata": 32,
       "errors": [
         "HTTP 404"
       ]
     },
-    "tripura-star-news": {
-      "status": "collected (partial)",
-      "detail": "9 attributed, 2 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:06:43+05:30",
-      "dated_metadata": 32,
-      "errors": []
-    },
     "nagaland-post": {
       "status": "none found in crawl",
-      "detail": "340 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T07:07:14+05:30",
-      "dated_metadata": 340,
+      "detail": "338 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2027-01-02T08:12:13+05:30",
+      "dated_metadata": 338,
       "errors": [
         "source time budget reached"
       ]
     },
     "eastmojo": {
       "status": "collected (partial)",
-      "detail": "9 attributed, 1 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:07:14+05:30",
+      "detail": "9 attributed, 1 pending state review; bounded public crawl. 9 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:12:28+05:30",
       "dated_metadata": 76,
       "errors": []
     },
     "sikkim-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T07:07:38+05:30",
+      "checked_at": "2027-01-02T08:12:34+05:30",
       "dated_metadata": 0,
       "errors": [
         "ReadTimeout",
@@ -2497,15 +2565,15 @@
     },
     "india-today-ne": {
       "status": "collected (partial)",
-      "detail": "23 attributed, 0 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:07:41+05:30",
+      "detail": "23 attributed, 0 pending state review; bounded public crawl. 23 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:12:37+05:30",
       "dated_metadata": 53,
       "errors": []
     },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "18 attributed, 3 pending state review; bounded public crawl.",
-      "checked_at": "2027-01-02T07:08:07+05:30",
+      "detail": "19 attributed, 2 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T08:13:03+05:30",
       "dated_metadata": 75,
       "errors": []
     }
