@@ -1,11 +1,100 @@
 {
   "edition": "2027-01-02",
   "mode": "collected",
-  "generated_at": "2027-01-02T08:13:03+05:30",
+  "generated_at": "2027-01-02T09:07:43+05:30",
   "cutoff": "2027-01-02T14:00:00+05:30",
-  "collected_through": "2027-01-02T08:08:36.361255+05:30",
-  "window": "01 Jan 2027 14:00 to 02 Jan 2027 08:08 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
+  "collected_through": "2027-01-02T09:03:21.471160+05:30",
+  "window": "01 Jan 2027 14:00 to 02 Jan 2027 09:03 IST (collection window checked; target cutoff 14:00 IST). Date-only reports from either boundary date are flagged; exact eligibility unknown. Partial bounded crawl; not exhaustive.",
   "articles": [
+    {
+      "source": "northeast-now",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Manipur: MMTU urges government to recommend ST status for Meitei community",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-mmtu-urges-government-to-recommend-st-status-for-meitei-community.html",
+      "published": "2027-01-02T08:51:11+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Guwahati: 45 drunk-driving cases detected during New Year",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/guwahati-45-drunk-driving-cases-detected-during-new-year",
+      "published": "2027-01-02T08:40:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam Sikh Samaj Wishes Progress and Prosperity for 2027",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-sikh-samaj-wishes-progress-and-prosperity-for-2027",
+      "published": "2027-01-02T08:31:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "northeast-now",
+      "states": [],
+      "title": "পুনৰ যুদ্ধৰ উন্মাদনা? মাজনিশা তেহৰাণত মিছাইল আক্ৰমণ, বিস্ফোৰণত কঁপিল ইৰাণৰ একাধিক চহৰ",
+      "url": "https://assam.nenow.in/us-and-israel-launch-fresh-air-strikes-across-iran-with-missile",
+      "published": "2027-01-02T08:26:20+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "regional"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Devotees Flock Assam Temples to Seek Blessings for Peace and Prosperity in 2027",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/devotees-flock-assam-temples-to-seek-blessings-for-peace-and-prosperity-in-2027",
+      "published": "2027-01-02T08:23:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "the-sentinel",
+      "states": [
+        "Assam"
+      ],
+      "title": "Assam CM Unveils Self-Employment Portals and ASOMI Gift Box Showcasing Local Heritage",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-cm-unveils-self-employment-portals-and-asomi-gift-box-showcasing-local-heritage",
+      "published": "2027-01-02T08:15:00+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "state"
+    },
+    {
+      "source": "india-today-ne",
+      "states": [
+        "Assam"
+      ],
+      "title": "17 injured as bus rams parked ambulance in Assam’s Moran",
+      "url": "https://www.indiatodayne.in/assam/story/17-injured-as-bus-rams-parked-ambulance-in-assams-moran-1494749-2027-01-02",
+      "published": "2027-01-02T08:14:31+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
     {
       "source": "the-sentinel",
       "states": [
@@ -16,7 +105,7 @@
       "published": "2027-01-02T08:07:00+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher article metadata",
+      "method": "publisher feed",
       "scope": "state"
     },
     {
@@ -33,6 +122,19 @@
       "scope": "state"
     },
     {
+      "source": "india-today-ne",
+      "states": [
+        "Manipur"
+      ],
+      "title": "Manipur MLA M Rameshwar Singh tenders resignation from NPP, cites party’s failure to address state’s crisis",
+      "url": "https://www.indiatodayne.in/manipur/story/manipur-mla-m-rameshwar-singh-tenders-resignation-from-npp-cites-partys-failure-to-address-states-crisis-1494746-2027-01-02",
+      "published": "2027-01-02T08:06:10+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher article metadata",
+      "scope": "state"
+    },
+    {
       "source": "the-sentinel",
       "states": [
         "Assam",
@@ -43,7 +145,7 @@
       "published": "2027-01-02T07:52:00+05:30",
       "precision": "time",
       "summary": "",
-      "method": "publisher article metadata",
+      "method": "publisher feed",
       "scope": "state"
     },
     {
@@ -1800,94 +1902,6 @@
       "scope": "unassigned"
     },
     {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "Juwai Teer Result today January 1, 2026 First and Second round number",
-      "url": "https://assamtribune.com/juwai-teer/juwai-teer-result-today-january-1-2026-first-and-second-round-number-1624557",
-      "published": "2027-01-01T15:40:42+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "Sunil Kumar Singh appointed as new CBDT Chief",
-      "url": "https://assamtribune.com/business/sunil-kumar-singh-appointed-as-new-cbdt-chief-1624556",
-      "published": "2027-01-01T15:37:07+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "Gurez avalanche death toll rises to 36; seven children rescued",
-      "url": "https://assamtribune.com/national/gurez-avalanche-death-toll-rises-to-36-seven-children-rescued-1624554",
-      "published": "2027-01-01T15:28:58+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "Govt issues new rules to support TV and Radio services",
-      "url": "https://assamtribune.com/business/govt-issues-new-rules-to-support-tv-and-radio-services-1624551",
-      "published": "2027-01-01T15:21:14+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "India produces record 378.54 million tonnes of foodgrains in FY26",
-      "url": "https://assamtribune.com/business/india-produces-record-37854-million-tonnes-of-foodgrains-in-fy26-1624549",
-      "published": "2027-01-01T15:11:27+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "Headless body of unidentified man found in Bengaluru",
-      "url": "https://assamtribune.com/national/headless-body-of-unidentified-man-found-in-bengaluru-1624548",
-      "published": "2027-01-01T15:01:48+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "27-Year-old held over assault on woman at Mahadeshwara hill pilgrimage",
-      "url": "https://assamtribune.com/national/27-year-old-held-over-assault-on-woman-at-mahadeshwara-hill-pilgrimage-1624547",
-      "published": "2027-01-01T14:51:01+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
-      "source": "the-assam-tribune",
-      "states": [],
-      "title": "NASA Astronaut Anil Menon Shares Stunning View of India From Space on New Year",
-      "url": "https://assamtribune.com/video/nasa-astronaut-anil-menon-shares-stunning-view-of-india-from-space-on-new-year-1624550",
-      "published": "2027-01-01T14:30:18+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
-    },
-    {
       "source": "the-sentinel",
       "states": [],
       "title": "Sheikh Hasina attacks Dhaka leadership, vows ‘light of dawn’ will come",
@@ -2050,6 +2064,94 @@
       "precision": "time",
       "summary": "",
       "method": "publisher article metadata",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "Juwai Teer Result today January 1, 2026 First and Second round number",
+      "url": "https://assamtribune.com/juwai-teer/juwai-teer-result-today-january-1-2026-first-and-second-round-number-1624557",
+      "published": "2027-01-01T15:40:42+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "Sunil Kumar Singh appointed as new CBDT Chief",
+      "url": "https://assamtribune.com/business/sunil-kumar-singh-appointed-as-new-cbdt-chief-1624556",
+      "published": "2027-01-01T15:37:07+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "Gurez avalanche death toll rises to 36; seven children rescued",
+      "url": "https://assamtribune.com/national/gurez-avalanche-death-toll-rises-to-36-seven-children-rescued-1624554",
+      "published": "2027-01-01T15:28:58+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "Govt issues new rules to support TV and Radio services",
+      "url": "https://assamtribune.com/business/govt-issues-new-rules-to-support-tv-and-radio-services-1624551",
+      "published": "2027-01-01T15:21:14+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "India produces record 378.54 million tonnes of foodgrains in FY26",
+      "url": "https://assamtribune.com/business/india-produces-record-37854-million-tonnes-of-foodgrains-in-fy26-1624549",
+      "published": "2027-01-01T15:11:27+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "Headless body of unidentified man found in Bengaluru",
+      "url": "https://assamtribune.com/national/headless-body-of-unidentified-man-found-in-bengaluru-1624548",
+      "published": "2027-01-01T15:01:48+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "27-Year-old held over assault on woman at Mahadeshwara hill pilgrimage",
+      "url": "https://assamtribune.com/national/27-year-old-held-over-assault-on-woman-at-mahadeshwara-hill-pilgrimage-1624547",
+      "published": "2027-01-01T14:51:01+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
+      "scope": "unassigned"
+    },
+    {
+      "source": "the-assam-tribune",
+      "states": [],
+      "title": "NASA Astronaut Anil Menon Shares Stunning View of India From Space on New Year",
+      "url": "https://assamtribune.com/video/nasa-astronaut-anil-menon-shares-stunning-view-of-india-from-space-on-new-year-1624550",
+      "published": "2027-01-01T14:30:18+05:30",
+      "precision": "time",
+      "summary": "",
+      "method": "publisher feed",
       "scope": "unassigned"
     },
     {
@@ -2293,24 +2395,13 @@
       "summary": "",
       "method": "publisher feed",
       "scope": "unassigned"
-    },
-    {
-      "source": "northeast-now",
-      "states": [],
-      "title": "Happy New Year 2027 : Bollywood celebs wishes fans and shares glimpses of their celebrations",
-      "url": "https://nenow.in/top-news/happy-new-year-2027-bollywood-celebs-wishes-fans-and-shares-glimpses-of-their-celebrations.html",
-      "published": "2027-01-01T19:17:43+05:30",
-      "precision": "time",
-      "summary": "",
-      "method": "publisher feed",
-      "scope": "unassigned"
     }
   ],
   "status": {
     "the-sangai-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T08:08:39+05:30",
+      "checked_at": "2027-01-02T09:03:24+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2319,7 +2410,7 @@
     "echo-of-arunachal": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T08:08:45+05:30",
+      "checked_at": "2027-01-02T09:03:31+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
@@ -2328,7 +2419,7 @@
     "asomiya-pratidin": {
       "status": "collected (partial)",
       "detail": "4 attributed, 25 pending state review; bounded public crawl. 4 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:08:52+05:30",
+      "checked_at": "2027-01-02T09:03:37+05:30",
       "dated_metadata": 63,
       "errors": [
         "HTTP 404"
@@ -2337,7 +2428,7 @@
     "imphal-free-press": {
       "status": "none found in crawl",
       "detail": "12 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:09:02+05:30",
+      "checked_at": "2027-01-02T09:03:46+05:30",
       "dated_metadata": 12,
       "errors": [
         "HTTP 403"
@@ -2346,24 +2437,24 @@
     "barak-bulletin": {
       "status": "none found in crawl",
       "detail": "39 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:09:27+05:30",
+      "checked_at": "2027-01-02T09:04:08+05:30",
       "dated_metadata": 39,
       "errors": []
     },
-    "the-assam-tribune": {
+    "the-sentinel": {
       "status": "collected (partial)",
-      "detail": "8 attributed, 8 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:09:39+05:30",
-      "dated_metadata": 145,
+      "detail": "22 attributed, 15 pending state review; bounded public crawl. 24 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T09:04:21+05:30",
+      "dated_metadata": 65,
       "errors": [
         "HTTP 404"
       ]
     },
-    "the-sentinel": {
+    "the-assam-tribune": {
       "status": "collected (partial)",
-      "detail": "18 attributed, 15 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:09:44+05:30",
-      "dated_metadata": 59,
+      "detail": "8 attributed, 8 pending state review; bounded public crawl. 8 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T09:04:29+05:30",
+      "dated_metadata": 145,
       "errors": [
         "HTTP 404"
       ]
@@ -2371,82 +2462,85 @@
     "the-shillong-times": {
       "status": "none found in crawl",
       "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:09:59+05:30",
+      "checked_at": "2027-01-02T09:04:47+05:30",
       "dated_metadata": 75,
       "errors": []
-    },
-    "the-arunachal-times": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T08:10:00+05:30",
-      "dated_metadata": 0,
-      "errors": [
-        "HTTP 404"
-      ]
     },
     "vanglaini": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T08:10:03+05:30",
+      "checked_at": "2027-01-02T09:04:51+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
+    },
+    "hub-news": {
+      "status": "collected (partial)",
+      "detail": "11 attributed, 1 pending state review; bounded public crawl. 11 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T09:04:51+05:30",
+      "dated_metadata": 40,
+      "errors": []
     },
     "zonet-and-lps": {
       "status": "manual review",
       "detail": "Broadcast source. News bulletins need review; no transcript collection configured."
     },
-    "hub-news": {
-      "status": "collected (partial)",
-      "detail": "11 attributed, 1 pending state review; bounded public crawl. 11 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:10:14+05:30",
-      "dated_metadata": 40,
+    "the-sports-room": {
+      "status": "none found in crawl",
+      "detail": "43 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2027-01-02T09:04:56+05:30",
+      "dated_metadata": 43,
       "errors": []
     },
     "the-morung-express": {
       "status": "collected (partial)",
       "detail": "3 attributed, 15 pending state review; bounded public crawl. 3 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:10:18+05:30",
+      "checked_at": "2027-01-02T09:04:59+05:30",
       "dated_metadata": 49,
       "errors": [
         "HTTP 404"
       ]
     },
-    "the-sports-room": {
-      "status": "none found in crawl",
-      "detail": "43 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:10:21+05:30",
-      "dated_metadata": 43,
-      "errors": []
-    },
     "highland-post": {
       "status": "none found in crawl",
       "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:10:22+05:30",
+      "checked_at": "2027-01-02T09:05:05+05:30",
+      "dated_metadata": 75,
+      "errors": []
+    },
+    "mawphor": {
+      "status": "none found in crawl",
+      "detail": "75 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2027-01-02T09:05:12+05:30",
       "dated_metadata": 75,
       "errors": []
     },
     "ukhrul-times": {
       "status": "collected (partial)",
       "detail": "2 attributed, 0 pending state review; bounded public crawl. 2 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:10:43+05:30",
+      "checked_at": "2027-01-02T09:05:27+05:30",
       "dated_metadata": 10,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "mawphor": {
-      "status": "none found in crawl",
-      "detail": "75 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:10:49+05:30",
-      "dated_metadata": 75,
-      "errors": []
+    "the-arunachal-times": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2027-01-02T09:05:34+05:30",
+      "dated_metadata": 0,
+      "errors": [
+        "HTTP 404",
+        "HTTP 500",
+        "ReadTimeout",
+        "source time budget reached"
+      ]
     },
     "tripura-times": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: HTTP 403, HTTP 404",
-      "checked_at": "2027-01-02T08:10:52+05:30",
+      "checked_at": "2027-01-02T09:05:36+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 403",
@@ -2460,53 +2554,53 @@
     "tripurainfo": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T08:10:57+05:30",
+      "checked_at": "2027-01-02T09:05:55+05:30",
       "dated_metadata": 0,
       "errors": [
         "HTTP 404"
       ]
     },
-    "the-aizawl-post": {
-      "status": "none found in crawl",
-      "detail": "66 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:11:14+05:30",
-      "dated_metadata": 66,
-      "errors": []
-    },
     "meghalaya-monitor": {
       "status": "collected (partial)",
       "detail": "5 attributed, 2 pending state review; bounded public crawl. 5 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:11:14+05:30",
+      "checked_at": "2027-01-02T09:05:58+05:30",
       "dated_metadata": 68,
       "errors": []
     },
     "sikkim-chronicle": {
       "status": "none found in crawl",
       "detail": "41 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:11:16+05:30",
+      "checked_at": "2027-01-02T09:05:58+05:30",
       "dated_metadata": 41,
+      "errors": []
+    },
+    "eastern-mirror": {
+      "status": "needs review",
+      "detail": "No parseable publication timestamps found; manual verification required.",
+      "checked_at": "2027-01-02T09:05:59+05:30",
+      "dated_metadata": 0,
       "errors": []
     },
     "northeast-live": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2027-01-02T08:11:16+05:30",
+      "checked_at": "2027-01-02T09:05:59+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "eastern-mirror": {
-      "status": "needs review",
-      "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T08:11:20+05:30",
-      "dated_metadata": 0,
+    "the-aizawl-post": {
+      "status": "none found in crawl",
+      "detail": "66 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2027-01-02T09:06:03+05:30",
+      "dated_metadata": 66,
       "errors": []
     },
     "the-indian-express-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2027-01-02T08:11:20+05:30",
+      "checked_at": "2027-01-02T09:06:03+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
@@ -2515,65 +2609,63 @@
     "the-telegraph-northeast": {
       "status": "unavailable",
       "detail": "Landing page and feeds not accessible: robots unavailable or disallows URL",
-      "checked_at": "2027-01-02T08:11:21+05:30",
+      "checked_at": "2027-01-02T09:06:04+05:30",
       "dated_metadata": 0,
       "errors": [
         "robots unavailable or disallows URL"
       ]
     },
-    "tripura-star-news": {
-      "status": "collected (partial)",
-      "detail": "9 attributed, 2 pending state review; bounded public crawl. 9 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:11:33+05:30",
-      "dated_metadata": 32,
-      "errors": []
-    },
     "mokokchung-times": {
       "status": "collected (partial)",
       "detail": "3 attributed, 0 pending state review; bounded public crawl. 3 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:11:37+05:30",
+      "checked_at": "2027-01-02T09:06:12+05:30",
       "dated_metadata": 32,
       "errors": [
         "HTTP 404"
       ]
     },
+    "tripura-star-news": {
+      "status": "collected (partial)",
+      "detail": "9 attributed, 2 pending state review; bounded public crawl. 9 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T09:06:36+05:30",
+      "dated_metadata": 32,
+      "errors": []
+    },
     "nagaland-post": {
       "status": "none found in crawl",
-      "detail": "338 dated items outside the window; not proof that nothing was published.",
-      "checked_at": "2027-01-02T08:12:13+05:30",
-      "dated_metadata": 338,
-      "errors": [
-        "source time budget reached"
-      ]
+      "detail": "339 dated items outside the window; not proof that nothing was published.",
+      "checked_at": "2027-01-02T09:07:01+05:30",
+      "dated_metadata": 339,
+      "errors": []
     },
     "eastmojo": {
       "status": "collected (partial)",
       "detail": "9 attributed, 1 pending state review; bounded public crawl. 9 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:12:28+05:30",
+      "checked_at": "2027-01-02T09:07:06+05:30",
       "dated_metadata": 76,
+      "errors": []
+    },
+    "india-today-ne": {
+      "status": "collected (partial)",
+      "detail": "24 attributed, 0 pending state review; bounded public crawl. 25 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T09:07:18+05:30",
+      "dated_metadata": 53,
       "errors": []
     },
     "sikkim-express": {
       "status": "needs review",
       "detail": "No parseable publication timestamps found; manual verification required.",
-      "checked_at": "2027-01-02T08:12:34+05:30",
+      "checked_at": "2027-01-02T09:07:22+05:30",
       "dated_metadata": 0,
       "errors": [
         "ReadTimeout",
         "source time budget reached"
       ]
     },
-    "india-today-ne": {
-      "status": "collected (partial)",
-      "detail": "23 attributed, 0 pending state review; bounded public crawl. 23 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:12:37+05:30",
-      "dated_metadata": 53,
-      "errors": []
-    },
     "northeast-now": {
       "status": "collected (partial)",
-      "detail": "19 attributed, 2 pending state review; bounded public crawl. 20 retained in edition, including earlier checked links.",
-      "checked_at": "2027-01-02T08:13:03+05:30",
+      "detail": "20 attributed, 1 pending state review; bounded public crawl. 22 retained in edition, including earlier checked links.",
+      "checked_at": "2027-01-02T09:07:43+05:30",
       "dated_metadata": 75,
       "errors": []
     }
